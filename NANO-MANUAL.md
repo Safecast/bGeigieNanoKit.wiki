@@ -230,7 +230,9 @@ caption: Placement of OpenLog, in relation to GPS breakout.
 (Organic Light-Emitting Diode display) There's more than one way to do this, but this is the method that has worked best for us: 
 * Solder the 8-pin female header to the holes on the main board at the top of the "LCD" spot (the leftmost one is marked DATA). 
 * Insert the long pins of an 8-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
-* Solder the 8-pin male header to the OLED board from the top. The display will be easily removable. 
+* Solder the 8-pin male header to the OLED board from the top. The display will be easily removable.  
+  
+NOTE: If your kit came with a Monochrome 0.96" 128x64 OLED graphic display then please read the following: This display functions identically to the other one, however the spacing of the mounting holes is different. For this reason you should skip the step in the build instructions related to installing the M2x10 metal standoffs on the PCB near the display. If you put these standoffs on the display will not fit. Without them it works fine and they are not needed for normal function, it simply won’t be bolted to the PCB  
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/lcd_header_placement.jpg)
 caption: Placement of headers and standoffs for OLED 
