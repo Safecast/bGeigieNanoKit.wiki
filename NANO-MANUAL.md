@@ -174,12 +174,14 @@ Although most of the headers and breakouts get attached to the front of the main
 **Arduino Fio:** The Arduino Fio is a microcontroller board based on the Atmel AVR ATmega328P microcontroller. This is the programmable brain of the Nano. (Fio is the name of this version of Arduino board. FIO also stands for Funnel Input/Output. For background, see the [[Fio home page|http://arduino.cc/en/Main/ArduinoBoardFio]] on the [[arduino.cc website|http://arduino.cc/]]; also see the [[Sparkfun page|https://www.sparkfun.com/products/10116]] and [[wikipedia table of Arduinos|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].) 
  
 NOTE: It has a small switch on the bottom side which should be turned OFF before soldering! 
+ 
 * There are four pairs of holes in the main board labeled CHG, BATT, SW, and DTR-CTS. Each gets a 2pin male header. Make sure you install these before you solder the the Fio to the board! (One of the most common problems we've seen is people forgetting to install these.) 
 *  A 14-pin length of male header goes on the left side of the Fio outline on the main board. 
 *  An 8-pin length of male header goes on the upper right side of the Fio outline. 
 You can use the Fio itself as an alignment guide to position the headers on the board properly. Soldering the end pins ﬁrst makes it easier to be sure everything is properly aligned. 
 *  A 6-pin length of angled male header goes on the Fio itself, in the row of holes beginning with GNDBLK and ending with DTR GRN. It is inserted from the top and soldered from the bottom (see photo). This is used to connect the Fio to a computer for programming. 
 * You can go ahead and solder the header pins to the top of the Fio now, or wait until all the headers are in place to solder the breakouts. 
+* Ensure you seat the Fio far enough down the header pins to allow enough clearance for the future bluetooth module to be installed and the enclosure lid to still be closed. The FTDI pins may also be difficult to use if attention is not paid to this positioning. 
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_12_Image_0001.jpg)
 
@@ -401,7 +403,7 @@ caption: The rear plate should have clear plastic nuts.
 ***
 ***
 ##STEP 06: PELICAN CASE 
-The Pelican case is a standard Pelican Micro Case 1010 model. (The sticker, the manufacturer's logo label, can be peeled- and cleaned-off.) The case has a (black, yellow, blue or red) removable rubber liner. A hole must be cut in this removable rubber liner to ﬁt the pancake sensor, as follows: 
+The Pelican case is a standard Pelican Micro Case 1010 model. (The sticker, the manufacturer's logo label, can be peeled- and cleaned-off. Do not use acetone/solvents for cleaning off the sticker glue, it will react with and destroy the box.) The case has a (black, yellow, blue or red) removable rubber liner. A hole must be cut in this removable rubber liner to ﬁt the pancake sensor, as follows: 
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/cutting_liner.jpg)
 * Itʼs easiest to use the opening in the rear plate as a hole-cutting template. Push it snugly into the rubber liner, and trace the circular opening with a pen, pencil, or thin marker. Remove the liner from the case before cutting the hole in the rubber liner.
@@ -520,8 +522,6 @@ Alternatively you can acquire parts separately and source your own kit. All part
 ---
 
 p.s. How long did your build take? Click on the photo for Peter Blakely's time-lapse "bGeigie nano assembly in 2 min" (29-3-2013). 
-
-
 
 [![ScreenShot] (https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/assembly.jpg)](http://vimeo.com/62926075)
 
