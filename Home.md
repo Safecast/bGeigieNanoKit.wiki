@@ -22,7 +22,7 @@ For last commits look at [https://github.com/Safecast/bGeigieNanoKit/commits/mas
 * Schematics (circuit diagrams) in Eagle format https://github.com/Safecast/SafecastEagleHW/tree/master/bGeigieNanoKit
 
 ###More Safecast bGeigie Nano links 
-* **Nano catch-all landing page** [[http://blog.safecast.org/bgeigie-nano/]]. (http://nano.safecast.org/is now aliased to this catch all landing page for all items related to the bGeigie Nano) 
+* **Nano catch-all landing page** [[http://blog.safecast.org/bgeigie-nano/]]. (http://nano.safecast.org/ is now aliased to this catch all landing page for all items related to the bGeigie Nano) 
 * API - https://api.safecast.org/ query and add to the Safecast dataset (data submission via apple audio cord or optional XBee (Wifi or BLE-enabled) chip, or from sd card via API menu or emailed log) See Sean's [["Useful Data"|http://blog.safecast.org/2014/01/useful-data/]]. 3 Jan 2014. 
 * App - [[Safecast App|https://itunes.apple.com/us/app/safecast/id571167450]] uses "geiger bot, a radiation detection, mapping, and sharing app. (currently iOS only)". [[Geiger bot docs|https://sites.google.com/site/geigerbot/docs]]
 * Nano Kit Distributor: [[order|http://kithub.cc/]]
