@@ -4,14 +4,14 @@ For last commits look at [https://github.com/Safecast/bGeigieNanoKit/commits/mas
 
 *(Safecast user community editing in plain text [[markdown syntax|http://daringfireball.net/projects/markdown/syntax]], [[github flavored markdown|https://help.github.com/articles/github-flavored-markdown]] and [[markdown cheatsheet|https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]])*
 
-###Nano wiki current pages
-* Features/specifications of bGeigieNano
-* Home [this page]
-* How to setup build environment on Mac OS X  *(How to upgrade/load nano firmware; now includes Linux & MS-Windows users.)*
-* Kit Assembly (the "NANO MANUAL") 
-* Operation Manual 
-* Parts list (Nano kit contents); accessories; options/updates
-* Safety in radiation detection
+###[[Nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages/]]
+* [[Features/specifications of bGeigieNano|https://github.com/Safecast/bGeigieNanoKit/wiki/bGeigieNano-Features_specifications]]
+* [[Home|https://github.com/Safecast/bGeigieNanoKit/wiki]] [this page]
+* [[How to setup build environment on Mac OS X|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X]]  *(How to upgrade/load nano firmware; now includes Linux & MS-Windows users.)*
+* Kit Assembly (the [["NANO MANUAL"|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]]) 
+* [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual/]] 
+* [[Parts list|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]] (Nano kit contents); accessories; options/updates
+* [[Safety in radiation detection|https://github.com/Safecast/bGeigieNanoKit/wiki/Safety-in-radiation-detection]]
 
 ###bGeigie Nano description and support addresses: 
 * this community-edited Nano wiki (https://github.com/Safecast/bGeigieNanoKit/wiki/_pages);
