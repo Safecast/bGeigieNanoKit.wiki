@@ -510,7 +510,7 @@ This completes the basic test. The following steps describe additional tests:
 
 ***TROUBLESHOOTING:*** Search, query and report the problem in the [[Safecast Devices Discussions and Support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. Also contact info@safecast.org.
 
-***SCHEMATICS:*** available in Eagle format in their [[Safecast github repository|https://github.com/Safecast/SafecastEagleHW/tree/master/bGeigieNanoKit]] (For help locating circuit, query the cognoscenti in the [[devices discussion and support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]].)
+***SCHEMATICS:*** available in Eagle format in their [[Safecast github repository|https://github.com/Safecast/bGeigieNanoKit/tree/master/hardware]] (For help locating circuit, query the cognoscenti in the [[devices discussion and support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]].)
 
 ***KIT ORDER FULFILLMENT:*** to request missing/replacement kit part(s) by air mail, contact info@safecast.org, as given in contacts on the safecast.org home page. (If you're in a hurry, search your local and web DIY electronics sources, e.g. [[sparkfun|https://www.sparkfun.com/categories]].) See the [[Parts List|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]] (wiki page draft).
 
