@@ -31,6 +31,7 @@ Solder iron temperature should be about 200-350 degrees Celsius (400-650 degrees
 * double-sided foam tape 
 * clear acrylic nail polish (aka "nail top coat", without glitter or other anything like that in it)
 * 3.3V FTDI cable (e.g. TTL-232R-3V3)
+-
 ___
 
 ![]
