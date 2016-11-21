@@ -35,5 +35,5 @@ Safecast bGeigieNanoKit features description list. Community edited here in [[Na
 *        **Certifications**: (in progress, TBA*) 
 
 
-Further information at nano catch-all landing page **[[http://blog.safecast.org/bgeigie-nano/]]**. (The link http://nano.safecast.org/ is to the [[kit assembly manual|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]].) Other wiki pages include [[nano parts-and-accessories|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].  **Kit distributor:** [[Medcom|http://medcom.com/radiation-monitors/geiger-counters/bgeigie-kit/]]. **Contact:** info@safecast.org.
+Further information at nano catch-all landing page **[[http://blog.safecast.org/bgeigie-nano/]]**. (The link http://nano.safecast.org/ is to the [[kit assembly manual|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]].) Other wiki pages include [[nano parts-and-accessories|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].  **Kit distributor:** [[KitHub|https://shop.kithub.cc/products/safecast-bgeigie-nano]]. **Contact:** info@safecast.org.
 
