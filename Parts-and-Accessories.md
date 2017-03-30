@@ -60,15 +60,13 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 
 #### Headers 
 
-You'll find these in the kit, before division of longer into smaller.
+1. One 40-pin length male header
+2. One 19-pin length male header
+3. One 10-pin length angled male header
+4. One 6-pin length female header 
+5. One 8-pin length female header
 
-1. One 40-pin length male header *(before dividing)*
-2. One 19-pin length male header *(before dividing)*
-3. One 10-pin length angled male header *(before dividing)*
-4. One 6-pin length female header *(before dividing)* 
-5. One 8-pin length female header (for OLED)
-
-*As detailed in the Manual, you should cut these four header rows, as follows:*
+*As detailed in the Manual, you should cut four of these headers, as follows:*
 
 1. One 40-pin (or “leg”) length, straight, male header. Cut this row into four pieces to mount the Arduino Fio (14-pin and 8-pin), the GPS (9-pin) and the OpenLog memory unit (6-pin).
 
