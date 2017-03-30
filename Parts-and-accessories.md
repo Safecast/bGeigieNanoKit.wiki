@@ -1,14 +1,20 @@
-(Nano wiki edited by Safecast users in plain text. See [[github flavored markdown|https://help.github.com/articles/github-flavored-markdown]], [[syntax|http://daringfireball.net/projects/markdown/syntax]] and [[cheatsheet|https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]].) 8-Jan-2014, incomplete draft - specs of fasteners? *Caveat: supplier links taken from safecast site, github nano repo, devices group, assembly manual or googled.*
+# Table of Contents
 
-**A) Parts (Nano kit contents)** -- *See the Kit Assembly [[Nano Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]] placement guides and photos.*
+1. [Parts List](#parts-list)
+    1. [Large Parts](#large-parts)
+    2. [Small Parts](#small-parts)
+        1. [Resistors](#resistors)
+        2. [Small Parts on the Small Parts Placement Guide](#small-parts-on-the-small-parts-placement-guide)
+        3. [Additional Small Parts](#additional-small-parts)
+        4. [Headers](#headers)
+        5. [Fasteners and Spacers](fasteners-and-spacers)
+2. [Accessory Tools, Options, and More](accessory-tools-options-and-more) 
 
-**B) Accessory Tools, Options, and more** 
+#### Parts List
 
-***
+See the Kit Assembly [[Nano Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]] placement guides and photos.
 
-####A. Nano Kit Parts List
-
-#####__1. LARGE PARTS__
+#####Large Parts
 
 * [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]] Also available through Medcom http://nanoxpress.com/nano-parts-accessories/
 * [[Medcom IMI iRover HV board|http://nanoxpress.com/nano-parts-accessories/]]. ([[Contact Medcom|http://medcom.com/contact-international-medcom/]])
@@ -21,9 +27,9 @@
 * [[Pelican 1010 micro-case|http://www.pelican.com/cases_detail.php?Case=1010]]: strong, tight, transparent plastic, crush proof, water resistant.
 
 
-#####__2. SMALL PARTS__
+##### Small Parts
 
-#####Resistors: 
+##### Resistors: 
 *The kit contains 6 types, 11 resistors. (R1-R10, R12) as listed on the Small Parts Placement Guide.*
 
 1. 047     Ohm , x1 ;  (R7)
@@ -34,11 +40,13 @@
 6. 100   k Ohm , x1 ;  (R6)
 
 
-#####10 Small Parts *on the [[Small Parts Placement Guide|https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]]:*
+##### Small Parts on the Small Parts Placement Guide
+
+The following parts are listed on the [[Small Parts Placement Guide|https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]].
 
 1.  Capacitors, 100nF Ceramic x3  (C1, C2, C3)
 2.  Diode 1N4148 
-3.  Dual-Dipswitch . 
+3.  Dual-Dipswitch 
 4.  LED Blue  (Count)
 5.  LED Red (Log/alarm)
 6.  Piezo Buzzer (B1)
@@ -47,10 +55,12 @@
 9.  Toggle Switch  (mode)
 10.  Transistor 2sc1815 (T1)
 
-#####Additional small part(s)
+##### Additional small parts
 13. Audio port connector 3.5 mm 
 
-#####Headers:  *(in kit before division of longer into smaller)*
+##### Headers 
+
+You'll find these in the kit, before division of longer into smaller.
 
 1. One 40-pin length male header *(before dividing)*
 2. One 19-pin length male header *(before dividing)*
@@ -68,7 +78,7 @@
 
 >* One 6-pin length, female header: Cut one 3-pin length to use for connecting the iRover cable to the triple connector (see Step 02)
 
-#####Fasteners and Spacers:
+##### Fasteners and Spacers
 
 1. Black Plastic 10mm long, (x.dim?)  HEXAGONAL STANDOFFS (x12)  
 2. Clear plastic SCREWS and NUTS, to fasten black standoffs (x??)
@@ -88,7 +98,7 @@ All Nano parts are available from suppliers. *(My guess: to buy all the parts re
 
 ***
 
-####B. Accessory Tools, Options, and More:
+#### Accessory Tools, Options, and More
 *(Notes: on extra tools & hardware; also on desired or requested functions, tricked-out nanos, your custom applications...)*
 
 •	**FTDI breakout board 3.3V**, for example this [[one| https://www.sparkfun.com/products/9873]], that [[one|https://www.adafruit.com/products/284]], or another [[one|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]]. A small tool necessary for loading firmware upgrades and fixes. See the Nano wiki page [[How to setup build environment on Mac OS X|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X/_edit]].
