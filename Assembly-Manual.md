@@ -2,11 +2,13 @@
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side.jpg)
 
-To the new users of the bGeigie Nano, congratulations and welcome to the Safecast community. We're happy to be able to deliver this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
+## Introduction
 
-The kit format allows for cost savings and for DIY learning. The assembly can take as little as 3-4 hours depending on electronics skill and experience level, but beginners should probably allot about 8 hours. This assembly manual is for all users including novices, so we are trying to make these instructions clear, graphic and explicit. For some we're explaining the obvious, for others this still may not be helpful enough. If you're very experienced at assembling electronic devices, feel free to modify the order of the steps. 
+This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano). We're happy to be able to deliver this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
 
-**To buy a Nano kit or for SUPPORT**: catch-all landing page [[http://nano.safecast.org/]]; these community-edited [[nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]]; the links on the home page of Safecast website http://blog.safecast.org/;  the [[Safecast Devices Discussions and Support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. Contact info@safecast.org. 
+The kit format allows for cost savings and for DIY learning. The assembly can take as little as 3-4 hours depending on electronics skill and experience level, but beginners should probably allot about 8 hours. This assembly manual is for all users, including novices, so we are trying to make these instructions clear. If you're very experienced at assembling electronic devices, feel free to modify the order of the steps. 
+
+You can buy a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano).
 
 -----
 
@@ -15,10 +17,10 @@ The kit format allows for cost savings and for DIY learning. The assembly can ta
 
 
 #### BEFORE YOU START: 
-The LND_7317 pancake sensor is very delicate, although it looks robust. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. Since it's the single most expensive component, it would be a shame to trash it. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, before you start take time to gather tools, clear space, read the manual and turn off distractions. The assembly is not difficult but there are little details to pay attention to. Take a breath and enjoy the build.
+The LND_7317 pancake sensor is very delicate, although it looks robust. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, before you start take time to gather tools, clear space, read the manual, and turn off distractions. 
 
 #### WARNINGS: 
-Solder iron temperature should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). We hate to be a nanny, but smoke from solder is dangerous for your health, so work in a well-ventilated area please. Wear safety glasses when cutting off leads. They become needle-like projectiles that could blind you or your cat. Do not puncture the Li-Po battery. Be gentle with the kit. Some of the components are fragile, e.g. it's possible to break the wire leads from the battery accidentally. 
+The solder iron temperature should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). Smoke from solder is dangerous for your health, so work in a well-ventilated area. Wear safety glasses when cutting off leads. Do not puncture the Li-Po battery. Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
  
 ### Essential Tools: 
 * soldering iron or gun
@@ -27,7 +29,7 @@ Solder iron temperature should be about 200-350 degrees Celsius (400-650 degrees
 * needle-nosed pliers
 * nippers (for cutting component leads)
 * double-sided foam tape 
-* clear acrylic nail polish (aka "nail top coat", without glitter or other anything like that in it)
+* clear acrylic nail polish (aka "nail top coat," without glitter)
 * 3.3V FTDI cable (e.g. TTL-232R-3V3)
 
 ___
