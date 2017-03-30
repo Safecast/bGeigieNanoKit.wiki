@@ -2,6 +2,18 @@
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side.jpg)
 
+# Table of Contents
+
+1. [Introduction](#introduction)  
+2. [Before You Start](#before-you-start)
+    1. [Warnings](#warnings)
+    2. [Tools You'll Need](#tools-youll-need)  
+    3. [Sort and Check Parts](#sort-and-check-parts)  
+3. [Main Board (PCB)](#main-board-pcb)
+4. [Small Components](#small-components)
+    1. [Resistors](#resistors)
+
+
 ## Introduction
 
 This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano). We're happy to be able to deliver this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
@@ -16,13 +28,13 @@ You can buy a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmenta
 ![](https://raw.github.com/safecast/bGeigieNanoKit/0fe74739db57eaff2645784c28dcb78e88a4b2f0/nano%20manual%20named%20pics/Pieter_frustrated.jpg)
 
 
-#### BEFORE YOU START: 
+## BEFORE YOU START: 
 Although it looks robust, the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, before you start take time to gather tools, clear space, read the manual, and turn off distractions. 
 
-#### WARNINGS: 
+### WARNINGS: 
 The temperature of the soldering iron should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). Smoke from solder is dangerous for your health, so work in a well-ventilated area. Wear safety glasses when cutting off leads. Do not puncture the Li-Po battery. Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
  
-### Essential Tools: 
+### Tools You'll Need 
 * soldering iron or gun
 * solder 60/40
 * screwdriver (small Phillips-head/plus)
@@ -37,18 +49,14 @@ ___
 ![]
 (https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/assembly.jpg)
 
-##STEP 00: SORT AND CHECK PARTS 
+### Sort and Check Parts 
 The parts are packed in several smaller bags. Identify, count and check the parts against the "kitting parts list" which should be included in the kit package. Also check them against the three placement diagrams in this manual, relevant photos, and the [[kit contents wiki page|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].  If parts are missing or damaged, see the Kit Order Fulfillment (at end of manual) and Support addresses (at top of manual). 
 
-####POLARITY NOTE: 
-What is polarity and why should you care? Basically, several types of electronic components are designed to work with the current ﬂowing in one set direction only, while others can work either way. Putting a component that has polarity in the wrong way will usually only prevent the device from working properly, but in some circumstances it could fry a few things as well. So make sure your components are oriented correctly! 
-
----
 ***
 ![]
 (https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_03_Image_0002.jpg)
 
-##STEP 01: MAIN BOARD (PCB)
+## Main Board (PCB)
 Almost all the components get attached to the main board (PCB), so itʼs a good place to start. Weʼve arranged the assembly steps in a logical order as based on our experience. Of course you can change the order of some steps. Most questions can be resolved by referring to the three large diagrams, the Large Parts, Small Parts and Back Parts placement diagrams in step 01-1 and 01-2. (A paper printout of these diagrams can be handy.)
 
 While we suggest starting from components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all the components first and then solder them, others place and solder each in turn as they go.
@@ -62,10 +70,11 @@ To begin and to make handling easier, attach 4 black plastic standoffs through t
 ![]
 (https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg)
 
-##STEP 01-1: SMALL COMPONENTS: 
+## Small Components 
 All of these will go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide! You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out.
 
-**Resistors** (R1-R10, R12): The kit contains  6 types, 11 resistors in all as listed on the Small Parts Placement Guide. (There is no R11.)  Resistors have no polarity so either side can go in either hole. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe). Pay close attention to the color ID stripes as listed on the placement guide. (Doublecheck correct placement against the diagram before you solder. Soldered components are much easier to install than to remove.) If in doubt, measure them with a ohm meter. (A working multimeter is an inexpensive tool for electronics. One can master a voltmeter's basic functions with a little wiki, youtube or coaching. Search for tutorial, e.g. via http://en.wikipedia.org/wiki/Multimeter#External_links.)  If still in doubt, ask for help. 
+### Resistors
+The kit contains 11 resistors (of six types), as listed on the Small Parts Placement Guide (there is no R11).  Because resistors have no polarity, either side can go in either hole. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe). Pay close attention to the color ID stripes as listed on the placement guide. (Double check correct placement against the diagram before you solder. Soldered components are much easier to install than to remove.) If in doubt, measure them with a ohm meter. (A working multimeter is an inexpensive tool for electronics. One can master a voltmeter's basic functions by researching them on wikis or YouTube, or through coaching. Search for tutorials; you might start with the links at [http://en.wikipedia.org/wiki/Multimeter#External_links](http://en.wikipedia.org/wiki/Multimeter#External_links).  Ask for help if you need it. 
 
 
 ![]
