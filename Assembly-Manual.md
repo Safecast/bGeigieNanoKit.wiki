@@ -12,6 +12,17 @@
 3. [Main Board (PCB)](#main-board-pcb)
 4. [Small Components](#small-components)
     1. [Resistors](#resistors)
+5. [Headers and Breakouts](#headers-and-breakouts)
+    1. [Headers and Breakouts: Back](#headers-and-breakouts-back)
+    2. [Headers and Breakouts: Front](#headers-and-breakouts-front)
+6. [iRover](#iRover)
+    1. [Triple Connector](#triple-connector)
+7. [Battery](#battery)
+8. [Pancake Sensor](#pancake-sensor)
+9. [Plates and Screws](#plates-and-screws)
+10. [Pelican Case](#pelican-case)
+11. [Test Run and Diagnostics](#test-run-and-diagnostics)
+12. [Notes](#notes)
 
 
 ## Introduction
@@ -61,7 +72,7 @@ Almost all the components get attached to the main board (PCB), so itʼs a good 
 
 While we suggest starting from components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all the components first and then solder them, others place and solder each in turn as they go.
 
-Because dirt and oils can inhibit the solder bonds, it's a good idea to first wipe both sides of the PCB with isopropyl alcohol using a lint-free cloth. Handle the PCB by the edges whenever possible and avoid touching the board surfaces with your fingers.
+Because dirt and oils can inhibit the solder bonds, it's a good idea to first wipe both sides of the PCB with isopropyl alcohol using a lint-free cloth. Handle the PCB by the edges whenever possible and avoid touching the board surfaces with your fingers.
 
 To begin and to make handling easier, attach 4 black plastic standoffs through the holes in the corners of the main board ﬁrst. At each corner, insert a 10mm standoff from the upper face of the board, then screw corresponding 8mm one to it from the bottom. (Relevant photos: see the standoffs in the 4 corners of the panels in the finished product.)
 
