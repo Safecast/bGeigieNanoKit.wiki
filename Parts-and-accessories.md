@@ -28,7 +28,7 @@ See the Kit Assembly [[Nano Manual|https://github.com/Safecast/bGeigieNanoKit/wi
 
 ### Small Parts
 
-### Resistors: 
+#### Resistors: 
 *The kit contains 6 types, 11 resistors. (R1-R10, R12) as listed on the Small Parts Placement Guide.*
 
 1. 047     Ohm , x1 ;  (R7)
@@ -39,7 +39,7 @@ See the Kit Assembly [[Nano Manual|https://github.com/Safecast/bGeigieNanoKit/wi
 6. 100   k Ohm , x1 ;  (R6)
 
 
-### Small Parts on the Small Parts Placement Guide
+#### Small Parts on the Small Parts Placement Guide
 
 The following parts are listed on the [[Small Parts Placement Guide|https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]].
 
@@ -54,10 +54,10 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 9.  Toggle Switch  (mode)
 10.  Transistor 2sc1815 (T1)
 
-### Additional small parts
+#### Additional small parts
 13. Audio port connector 3.5 mm 
 
-### Headers 
+#### Headers 
 
 You'll find these in the kit, before division of longer into smaller.
 
@@ -77,7 +77,7 @@ You'll find these in the kit, before division of longer into smaller.
 
 >* One 6-pin length, female header: Cut one 3-pin length to use for connecting the iRover cable to the triple connector (see Step 02)
 
-### Fasteners and Spacers
+#### Fasteners and Spacers
 
 1. Black Plastic 10mm long, (x.dim?)  HEXAGONAL STANDOFFS (x12)  
 2. Clear plastic SCREWS and NUTS, to fasten black standoffs (x??)
