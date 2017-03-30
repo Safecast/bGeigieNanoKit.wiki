@@ -9,6 +9,7 @@
         4. [Headers](#headers)
         5. [Fasteners and Spacers](fasteners-and-spacers)
 2. [Accessory Tools, Options, and More](accessory-tools-options-and-more) 
+3. [Licenses](licenses)
 
 ## Parts List
 
@@ -28,7 +29,7 @@ See the Kit Assembly [[Nano Manual|https://github.com/Safecast/bGeigieNanoKit/wi
 
 ### Small Parts
 
-#### Resistors: 
+#### Resistors 
 *The kit contains 6 types, 11 resistors. (R1-R10, R12) as listed on the Small Parts Placement Guide.*
 
 1. 047     Ohm , x1 ;  (R7)
@@ -126,8 +127,8 @@ All Nano parts are available from suppliers. To buy all of the parts retail woul
 
 ***
 
-#####Misc.) Licenses:
-See the [[Safecast FAQ "Licenses We Use"|http://blog.safecast.org/faq/licenses/]] which includes:
+## Licenses
+See the [[Safecast FAQ "Licenses We Use" page|http://blog.safecast.org/faq/licenses/]], which includes:
 
 >**The hardware developed by Safecast is *[[open source|https://en.wikipedia.org/wiki/Open_source]]*. You are free to open, manipulate, hack, break and or improve anything.**
 
