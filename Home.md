@@ -37,6 +37,6 @@ If you get stuck, try checking this wiki documentation. You can also get help fr
 
 * [Nano landing page](http://blog.safecast.org/bgeigie-nano/) - Note that [http://nano.safecast.org/](http://nano.safecast.org/) is now aliased to this catch-all landing page for all Safecast information related to the bGeigie Nano.
 * [API](https://api.safecast.org/) - The kit uses the API to query and add to the Safecast dataset. Data submission occurs via Apple audio cord or optional XBee (Wifi or BLE-enabled) chip, or from an SD card via API menu or emailed log). For more information, see [["Sean's Useful Data"|http://blog.safecast.org/2014/01/useful-data/]]. 3 Jan 2014. 
-* [[Safecast App|https://itunes.apple.com/us/app/safecast/id571167450]] - The app uses Geiger bot, a radiation detection, mapping, and sharing app. It's currently available for iOS only. For more information, visit the [[Geiger bot documentation|https://sites.google.com/site/geigerbot/docs]].
+* [[Safecast App|https://itunes.apple.com/us/app/safecast/id571167450]] - The app uses Geiger Bot, a radiation detection, mapping, and sharing app (currently available for iOS only). For more information, visit the [[Geiger Bot documentation|https://sites.google.com/site/geigerbot/docs]].
 
 If you need further help after reviewing these links, please contact us at [info@safecast.org](mailto:info@safecast.org).
