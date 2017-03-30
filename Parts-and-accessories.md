@@ -17,15 +17,15 @@ See the Kit Assembly [[Nano Manual|https://github.com/Safecast/bGeigieNanoKit/wi
 
 ### Large Parts
 
-* [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]] Also available through Medcom http://nanoxpress.com/nano-parts-accessories/
-* [[Medcom IMI iRover HV board|http://nanoxpress.com/nano-parts-accessories/]]. ([[Contact Medcom|http://medcom.com/contact-international-medcom/]])
-* [[bGeigieNanoKit v.1.0.l PCB|http://oshpark.com/shared_projects/EElEjLq3]] (Printed Circuit Board). See the [[blog announcement|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] of Nano's purple-color Community PCB available from OSH Park. (The color of the PCB that comes with the kit is blue.)
-* [[Arduino Fio|https://www.sparkfun.com/products/10116]]
-* [[OpenLog |https://www.sparkfun.com/products/9530]]
-* [[Adafruit Ultimate GPS|https://www.adafruit.com/products/746]]
-* [[Monochrome 128x32 SPI OLED graphic display|https://www.adafruit.com/products/661]]
-* [[2000mAh 3.7V 7.4Wh Lithium Polymer battery (Li-Po)| https://www.sparkfun.com/products/8483]]
-* [[Pelican 1010 micro-case|http://www.pelican.com/cases_detail.php?Case=1010]]: strong, tight, transparent plastic, crush proof, water resistant.
+1. [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]] Also available through Medcom http://nanoxpress.com/nano-parts-accessories/
+2. [[Medcom IMI iRover HV board|http://nanoxpress.com/nano-parts-accessories/]]. ([[Contact Medcom|http://medcom.com/contact-international-medcom/]])
+3. [[bGeigieNanoKit v.1.0.l PCB|http://oshpark.com/shared_projects/EElEjLq3]] (Printed Circuit Board). See the [[blog announcement|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] of Nano's purple-color Community PCB available from OSH Park. (The color of the PCB that comes with the kit is blue.)
+4. [[Arduino Fio|https://www.sparkfun.com/products/10116]]
+5. [[OpenLog |https://www.sparkfun.com/products/9530]]
+6. [[Adafruit Ultimate GPS|https://www.adafruit.com/products/746]]
+7. [[Monochrome 128x32 SPI OLED graphic display|https://www.adafruit.com/products/661]]
+8. [[2000mAh 3.7V 7.4Wh Lithium Polymer battery (Li-Po)| https://www.sparkfun.com/products/8483]]
+9. [[Pelican 1010 micro-case|http://www.pelican.com/cases_detail.php?Case=1010]]: strong, tight, transparent plastic, crush proof, water resistant.
 
 ### Small Parts
 
