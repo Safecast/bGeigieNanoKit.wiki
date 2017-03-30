@@ -17,10 +17,10 @@ You can buy a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmenta
 
 
 #### BEFORE YOU START: 
-The LND_7317 pancake sensor is very delicate, although it looks robust. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, before you start take time to gather tools, clear space, read the manual, and turn off distractions. 
+Although it looks robust, the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, before you start take time to gather tools, clear space, read the manual, and turn off distractions. 
 
 #### WARNINGS: 
-The solder iron temperature should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). Smoke from solder is dangerous for your health, so work in a well-ventilated area. Wear safety glasses when cutting off leads. Do not puncture the Li-Po battery. Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
+The temperature of the soldering iron should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). Smoke from solder is dangerous for your health, so work in a well-ventilated area. Wear safety glasses when cutting off leads. Do not puncture the Li-Po battery. Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
  
 ### Essential Tools: 
 * soldering iron or gun
