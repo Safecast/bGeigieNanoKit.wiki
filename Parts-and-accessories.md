@@ -17,20 +17,20 @@ See the Kit Assembly [[Nano Manual|https://github.com/Safecast/bGeigieNanoKit/wi
 
 ### Large Parts
 
-1. [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]] Also available through Medcom http://nanoxpress.com/nano-parts-accessories/
-2. [[Medcom IMI iRover HV board|http://nanoxpress.com/nano-parts-accessories/]]. ([[Contact Medcom|http://medcom.com/contact-international-medcom/]])
-3. [[bGeigieNanoKit v.1.0.l PCB|http://oshpark.com/shared_projects/EElEjLq3]] (Printed Circuit Board). See the [[blog announcement|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] of Nano's purple-color Community PCB available from OSH Park. (The color of the PCB that comes with the kit is blue.)
+1. [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]]. Also available through [Medcom](http://nanoxpress.com/nano-parts-accessories/).
+2. [[Medcom IMI iRover HV board|http://nanoxpress.com/nano-parts-accessories/]]
+3. [[bGeigieNanoKit v.1.0.l PCB (printed circuit board)|http://oshpark.com/shared_projects/EElEjLq3]]. See the [[blog announcement|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] of Nano's purple-color Community PCB available from OSH Park. (The color of the PCB that comes with the kit is blue.)
 4. [[Arduino Fio|https://www.sparkfun.com/products/10116]]
 5. [[OpenLog |https://www.sparkfun.com/products/9530]]
 6. [[Adafruit Ultimate GPS|https://www.adafruit.com/products/746]]
 7. [[Monochrome 128x32 SPI OLED graphic display|https://www.adafruit.com/products/661]]
 8. [[2000mAh 3.7V 7.4Wh Lithium Polymer battery (Li-Po)| https://www.sparkfun.com/products/8483]]
-9. [[Pelican 1010 micro-case|http://www.pelican.com/cases_detail.php?Case=1010]]: strong, tight, transparent plastic, crush proof, water resistant.
+9. [[Pelican 1010 micro-case|http://www.pelican.com/cases_detail.php?Case=1010]]
 
 ### Small Parts
 
 #### Resistors 
-*The kit contains 6 types, 11 resistors. (R1-R10, R12) as listed on the Small Parts Placement Guide.*
+*The kit contains a total of 11 resistors (of six different types, listed below). 
 
 1. 047     Ohm , x1 ;  (R7)
 2. 001   k Ohm , x4 ;  (R2; R4; R10; R12)
@@ -47,12 +47,12 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 1.  Capacitors, 100nF Ceramic x3  (C1, C2, C3)
 2.  Diode 1N4148 
 3.  Dual-Dipswitch 
-4.  LED Blue  (Count)
+4.  LED Blue (Count)
 5.  LED Red (Log/alarm)
 6.  Piezo Buzzer (B1)
 7.  Push button (S5)
-8.  Switch on/off  (power)
-9.  Toggle Switch  (mode)
+8.  Switch on/off (power)
+9.  Toggle Switch (mode)
 10.  Transistor 2sc1815 (T1)
 
 #### Additional small parts
@@ -68,13 +68,13 @@ You'll find these in the kit, before division of longer into smaller.
 4. One 6-pin length female header *(before dividing)* 
 5. One 8-pin length female header (for OLED)
 
-*As detailed in the Manual, these 4 header rows are to be cut, as follows:*
+*As detailed in the Manual, you should cut these four header rows , as follows:*
 
->* One 40-pin (or “leg”) length, straight, male header. Cut this row into four pieces to mount the Arduino Fio (14-pin and 8-pin), the GPS (9-pin) and the OpenLog memory unit (6-pin).
+1. One 40-pin (or “leg”) length, straight, male header. Cut this row into four pieces to mount the Arduino Fio (14-pin and 8-pin), the GPS (9-pin) and the OpenLog memory unit (6-pin).
 
->* One 19-pin length, male header. Cut one (1x) 4-pin length for mounting the audio out jack which will be attached on the back side of the main board. Also cut four (x4) 2-pin lengths from this row.
+2. One 19-pin length, male header. Cut one (1x) 4-pin length for mounting the audio out jack which will be attached on the back side of the main board. Also cut four (x4) 2-pin lengths from this row.
 
->* One 10-pin length, angled, male header: Cut this row into a 6-pin length which will be attached to the Arduino Fio for connecting to an external cable for loading ﬁrmware, etc. From the remainder of the row cut a 3-pin length which will be attached to the backside of the board as part of the “triple connector.”
+ One 10-pin length, angled, male header: Cut this row into a 6-pin length which will be attached to the Arduino Fio for connecting to an external cable for loading ﬁrmware, etc. From the remainder of the row cut a 3-pin length which will be attached to the backside of the board as part of the “triple connector.”
 
 >* One 6-pin length, female header: Cut one 3-pin length to use for connecting the iRover cable to the triple connector (see Step 02)
 
