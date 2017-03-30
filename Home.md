@@ -29,7 +29,7 @@ If you get stuck, try checking this wiki documentation. You can also get help fr
 * The [Safecast bGeigie Nano GitHub technical archive](https://github.com/Safecast/bGeigieNanoKit/)
 * [Nano summary and licenses](https://github.com/Safecast/bGeigieNanoKit/blob/master/README.md)
 * [Safecast Devices Discussions and Support](https://groups.google.com/forum/#!forum/safecast-devices) 
-* [Safecast website](http://blog.safecast.org/). Also see the links on the homepage.
+* [Safecast website](http://blog.safecast.org/) (Also see the links on the homepage)
 * [Schematics (circuit diagrams)](https://github.com/Safecast/SafecastEagleHW/tree/master/bGeigieNanoKit) in Eagle format  
 
 ### Other Helpful Links
