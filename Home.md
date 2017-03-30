@@ -1,20 +1,29 @@
-Welcome to the bGeigieNanoKit wiki!
+Welcome to the bGeigieNanoKit wiki! This documentation will guide you through the processing of building, mounting, and using your Safecast bGeigie Nano radiation sensor.
 
-For last commits look at [https://github.com/Safecast/bGeigieNanoKit/commits/master](https://github.com/Safecast/bGeigieNanoKit/commits/master)
+You can navigate through the documentation using the sidebar menu.
 
-*(Safecast user community editing in plain text [[markdown syntax|http://daringfireball.net/projects/markdown/syntax]], [[github flavored markdown|https://help.github.com/articles/github-flavored-markdown]] and [[markdown cheatsheet|https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]])*
+For the latest commits, see [https://github.com/Safecast/bGeigieNanoKit/commits/master](https://github.com/Safecast/bGeigieNanoKit/commits/master)
 
-###[[Nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages/]]
-* [[Features/specifications of bGeigieNano|https://github.com/Safecast/bGeigieNanoKit/wiki/bGeigieNano-Features_specifications]]
-* [[Home|https://github.com/Safecast/bGeigieNanoKit/wiki]] [this page]
-* [[How to setup build environment on Mac OS X|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X]]  *(How to upgrade/load nano firmware; now includes Linux & MS-Windows users.)*
-* Kit Assembly (the [["NANO MANUAL"|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]]) 
-* [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual/]] 
-* [[Parts list|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]] (Nano kit contents); accessories; options/updates
-* [[Safety in radiation detection|https://github.com/Safecast/bGeigieNanoKit/wiki/Safety-in-radiation-detection]]
+Contribute to the Safecast user community on GitHub! You can revise and add to the documentation using [markdown syntax](http://daringfireball.net/projects/markdown/syntax).
 
-###bGeigie Nano description and support addresses: 
-* this community-edited Nano wiki (https://github.com/Safecast/bGeigieNanoKit/wiki/_pages);
+# How to Prepare for Success
+
+While we’ve designed our kits for everyone, it’s helpful if you’re familiar with a few concepts beforehand.
+
+
+
+One of these is **through-hole soldering**, a process for attaching surface mount components to a circuit board. This process involves temporarily attaching components to the board with paste, then baking the board to cement the parts together. There are many soldering tutorials available on the Internet. You may want to start with the [tutorial from Instructables](http://www.instructables.com/id/Toaster-Oven-Reflow-Soldering-BGA/).
+
+
+It may also be helpful to refer to a [glossary of electronics terms](http://www.hobbyprojects.com/dictionary/a.html) as needed.
+
+You can order a Safecast Air kit at [KitHub.cc](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).  
+
+If you wish to buy the parts, view the list of parts [here](https://github.com/Safecast/Safecast-Air/wiki/Parts-List).
+
+
+## Support 
+* This community-edited Nano wiki (https://github.com/Safecast/bGeigieNanoKit/wiki/_pages);
 * the Safecast bGeigie Nano github technical archive https://github.com/Safecast/bGeigieNanoKit/
 * Nano summary and licenses, see https://github.com/Safecast/bGeigieNanoKit/blob/master/README.md
 * Safecast Devices Discussions and Support https://groups.google.com/forum/#!forum/safecast-devices 
