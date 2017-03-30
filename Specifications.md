@@ -1,3 +1,11 @@
+## Modes
+
+| bGeigie mode         | xGeigie mode | iGeigie mode  |
+| -------------------- |--------------| ------------  |
+| mobile radiation sensor logging with display indicators for CPM and µSv/h, number of satellites locked, altitude (m), distance traversed (km), total duration of measurement (h:m) and time stamp (dd:hh:mm:ss)  |  geiger counter (no logging) with display indicators for µSv/h dose-rate (Cs137), max dose-rate, dosimeter, CPM, Bq/m2 (Cs137), time stamp and Alarm LED  | iPhone compatible output for Safecast iOS app (geiger bot): shows dose rate, mapping and can upload data realtime to Safecast API  |
+
+## Part Specifications
+
 | Part          | Description | 
 | ------------- |-------------| 
 | particulate sensor - Alphasense OPC-N2  | optical particle monitor that measures PM 1.0, 2.5, and 10 | 
