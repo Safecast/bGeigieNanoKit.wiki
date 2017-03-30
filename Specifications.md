@@ -18,11 +18,7 @@ The bGeigie Nano has three modes.
 | SD card | (OpenLog) for data storage |
 
 
-**Three system modes in one:**
-*	**bGeigie mode** – mobile radiation sensor logging with display indicators for CPM and µSv/h, number of satellites locked, altitude (m), distance traversed (km), total duration of measurement (h:m) and time stamp (dd:hh:mm:ss)
-*	**xGeigie mode** – geiger counter (no logging) with display indicators for µSv/h dose-rate (Cs137), max dose-rate, dosimeter, CPM, Bq/m2 (Cs137), time stamp and Alarm LED
-*	**iGeigie mode** – iPhone compatible output for Safecast iOS app (geiger bot): shows dose rate, mapping and can upload data realtime to Safecast API.
-*	**Hot switch** between bGeigie (logging) and xGeigie (no logging) modes (recording is paused in xGeigie)
+*	There's a **hot switch** for switching between bGeigie (logging) and xGeigie (no logging) modes. Data recording will be paused in xGeigie mode.
 *	**Dual use modular design** – main unit can be taken out of case for α-, β-detection, for careful use as surface contamination spot meter
 *	**Sensor**:  [[LND 7317|http://www.lndinc.com/products/17/]] “Pancake” Halogen-Quenched Geiger-Mueller (GM) tube; 2”; Effective diameter 1.75” (45 mm); Mica window density 1.5-2.0 mg/cm2; capable of detecting Alpha-, Beta- and Gamma-radiation. With Medcom iRover controller and HV (high voltage) supply.
 *       **Operating Range**: μSv/h**: .000 to 1,000 ; mR/hr: .000 to 100 ; CPM: 0 to 350,000 
