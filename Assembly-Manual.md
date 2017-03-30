@@ -256,7 +256,7 @@ caption: Placement of OpenLog, in relation to GPS breakout.
 * Insert the long pins of an 8-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
 * Solder the 8-pin male header to the OLED board from the top. The display will be easily removable.  
   
-NOTE: If your kit came with a Monochrome 0.96" 128x64 OLED graphic display then please read the following: This display functions identically to the other one, however the spacing of the mounting holes is different. For this reason you should skip the step in the build instructions related to installing the M2x10 metal standoffs on the PCB near the display. If you put these standoffs on the display will not fit. Without them it works fine and they are not needed for normal function, it simply won’t be bolted to the PCB  
+NOTE: If your kit came with a Monochrome 0.96" 128x64 OLED graphic display then please read the following: This display functions identically to the other one. However the spacing of the mounting holes is different. For this reason you should skip the step in the build instructions related to installing the M2x10 metal standoffs on the PCB near the display. If you put these standoffs on the display will not fit. Without them it works fine and they are not needed for normal function, it simply won’t be bolted to the PCB  
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/lcd_header_placement.jpg)
 caption: Placement of headers and standoffs for OLED 
@@ -277,10 +277,10 @@ Now is a good time to do a test powerup. See **“TEST RUN and DIAGNOSTICS”** 
 
 ***
 ***
-##STEP 02: iROVER 
+## iRover
 (The iRover is the controller board and HV (high voltage) supply for the pancake sensor) 
 
-####TRIPLE CONNECTOR : 
+### Triple Connector
 (This is for connecting 3 wire leads from the iRover to the main board) 
 * Cut 3 wires to about 8 cm length, and strip both ends to leave about 5mm exposed. Tin the ends with solder to make the next steps easier. A “third hand” will deﬁnitely make these steps easier! 
 
@@ -290,25 +290,13 @@ Now is a good time to do a test powerup. See **“TEST RUN and DIAGNOSTICS”** 
 
 * Solder all three wires to the gold thin gold posts on the iRover. The wires may be different colors than shown in the photo; the important thing is to keep track of which one is connected to the positive post, which to the negative, and which to the middle. Make sure theyʼre attached in the conﬁguration shown in the picture. Itʼs easier if you bend the exposed end of the wire into a “U” shape and hook it around the post. 
 
-
-
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_headers.jpg)
 
-* Cut a 3-pin length of female header (there should be a 6-pin female header available for this at this point). Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.. 
-
-
+* Cut a 3-pin length of female header (there should be a 6-pin female header available for this at this point). Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/attaching_iRover.jpg)
 
 * The 3-pin female header will be a socket for connecting the wires to the triple-connector attached to the backside of the main board earlier (labeled “JP1”). When you connect it, make sure the wire colors are oriented correctly. Itʼs designed to be easily detachable, so you can connect it now, or wait until the following step. 
-
-
-***
-***
-##STEP 02: iROVER, contʼd 
-
-
-
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/three_plates.jpg)
 caption: Left to right: Rear plate,  Middle plate,  Front plate 
@@ -334,7 +322,7 @@ caption: iRover installed in proper orientation.
 (https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/battery-compo01.jpg)
 caption: Most kits currently ship with the 1200 mAh battery shown in "A."  Older kits used a larger 2000 mAh battery shown in "B."
 
-##STEP 03: BATTERY 
+## Battery
 The battery is a Lithium Polymer (Li-Po, Li-Poly). Older kits shipped with a 2000mAh version (labeled "B" in the photo above), newer kits use a smaller 1200mAh one (labeled "A" in the photo). Attention: the battery is encased in a mylar membrane. If punctured, the battery can be hazardous. Handle carefully!  The battery's red and black wires may be reinforced with electrical insulation tape to prevent their falling off or being pulled out. (Some say DIY reattaching a loose wire to the battery is possible, but first see the cautions and potential hazards in datasheet https://www.sparkfun.com/products/8483 and https://cdn-shop.adafruit.com/datasheets/503562+1200mah.pdf.)  Charging the new battery full with the first use is recommended. Percentage of battery charge appears in the start-screen and a graphic indicator is displayed in the bottom right during use. (In addition the PCB has a white 'reflective' pad that shows its charge thus allowing check without having to turn on the unit.) 
 
 The 2000mAh battery gives over 40 hours of continuous use and is rated for over 300 recharging cycles. Recharging is via a cable between the miniUSB port on bottom of the Fio to a USB on a computer or a correctly rated miniUSB recharger (such as https://www.sparkfun.com/products/10401).  
@@ -367,12 +355,12 @@ This step is a little tricky, so do a dry run ﬁrst before actually attaching t
 
 ***
 ***
-##STEP 04: PANCAKE SENSOR 
+## Pancake Sensor
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor_box.jpg)
 
 The pancake sensor is very delicate. Keep it in the box until you're ready to install it. Take care to protect sensor membrane during the assembly process! It should be stored face-down on a smooth surface or in the box between steps.
-Once it's been connected to the battery it also presents an slight electric shock risk (about 500 volts! Yow!), so be very careful about touching it, particularly at the iRover connection where the bare wire is soldered. And take care not to let the bare wire touch the silver metal connector. 
+Once it's been connected to the battery it also presents a slight electric shock risk (about 500 volts!), so be very careful about touching it, particularly at the iRover connection where the bare wire is soldered. And take care not to let the bare wire touch the silver metal connector. 
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor.jpg)
 This is how the sensor should look. 
@@ -409,7 +397,7 @@ NOTE:  Early versions of the bGeigie Nano included a clear plastic cover for the
 ***
 ***
 
-##STEP 05: PLATES AND SCREWS 
+## Plates and Screws
 
 Check all the plates, standoffs, screws, and nuts now to make sure everything is where it should be. It all disassembles fairly easily if you need to change something. 
 
@@ -424,7 +412,8 @@ caption: The front plate should have clear plastic screws.
 caption: The rear plate should have clear plastic nuts. 
 ***
 ***
-##STEP 06: PELICAN CASE 
+
+## Pelican Case
 The Pelican case is a standard Pelican Micro Case 1010 model. (The sticker, the manufacturer's logo label, can be peeled- and cleaned-off. Do not use acetone/solvents for cleaning off the sticker glue, it will react with and destroy the box.) The case has a (black, yellow, blue or red) removable rubber liner. A hole must be cut in this removable rubber liner to ﬁt the pancake sensor, as follows: 
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/cutting_liner.jpg)
@@ -450,7 +439,7 @@ An optional beta window can be made if desired. [See in #2 Uses in the Operation
 
 An Apple audio cord is provided for iGeigie mode update to online databases. See the "Safecast API User Manual". (In draft [[#11 “API, uploading data to Safecast” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)
 
-####Congratulations, your Nano kit assembly is finished! 
+#### Congratulations, your Nano kit assembly is finished! 
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/closed_front.jpg)
 
@@ -461,8 +450,7 @@ An Apple audio cord is provided for iGeigie mode update to online databases. See
 ***
 ***
 
-##STEP 07: TEST RUN and DIAGNOSTICS 
-**MID-ASSEMBLY TEST POWERUP: **
+## Test Run and Diagnostics
 
 !! IMPORTANT: Make sure you're running the most recent firmware. You can download it at:
 https://github.com/Safecast/bGeigieNanoKit
@@ -479,7 +467,7 @@ If you've just ﬁnished assembling the main board, including the breakouts, it'
 
 Plug the battery connector to the Fio. 
 
-Turn the power switch to ON 
+Turn the power switch to ON. 
 
 What appears on the display may change with ugrades to the ﬁrmware. With ﬁrmware version XXXX, in a moment, the display should show: 
 
@@ -505,8 +493,6 @@ This completes the basic test. The following steps describe additional tests:
 
 ***
 ***
-
-##STEP 07: TEST RUN and DIAGNOSTICS, contʼd: 
  
 **ADDITIONAL TESTS:** 
 
@@ -526,7 +512,7 @@ This completes the basic test. The following steps describe additional tests:
 ***
 ***
 
-##MISCELLANEOUS: 
+## Notes
 
 ***PARAMETER SETTINGS:*** The micro-SD card that ships with the bGeigie Nano contains two pre-set ﬁles, CONFIG.TXT for communication rate and SAFECAST.TXT for certain operating parameters. The parameters are defined in [[source|https://github.com/Safecast/bGeigieNanoKit/blob/master/NanoSetup.cpp]] and to be listed elsewhere in this [[nano-wiki|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]] -- in the [[Nano Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]]. Edit the parameters accordingly.    Keep a backup of your 2 files in case the micro-SD card becomes damaged or corrupted. Default settings are available online in their [[safecast github folder|https://github.com/Safecast/bGeigieNanoKit/tree/master/SD%20card]].
 
