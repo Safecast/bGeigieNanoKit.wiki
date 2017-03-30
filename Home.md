@@ -18,7 +18,7 @@ It may also be helpful to refer to a [glossary of electronics terms](http://www.
 
 You can order a Safecast bGeigie Nano kit at [KitHub.cc](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano).  
 
-If you wish to buy the parts, view the list of parts **[here](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano)**.
+If you wish to buy the parts, view the list of parts **[here](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories)**.
 
 
 ## Support 
