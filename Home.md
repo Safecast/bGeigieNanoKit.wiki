@@ -2,7 +2,7 @@ Welcome to the bGeigieNanoKit wiki! This documentation will guide you through th
 
 You can navigate through the documentation using the sidebar menu.
 
-For the latest commits, see [https://github.com/Safecast/bGeigieNanoKit/commits/master](https://github.com/Safecast/bGeigieNanoKit/commits/master)
+For the latest commits, see [https://github.com/Safecast/bGeigieNanoKit/commits/master](https://github.com/Safecast/bGeigieNanoKit/commits/master).
 
 Contribute to the Safecast user community on GitHub! You can revise and add to the documentation using [markdown syntax](http://daringfireball.net/projects/markdown/syntax).
 
