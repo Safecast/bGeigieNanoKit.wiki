@@ -1,10 +1,8 @@
-##  bGeigie Nano Kit Assembly - ideas and guide 
-
+##  bGeigie Nano Kit Assembly Instructions, Version 6b (revised March 2017)
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side.jpg)
 
-#### bGeigie Nano kit assembly instructions, v6a (revised May 9, 2014)
-To the new users of the bGeigie Nano, congratulations and welcome to the Safecast community. We're happy to be able to deliver this high-performance geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
+To the new users of the bGeigie Nano, congratulations and welcome to the Safecast community. We're happy to be able to deliver this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
 
 The kit format allows for cost savings and for DIY learning. The assembly can take as little as 3-4 hours depending on electronics skill and experience level, but beginners should probably allot about 8 hours. This assembly manual is for all users including novices, so we are trying to make these instructions clear, graphic and explicit. For some we're explaining the obvious, for others this still may not be helpful enough. If you're very experienced at assembling electronic devices, feel free to modify the order of the steps. 
 
