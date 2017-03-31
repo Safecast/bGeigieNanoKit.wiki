@@ -40,7 +40,7 @@ You can buy a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmenta
 
 
 ## BEFORE YOU START: 
-Although it looks robust, the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, before you start take time to gather tools, clear space, read the manual, and turn off distractions. 
+Although it looks robust, the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, take time to gather tools, clear space, read the manual, and turn off distractions before you start. 
 
 ### WARNINGS: 
 The temperature of the soldering iron should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). Smoke from solder is dangerous for your health, so work in a well-ventilated area. Wear safety glasses when cutting off leads. Do not puncture the Li-Po battery. Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
@@ -61,7 +61,11 @@ ___
 (https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/assembly.jpg)
 
 ### Sort and Check Parts 
-The parts are packed in several smaller bags. Identify, count and check the parts against the "kitting parts list" which should be included in the kit package. Also check them against the three placement diagrams in this manual, relevant photos, and the [[kit contents wiki page|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].  If parts are missing or damaged, see the Kit Order Fulfillment (at end of manual) and Support addresses (at top of manual). 
+The parts are packed in several smaller bags. 
+
+1. Identify, count and check the parts against the "kitting parts list" which should be included in the kit package. 
+2. Also check them against the three placement diagrams in this manual, relevant photos, and the [[kit contents wiki page|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].  
+3. If parts are missing or damaged, please contact us at [info@safecast.org](mailto:info@safecast.org).
 
 ***
 ![]
