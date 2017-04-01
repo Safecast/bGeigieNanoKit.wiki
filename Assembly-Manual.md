@@ -72,44 +72,51 @@ The parts are packed in several smaller bags.
 (https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_03_Image_0002.jpg)
 
 ## Main Board (PCB)
-Nearly all of the components attach to the main board (PCB), so itʼs a good place to start. You can resolve most questions by referring to the three large diagrams -- the Large Parts, Small Parts and Back Parts placement diagrams in step 01-1 and 01-2. (A paper printout of these diagrams can be handy.)
+Nearly all of the components attach to the main board (PCB), so itʼs a good place to start. You can resolve most questions by referring to the three large diagrams -- the Large Parts, Small Parts and Back Parts placement diagrams below (a paper printout of these diagrams can be handy).
 
 While we suggest starting from components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all the components first and then solder them, others place and solder each in turn as they go.
 
-Because dirt and oils can inhibit the solder bonds, it's a good idea to first wipe both sides of the PCB with isopropyl alcohol using a lint-free cloth. Handle the PCB by the edges whenever possible and avoid touching the board surfaces with your fingers.
+1. Because dirt and oils can inhibit the solder bonds, it's a good idea to first wipe both sides of the PCB with isopropyl alcohol using a lint-free cloth. Handle the PCB by the edges whenever possible and avoid touching the board surfaces with your fingers.
 
-To begin and to make handling easier, attach 4 black plastic standoffs through the holes in the corners of the main board ﬁrst. At each corner, insert a 10mm standoff from the upper face of the board, then screw corresponding 8mm one to it from the bottom. (Relevant photos: see the standoffs in the four corners of the panels in the finished product.)
+2. To begin and to make handling easier, attach four black plastic standoffs through the holes in the corners of the main board ﬁrst. 
+3. At each corner, insert a 10mm standoff from the upper face of the board. 
+4. Screw corresponding 8mm one to it from the bottom (relevant photos: see the standoffs in the four corners of the panels in the finished product).
 
 ***
 ***
-![]
-(https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg)
+
+[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]]
 
 ## Small Components 
-All of these will go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide! You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out.
+All of these will go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out.
 
 ### Resistors
-The kit contains 11 resistors (of six types), as listed on the Small Parts Placement Guide (there is no R11).  Because resistors have no polarity, either side can go in either hole. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe). Pay close attention to the color ID stripes as listed on the placement guide. (Double check correct placement against the diagram before you solder. Soldered components are much easier to install than to remove.) If in doubt, measure them with a ohm meter. (A working multimeter is an inexpensive tool for electronics. One can master a voltmeter's basic functions by researching them on wikis or YouTube, or through coaching. Search for tutorials; you might start with the links at [http://en.wikipedia.org/wiki/Multimeter#External_links](http://en.wikipedia.org/wiki/Multimeter#External_links).  Ask for help if you need it. 
+The kit contains 11 resistors (of six types), as listed on the Small Parts Placement Guide (there is no R11).  Because resistors have no polarity, either side can go in either hole. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe). Pay close attention to the color ID stripes as listed on the placement guide. (Double check correct placement against the diagram before you solder. Soldered components are much easier to install than to remove.) If in doubt, measure them with an ohm meter. (A working multimeter is an inexpensive tool for electronics. One can master a voltmeter's basic functions by researching them on wikis or YouTube, or through coaching. Search for tutorials; you might start with the links at [http://en.wikipedia.org/wiki/Multimeter#External_links](http://en.wikipedia.org/wiki/Multimeter#External_links).  Ask for help if you need it. 
 
 
-![]
-(https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_1.jpg)
+[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_1.jpg]]
 
 
-* Diode (D1): Take care with the polarity (see polarity note). The little black stripe on one end of the small orangish glass part should align with the small white stripe on the component outline on the board. 
+1. Diode (D1)
+Take care with the polarity (see polarity note). The little black stripe on one end of the small orangish glass part should align with the small white stripe on the component outline on the board. 
 
-* Capacitors (C1- C3): (The ones in the photo are blue, but the ones in the kit might not be) They have two leads. These have no polarity, and can go in either way. Take care not to split them in two by bending the leads outward too much. Itʼs ok for them to ride a little high off the board. 
+2. Capacitors (C1- C3)
+The ones in the photo are blue, but the ones in the kit might not be. They have two leads. These have no polarity, and can go in either way. Take care not to split them in two by bending the leads outward too much. Itʼs ok for them to ride a little high off the board. 
 
-* LEDs ("COUNT"; "LOG/ALARM"): One each: Blue and Red. (NOTE: In the photo, the "case" or "package" of the blue LEDs is blue, while the red one is clear. Both may be clear in your kit, though, with the color indicated by marker pen. You can also try powering them up with a 3V battery to check.) 
-LEDs have polarity and must go in the proper orientation. One lead is longer than the other. This longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. Also, if you look carefully, one side of the plastic case is ﬂattened -- that's the negative (-) side. Take care not to overheat the LEDs when soldering! Wrong polarity is the most common mistake. 
-    *     Blue LED: goes in the "COUNT" spot 
-    *     Red LED: goes in the "LOG/ALARM" spot 
+3. LEDs ("COUNT"; "LOG/ALARM")
+There are two LEDs, one blue and one red. Note that in the photo, the "case" or "package" of the blue LEDs is blue, while the red one is clear. Both may be clear in your kit, though, with the color indicated by marker pen. You can also try powering them up with a 3V battery to check.
 
-* Transistor (T1): Goes in the "T1" spot. It has three leads, which need to be spread a bit to ﬁt. It needs to be mounted matching the shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram. 
+LEDs have polarity and must go in the proper orientation. One lead is longer than the other. This longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. Also, if you look carefully, one side of the plastic case is ﬂattened -- that's the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake. 
+    3a. Place the blue LED in the "COUNT" spot.
+    3b. Place the red LED in the "LOG/ALARM" spot. 
+
+4. Transistor (T1)
+Place the transistor in the "T1" spot. It has three leads, which you'll need to spread a bit in order for them to ﬁt. Mount the transistor so that its shape matches the corresponding shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram. 
  
-![]
-(https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_2.jpg)
-**Switches:** (There are four switches. Some have labels above them on the top panel, nearby on the PCB board or on the component itself. Once the Nano is built, the labels are more readable when the case is open and the power is off.) 
+[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_2.jpg]]
+
+5. Switches
+There are four switches. Some have labels above them on the top panel, nearby on the PCB board or on the component itself. Once you've built the Nano, the labels will be more legible when the case is open and the power is off.) 
 
 * Dual DIP switch (SW1) goes in the "SW1" spot. It has 4 pins. It should be positioned with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The correct orientation is necessary for the switch to work. [Function: dims the alarm indicators (#1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”).] 
 
