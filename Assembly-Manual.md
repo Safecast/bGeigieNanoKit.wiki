@@ -22,7 +22,10 @@
 9. [Plates and Screws](#plates-and-screws)
 10. [Pelican Case](#pelican-case)
 11. [Test Run and Diagnostics](#test-run-and-diagnostics)
-    1. [Additional Tests](#additional-tests) 
+    1. [Counter Function](#counter-function)
+    2. [SD Card](#sd-card)
+    3. [GPS Lock](#gps-lock)
+    4. [Battery](#battery)
 12. [Notes](#notes)
 
 
@@ -526,18 +529,25 @@ This completes the basic test. The following steps describe additional tests.
  
 ### Additional Tests 
 
-5. To test the counter function with the sensor not connected, use a knife blade or other small piece of metal to make a brief connection between the plus and middle pins on the triple connector. The blue COUNT LED should light, the speaker should click softly, and the display will show counts each time the pins are touched. (If the blue LED does not blink, it was probably installed with the polarity reversed. Another possibility is that the polarity of the diode (D1) is wrong. Check those, and if necessary remove and solder them again.) 
+#### Counter Function 
+
+To test the counter function with the sensor disconnected, use a knife blade or other small piece of metal to make a brief connection between the plus and middle pins on the triple connector. The blue COUNT LED should light, the speaker should click softly, and the display will show counts each time the pins are touched. 
+
+If the blue LED does not blink, it was probably installed with the polarity reversed. Another possibility is that the polarity of the diode (D1) is wrong. Check those, and if necessary remove and solder them again. 
  
-6. Test the SD card:  
-6a. Since the card is only detected at startup, switch the power off ﬁrst.  
+#### SD Card  
 
-6b. Insert the card  
+1. Because the card is only detected at startup, switch the power off ﬁrst.  
+2. Insert the card.
+3. When the unit powers up, a date/time reading should appear at the bottom of the left column (where NO SD CAD was before), but it will not be correct until the GPS has locked. 
 
-6c. When the unit powers up, a date/time reading should appear at the bottom of the left column (where NO SD CAD was before), but it will not be correct until the GPS has locked. 
+#### GPS Lock
 
-7.Test the GPS lock: Put the unit near a window while it is powered up. In a minute or two (maybe longer) the "No GPS " indicator will change to indicate the number of satellites it has locked to (such as "4 [upcaret]"). A height reading should also appear, such as "3m." Nano goes into GPS reset procedure without SD card at boot time since firmware 1.3.0, so to test GPS lock, make sure SD card is inserted (see also nano operational manual).
+Test the GPS lock by putting the unit near a window while it is powered up. In a minute or two (maybe longer) the "No GPS " indicator will change to indicate the number of satellites it has locked to (such as "4 [upcaret]"). A height reading should also appear, such as "3m." Since firmware version 1.3.0, Nano initiates a GPS reset procedure when there's no SD card at boot time. To test the GPS lock, make sure you've inserted the SD card first (see the Nano Operational Manual for more information).
 
-8. Test charging the battery: Attach a mini usb cable to the Fio, then to a computer or USB charger. A yellow charge light should glow visibly underneath the Fio. It will go out when the battery is fully charged. 
+#### Battery
+
+To test charging the battery, attach a mini USB cable to the Fio, then to a computer or USB charger. A yellow charge light should glow visibly underneath the Fio. It will go out when the battery is fully charged. 
 
 ***
 ***
