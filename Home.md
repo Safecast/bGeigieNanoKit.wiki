@@ -14,7 +14,7 @@ While we’ve designed our kits for everyone, it’s helpful if you’re familia
 One of these is **through-hole soldering**, a process for attaching surface mount components to a circuit board. This process involves temporarily attaching components to the board with paste, then baking the board to cement the parts together. There are many soldering tutorials available on the Internet. You may want to start with the [tutorial from Instructables](http://www.instructables.com/id/Toaster-Oven-Reflow-Soldering-BGA/).
 
 
-Another concept to be mindful of is polarity. Some electronic components are designed to work with the current ﬂowing in one direction only, while others can work with current flowing either way. Inserting a polarized component the wrong way will usually only prevent the device from working properly. In some cases, however, it could also damage components. It's important to orient components correctly for this reason.
+Another concept to be mindful of is **polarity**. Some electronic components are designed to work with the current ﬂowing in one direction only, while others can work with current flowing either way. Inserting a polarized component the wrong way will usually only prevent the device from working properly. In some cases, however, it could also damage components. It's important to orient components correctly for this reason.
 
 
 It may also be helpful to refer to a [glossary of electronics terms](http://www.hobbyprojects.com/dictionary/a.html) as needed.
