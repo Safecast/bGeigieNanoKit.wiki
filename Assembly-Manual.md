@@ -15,7 +15,7 @@
         2. [Headers and Breakouts](#headers-and-breakouts)
             1. [Headers and Breakouts: Back](#headers-and-breakouts-back-side)
             2. [Headers and Breakouts: Front](#headers-and-breakouts-front-side)
-4. [iRover](#iRover)
+4. [iRover](#irover)
     1. [Triple Connector](#triple-connector)
 7. [Battery](#battery)
 8. [Pancake Sensor](#pancake-sensor)
@@ -188,7 +188,7 @@ The male headers have long pins on one side and short pins on the other. In most
 Although most of the headers and breakouts attach to the front of the main board, you'll attach one component to the back side (in addition to the audio out jack, if you're using one). Itʼs easier to do these ﬁrst. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_10_Image_0001.jpg]]
-**iRover connector a.k.a. “triple connector”**
+**iRover connector, a.k.a. “triple connector”**
 (This connector is for connecting three wire leads from the iRover sensor controller and HV (high voltage) supply board to the main board)
 
 1. Solder a 3-pin angled header to the bottom of the board, in the position labeled “JP1.” You must insert the 3-pin connector from the underside of the main board, in the spot marked "JP1," and solder it from the upper side of the board. Note this iRover connector must be attached before attaching the OpenLog, which fits right on the other side of the main board!! 
@@ -297,79 +297,85 @@ Now is a good time to do a test power-up. See **“TEST RUN and DIAGNOSTICS”**
 ***
 ***
 ## iRover
-(The iRover is the controller board and HV (high voltage) supply for the pancake sensor) 
+The iRover is the controller board and HV (high voltage) supply for the pancake sensor. 
 
 ### Triple Connector
-(This is for connecting 3 wire leads from the iRover to the main board) 
-* Cut 3 wires to about 8 cm length, and strip both ends to leave about 5mm exposed. Tin the ends with solder to make the next steps easier. A “third hand” will deﬁnitely make these steps easier! 
 
+The triple connector connects three wire leads from the iRover to the main board. 
 
+1. Cut three wires to about 8 cm length, and strip both ends to leave about 5mm exposed. Tin the ends with solder to make the next steps easier. A “third hand” will deﬁnitely make these steps easier! 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_wiring.jpg]]
 
-* Solder all three wires to the gold thin gold posts on the iRover. The wires may be different colors than shown in the photo; the important thing is to keep track of which one is connected to the positive post, which to the negative, and which to the middle. Make sure theyʼre attached in the conﬁguration shown in the picture. Itʼs easier if you bend the exposed end of the wire into a “U” shape and hook it around the post. 
+2. Solder all three wires to the gold thin gold posts on the iRover. The wires may be different colors than shown in the photo; the important thing is to keep track of which one is connected to the positive post, which to the negative, and which to the middle. Make sure theyʼre attached in the conﬁguration shown in the picture. Itʼs easier if you bend the exposed end of the wire into a “U” shape and hook it around the post. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_headers.jpg]]
 
-* Cut a 3-pin length of female header (there should be a 6-pin female header available for this at this point). Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.
+3. Cut a 3-pin length of female header (there should be a 6-pin female header available for this at this point). Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/attaching_iRover.jpg]]
 
-* The 3-pin female header will be a socket for connecting the wires to the triple-connector attached to the backside of the main board earlier (labeled “JP1”). When you connect it, make sure the wire colors are oriented correctly. Itʼs designed to be easily detachable, so you can connect it now, or wait until the following step. 
+4. The 3-pin female header will be a socket for connecting the wires to the triple-connector attached to the backside of the main board earlier (labeled “JP1”). When you connect it, make sure the wire colors are oriented correctly. Itʼs designed to be easily detachable, so you can connect it now, or wait until the following step. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/three_plates.jpg]]
 caption: Left to right: Rear plate,  Middle plate,  Front plate 
 
-Both the battery and the iRover get attached to the middle acrylic plate (the one with an etched outline of the pancake sensor on it). This can actually be done in any order, but weʼll continue with mounting the iRover ﬁrst. 
+Both the battery and the iRover get attached to the middle acrylic plate (the one with an etched outline of the pancake sensor on it). You can do this in any order, but weʼll continue with mounting the iRover ﬁrst. 
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_positioning.jpg]]
 caption: Standoffs for iRover attached to middle plate 
 
-* Remove the paper backing from the middle plate and orient it as shown in the photo. Attach two 5mm stainless steel standoffs to the two small holes near the bottom of the plate (not the corner holes!). Attach them with stainless steel screws inserted from the back of the plate. 
+5. Remove the paper backing from the middle plate and orient it as shown in the photo. 
+6. Attach two 5mm stainless steel standoffs to the two small holes near the bottom of the plate (not the corner holes!). Attach them with stainless steel screws inserted from the back of the plate. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_attachment.jpg]]
 caption: iRover installed in proper orientation. 
 
-* Position the iRover board on the standoffs, and attach it with two nuts. Make sure the side of the iRover that has the label is facing up, and the thick red wire with the black connector is to the left. 
+7. Position the iRover board on the standoffs, and attach it with two nuts. Make sure the side of the iRover that has the label is facing up, and the thick red wire with the black connector is to the left. 
 * We find it works best to attach the stainless-steel standoffs to the middle plate by inserting the screwpost through the plate and attaching a nut from the rear.  The iRover itself can be connected to the posts using the screws afterward.  This makes it easier to adjust its position slightly if desired. [Note the current photo shows it differently, with the nuts on top, but we will update this photo soon.]
 
-* Now is a good time to attach the front plate (the one with the SAFECAST logo, which covers the front side of the main board). Use plastic screws through the four holes in the corner to attach it to the black plastic standoffs. Use pliers to tighten all the standoffs. 
+8. Attach the front plate (the one with the SAFECAST logo, which covers the front side of the main board). Use plastic screws through the four holes in the corner to attach it to the black plastic standoffs. Use pliers to tighten all the standoffs. 
 ***
 ***
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/battery-compo01.jpg]]
-caption: Most kits currently ship with the 1200 mAh battery shown in "A."  Older kits used a larger 2000 mAh battery shown in "B."
+Caption: Most kits currently ship with the 1200 mAh battery shown in "A."  Older kits used a larger 2000 mAh battery shown in "B."
 
 ## Battery
-The battery is a Lithium Polymer (Li-Po, Li-Poly). Older kits shipped with a 2000mAh version (labeled "B" in the photo above), newer kits use a smaller 1200mAh one (labeled "A" in the photo). Attention: the battery is encased in a mylar membrane. If punctured, the battery can be hazardous. Handle carefully!  The battery's red and black wires may be reinforced with electrical insulation tape to prevent their falling off or being pulled out. (Some say DIY reattaching a loose wire to the battery is possible, but first see the cautions and potential hazards in datasheet https://www.sparkfun.com/products/8483 and https://cdn-shop.adafruit.com/datasheets/503562+1200mah.pdf.)  Charging the new battery full with the first use is recommended. Percentage of battery charge appears in the start-screen and a graphic indicator is displayed in the bottom right during use. (In addition, the PCB has a white 'reflective' pad that shows its charge thus allowing check without having to turn on the unit.) 
+The battery is a Lithium Polymer (Li-Po, Li-Poly). Older kits shipped with a 2000mAh version (labeled "B" in the photo above), newer kits use a smaller 1200mAh one (labeled "A" in the photo). 
+
+Attention: the battery is encased in a mylar membrane. If punctured, the battery can be hazardous. Handle carefully!  
+
+The battery's red and black wires may be reinforced with electrical insulation tape to prevent them from falling off or being pulled out. (Some say DIY reattaching a loose wire to the battery is possible, but first see the cautions and potential hazards in the [product datasheet](https://www.sparkfun.com/products/8483). Charging the new battery full with the first use is recommended. The percentage of battery charge appears on the start screen, and a graphic indicator displays at the bottom right during use. (In addition, the PCB has a white 'reflective' pad that shows its charge, thus allowing you to check without having to turn on the unit.) 
 
 The 2000mAh battery gives over 40 hours of continuous use and is rated for over 300 recharging cycles. Recharging is via a cable between the miniUSB port on the bottom of the Fio to a USB on a computer or a correctly rated miniUSB recharger (such as [https://www.sparkfun.com/products/10401](https://www.sparkfun.com/products/10401)).  
 
 Caution: NEVER charge the Nano while the unit is ON. The Nano Power switch MUST be turned OFF before charging to avoid permanent damage to the charge circuit. (Do not connect a miniUSB cable from a power-ON USB source without first turning Power OFF on the Nano.) Replace a broken battery with the same rating. If larger batteries are used the Nano charge circuit may overheat. 
 
-This step is a little tricky, so do a dry run ﬁrst before actually attaching the battery with foam tape! 
+This step is a little tricky. We recommend doing a dry run ﬁrst before actually attaching the battery with foam tape. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/battery_location.jpg]]
 
-* Place the partly assembled Nano face down, i.e. with the backside of the main board facing up. Orient it as shown so the triple connector is at the bottom. Cut the thin protective plastic sheet to an appropriate size, and lay it on top of the main board to prevent the battery from accidentally getting punctured.
-* Place a couple of strips of the double-sided foam tape on the battery as shown in the photo. Stick one side of the tape to the battery, but DO NOT peel the other side of the tape yet! Lay the battery on the main board with the wires extending to the left. 
+1. Place the partly assembled Nano face down, i.e. with the back side of the main board facing up. Orient it as shown so the triple connector is at the bottom. 
+2.Cut the thin protective plastic sheet to an appropriate size, and lay it on top of the main board to prevent the battery from accidentally getting punctured.
+3. Place a couple of strips of the double-sided foam tape on the battery as shown in the photo. Stick one side of the tape to the battery, but DO NOT peel the other side of the tape yet. Lay the battery on the main board with the wires extending to the left. 
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_placement_over_battery.jpg]]
 
-* Test-ﬁt the middle plate, using the black plastic corner standoffs for positioning. The iRover should be facing up. Make note of the position of the battery. 
-* When youʼre sure the battery will be located properly, remove the middle plate, peel the foam tape, and carefully put the middle plate back in place sticking it to the battery. Make sure the thin plastic protective sheet is between the battery and the circuit board. Push on the plate gently to get the tape to stick. Remove the taped together plate and battery from over the circuit board and press them together firmly to make the tape connection secure. 
+4. Test-ﬁt the middle plate, using the black plastic corner standoffs for positioning. The iRover should be facing up. Make note of the position of the battery. 
+5. When youʼre sure the battery will be located properly, remove the middle plate, peel the foam tape, and carefully put the middle plate back in place sticking it to the battery. Make sure the thin plastic protective sheet is between the battery and the circuit board. Push on the plate gently to get the tape to stick. Remove the taped together plate and battery from over the circuit board and press them together firmly to make the tape connection secure. 
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_wire_feedthrough.jpg]] 
 
-* Thread the wires for the triple connector through the slot in the middle plate. Itʼs easier if you give the wires a couple of twists ﬁrst. Connect the 3-pin female header/socket to the triple connector on the back of the main board, as described in the “triple connector” step on p. 16: make sure itʼs oriented so the red wire connects to the positive pin, the black to the negative, and the green in the middle. 
-* Thread the battery cable down so it will be easy to connect to the battery port on the Fio. But DO NOT connect the battery yet! (The Nano power switch is down, off.)
+6. Thread the wires for the triple connector through the slot in the middle plate. Itʼs easier if you give the wires a couple of twists ﬁrst. Connect the 3-pin female header/socket to the triple connector on the back of the main board, as described in the “triple connector” step on p. 16: make sure itʼs oriented so the red wire connects to the positive pin, the black to the negative, and the green in the middle. 
+7. Thread the battery cable down so it will be easy to connect to the battery port on the Fio. But DO NOT connect the battery yet! (The Nano power switch is down, off.)
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_plate_install.jpg]]
 
-* Attach the remaining black plastic standoffs to the corners of the middle plate, and tighten them. 
-* Position the rear plate on the standoffs, but donʼt attach it yet. It will be used to help position the pancake sensor in the following step.
+8. Attach the remaining black plastic standoffs to the corners of the middle plate, and tighten them. 
+9. Position the rear plate on the standoffs, but donʼt attach it yet. It will be used to help position the pancake sensor in the following step.
 
 ***
 ***
@@ -377,7 +383,8 @@ This step is a little tricky, so do a dry run ﬁrst before actually attaching t
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor_box.jpg]]
 
-The pancake sensor is very delicate. Keep it in the box until you're ready to install it. Take care to protect sensor membrane during the assembly process! It should be stored face-down on a smooth surface or in the box between steps.
+The pancake sensor is very delicate. Keep it in the box until you're ready to install it. Take care to protect sensor membrane during the assembly process! Store it face down on a smooth surface or in the box between steps.
+
 Once it's been connected to the battery it also presents a slight electric shock risk (about 500 volts!), so be very careful about touching it, particularly at the iRover connection where the bare wire is soldered. And take care not to let the bare wire touch the silver metal connector. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor.jpg]]
@@ -387,25 +394,28 @@ This is how the sensor should look.
 Wrecked sensor. The parts inside sure looks cool though! (Thatʼs the anode...) 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor_placement.jpg]]
-* The sensor will also be attached to the middle place with double-sided foam tape. The etched outline on the plate itself may be enough to help you position it accurately, but we recommend you do a test ﬁt using the opening in the rear plate as a guide. Attach a couple of pieces of foam tape either to the middle plate or to the bottom of the sensor, and drop the sensor into place. When youʼre sure you can do it accurately, peel the tape and drop it in place for real. Then remove the rear plate for the following steps. 
+
+* The sensor will also be attached to the middle place with double-sided foam tape. While the etched outline on the plate itself may be enough to help you position it accurately, we recommend that you do a test ﬁt using the opening in the rear plate as a guide. Attach a couple of pieces of foam tape either to the middle plate or to the bottom of the sensor, and drop the sensor into place. When youʼre sure you can do it accurately, peel the tape and drop it in place for real. Then remove the rear plate for the following steps. 
 
 It's a good idea to cover the exposed silver metal of the sensor post with shrink tubing, electrical tape, or something else that can act as an insulator, to help guard against electrical shock and shorts. [Photo to be added]
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/attaching_sensor_to_iRover.jpg]]
-* The sensor gets two connections to the iRover: the anode connection, which is the thick red wire with black connector, and the cathode connection, which is a thin, uninsulated silver wire. Unroll this carefully!
 
+The sensor gets two connections to the iRover: the anode connection, which is the thick red wire with black connector, and the cathode connection, which is a thin, uninsulated silver wire. Unroll this carefully!
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/soldering_sensor_ground.jpg]]
-* Carefully bend the silver wire around the thick post that comes out of the sensor, making sure it doesnʼt touch the bare metal surface. 
-* Depending on the version included, the iRover may have one of three kinds of attachment points for the cathode: a small wire loop, a small hole, or a metal bump. The photo shows the cathode wire soldered to a bump-type connector. If your iRover has a hole-type anode connection, it's better to try to insert the wire through it from the bottom.  If it's pushed in from the top it might accidentally puncture the battery.
-* The black connector is simply pushed onto the metal post, and should have a tight friction ﬁt. 
+1. Carefully bend the silver wire around the thick post that comes out of the sensor, making sure it doesnʼt touch the bare metal surface. 
+2. Depending on the version included, the iRover may have one of three kinds of attachment points for the cathode: a small wire loop, a small hole, or a metal bump. The photo shows the cathode wire soldered to a bump-type connector. If your iRover has a hole-type anode connection, it's better to try to insert the wire through it from the bottom.  If it's pushed in from the top it might accidentally puncture the battery.
+2. Push the black connector onto the metal post. It should have a tight friction ﬁt. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_plate_install.jpg]]
-* Now is a good time to attach the rear plate, using 4 black plastic standoffs and nuts. 
+
+3. Attach the rear plate, using four black plastic standoffs and nuts. 
 
 #### Sensor cover:  
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg]]
-The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. It can also easily be removed later if needed by using nail polish remover. 
+
+The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. If necessary, you can easily remove it later by using nail polish remover. 
 
 Use clear nail polish or "nail top coat," without glitter or other anything like that in it. Only a thin coat is needed. You should apply it to the edge of the mesh because it's easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Let it dry for about 5 minutes. 
 
@@ -416,10 +426,9 @@ NOTE:  Early versions of the bGeigie Nano included a clear plastic cover for the
 
 ## Plates and Screws
 
-Check all the plates, standoffs, screws, and nuts now to make sure everything is where it should be. It all disassembles fairly easily if you need to change something. 
+1. Check all the plates, standoffs, screws, and nuts now to make sure everything is where it should be. It all disassembles fairly easily if you need to change something. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/stackimage01.jpg]]
-
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/spacers_and_screws.jpg]]
 caption: The front plate should have clear plastic screws. 
@@ -431,23 +440,34 @@ Caption: The rear plate should have clear plastic nuts.
 ***
 
 ## Pelican Case
-The Pelican case is a standard Pelican Micro Case 1010 model. (The sticker, the manufacturer's logo label, can be peeled- and cleaned-off. Do not use acetone/solvents for cleaning off the sticker glue, it will react with and destroy the box.) The case has a (black, yellow, blue or red) removable rubber liner. A hole must be cut in this removable rubber liner to ﬁt the pancake sensor, as follows: 
+The Pelican case is a standard Pelican Micro Case 1010 model. (The sticker, the manufacturer's logo label, can be peeled off and cleaned. Do not use acetone/solvents to remove the sticker glue, as it will react with the box and destroy it.) The case has a (black, yellow, blue, or red) removable rubber liner. Cut a hole in this removable rubber liner to ﬁt the pancake sensor, as follows: 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/cutting_liner.jpg]]
-* Itʼs easiest to use the opening in the rear plate as a hole-cutting template. Push it snugly into the rubber liner, and trace the circular opening with a pen, pencil, or thin marker. Remove the liner from the case before cutting the hole in the rubber liner.
+1. Itʼs easiest to use the opening in the rear plate as a hole-cutting template. Push it snugly into the rubber liner, and trace the circular opening with a pen, pencil, or thin marker. Remove the liner from the case before cutting the hole in the rubber liner.
 
-* Use an X-acto, Olfa, or similar knife to cut the liner hole (Joeʼs half a sawed beer can of correct diameter also works as a sensor window cutter!).
+2. Use an X-acto, Olfa, or similar knife to cut the liner hole (Joeʼs half a sawed beer can of correct diameter also works as a sensor window cutter!).
 
-#### NICE! Joe's can cutter hack:
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg]]
-* Joe came up with an ingenious hack to simplify cutting nice holes for the sensor in the rubber lining of the Pelican case, which takes advantage of the fact that the sensor is almost exactly the same diameter as a standard aluminum drink can. Basically, you remove the top face of the can, using a sturdy knife or another method (actually Joe uses a razor saw), and sharpen the thick aluminum edge a bit as shown in the photo. It doesn't have to be extremely sharp to work. Place the rubber liner on a block of wood or similar surface, and use the rear acrylic plate (the one with the hole for the sensor) to gauge or mark the position of the hole. Align the can carefully, push down hard with your palm, and rotate it a couple of time slowly. This method requires a bit of a knack, but it makes the best holes!
+    As an alternative, you can use the following can cutter hack:
 
-![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/front_plate_assembly.jpg)
-* Replace the liner into the plastic case, and gently but ﬁrmly insert the assembled bGeigie Nano into the liner. Check that the sensor is properly aligned with the opening in the liner. (Alternatively, place the Nano into the liner and insert them together into the case.) It should be a very snug ﬁt. Close the case. The case closes properly when the clasp shuts tightly with a click. (If you can't completely close the case, check carefully for any jammed points, fix them, and try again.)
+    [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg]]
 
-* 8 clear neoprene feet or runners are provided in the kit to stick on the 4 corners of the top and bottom sides of the case. Theyʼre not absolutely necessary, but these pads make it easier to mount the device in many situations. 
+    Safecast community member Joe devised this hack to simplify cutting nice holes for the sensor in the rubber lining of the Pelican case, which takes advantage of the fact that the sensor is almost exactly the same diameter as a standard aluminum drink can. To use this approach: 
 
-* Strap(s)are provided to make it easier to mount the Nano on a car or other vehicle. (Meanwhile [[#10 “Mounting tips” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)
+        * Remove the top face of the can, using a sturdy knife or another method (Joe uses a razor saw).
+        * Sharpen the thick aluminum edge a bit as shown in the photo. It doesn't have to be extremely sharp to work.
+        * Place the rubber liner on a block of wood or similar surface, and use the rear acrylic plate (the one with the hole for the sensor) to gauge or mark the position of the hole. 
+        * Align the can carefully, push down hard with your palm, and rotate it a couple of time slowly. 
+
+    This method requires a bit of a knack, but it makes the best holes!
+
+  
+  [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/front_plate_assembly.jpg]]
+
+3. Replace the liner into the plastic case, and gently but ﬁrmly insert the assembled bGeigie Nano into the liner. Check that the sensor is properly aligned with the opening in the liner. (Alternatively, place the Nano into the liner and insert them together into the case.) It should be a very snug ﬁt. Close the case. The case closes properly when the clasp shuts tightly with a click. (If you can't completely close the case, check carefully for any jammed points, fix them, and try again.)
+
+4. Eight clear neoprene feet or runners are provided in the kit to stick on the four corners of the top and bottom sides of the case. Theyʼre not absolutely necessary, but these pads make it easier to mount the device in many situations. 
+
+5. Strap(s)are provided to make it easier to mount the Nano on a car or other vehicle. (Meanwhile [[#10 “Mounting tips” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)
 
 In this conﬁguration, the Nano is fully operational for most types of data gathering.
 
@@ -472,45 +492,38 @@ An Apple audio cord is provided for iGeigie mode update to online databases. See
 [https://github.com/Safecast/bGeigieNanoKit](https://github.com/Safecast/bGeigieNanoKit)
 
 If you've just ﬁnished assembling the main board, including the breakouts, it's a good idea to do a test power-up. We recommend this because it's much easier to ﬁx problems that might be due to misplaced or poorly connected components before the unit is fully assembled. The same sequence can be used for diagnostics after the entire nano is assembled. 
-1. Before connecting the battery: 
- 1a.There is a small ON/OFF switch on the underside of the Fio. Make sure that it is in the OFF position. If you didn't remember to do this before attaching the Fio, it's accessible (barely!) on the assembled unit. [photo]  If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function. 
+
+Before connecting the battery: 
+
+1. There is a small ON/OFF switch on the underside of the Fio. Make sure that it is in the OFF position. If you didn't remember to do this before attaching the Fio, it's accessible (barely!) on the assembled unit.  If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function. 
  
-1b. Remove the SD card if you've previously inserted it.  
-1c. Set the switches on the main board.:  
-1c1. DIP switch: both in ON position  
-1c2. Toggle switch: Can be in either position, but we suggest moving it to the down position (log/cpm)  
-1c3. Slider switch (power): in OFF position  
+    1. Remove the SD card if you've previously inserted it.  
+    2. Set the switches on the main board.:  
+        1. DIP switch: both in ON position  
+        2. Toggle switch: Can be in either position, but we suggest moving it to the down position (log/cpm)  
+        3. Slider switch (power): in OFF position  
 
-Plug the battery connector to the Fio. 
+2. Plug the battery connector to the Fio. 
+3. Turn the power switch to ON. 
 
-Turn the power switch to ON. 
+What appears on the display may change with upgrades to the ﬁrmware. With ﬁrmware version XXXX, the display should show: 
 
-What appears on the display may change with upgrades to the ﬁrmware. With ﬁrmware version XXXX, in a moment, the display should show: 
+    * The splash screen, with the word SAFECAST.  
+    * The welcome screen:  Unit version number  Unit ID number  Battery charge level  Mode indicator  Alarm setting  Customizable text string (useful for putting a name)  
+    * The main screen  
+        * With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected),  the main screen should display [photo]:  Left column:  0 CPM  0 uSv/hr  NO SD CARD (when the SD card is installed, this should display Date/time).  Right column:  battery charge indicator  No GPS (probably, though in certain conditions it may lock quickly and show the number of GPS satellites it's  receiving signals from)  ---m (height)  XXhXXm (elapsed time) 
+        * With the toggle switch in the up position (Bqm2/uSv/h), the display should show:  Only one column:  0uSv/hr  0CPM 0Bq/m2, alternating with Mx=0 (max reading since reset) Ds=0 (cumulative dose since reset)  NO SD CARD, etc, as above  
+    * Several LEDs should illuminate:  
+        * The red power light should be glowing visibly glow beneath the upper end of the Fio  
+        * A small red LED on the GPS breakout should blink
+        * A small blue LED on the OpenLog light should blink 
 
-4a. The splash screen, with the word SAFECAST.  
-
-4b. The welcome screen:  Unit version number  Unit ID number  Battery charge level  Mode indicator  Alarm setting  Customizable text string (useful for putting a name)  
-
-4c. The main screen  
-
-4c1. With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected),  the main screen should display [photo]:  Left column:  0 CPM  0 uSv/hr  NO SD CARD (when the SD card is installed, this should display Date/time).  Right column:  battery charge indicator  No GPS (probably, though in certain conditions it may lock quickly and show the number of GPS satellites it's  receiving signals from)  ---m (height)  XXhXXm (elapsed time) 
- 
-4c2. With the toggle switch in the up position (Bqm2/uSv/h), the display should show:  Only one column:  0uSv/hr  0CPM 0Bq/m2, alternating with Mx=0 (max reading since reset) Ds=0 (cumulative dose since reset)  NO SD CARD, etc, as above  
-  
-4d. Several LEDs should illuminate:  
-
-4d1. the red power light should be glowing visibly glow beneath the upper end of the Fio;  
-
-4d2. A small red LED on the GPS breakout should blink;  
-
-4d3. A small blue LED on the OpenLog light should blink 
-
-This completes the basic test. The following steps describe additional tests: 
+This completes the basic test. The following steps describe additional tests. 
 
 ***
 ***
  
-**ADDITIONAL TESTS:** 
+### Additional Tests 
 
 5. To test the counter function with the sensor not connected, use a knife blade or other small piece of metal to make a brief connection between the plus and middle pins on the triple connector. The blue COUNT LED should light, the speaker should click softly, and the display will show counts each time the pins are touched. (If the blue LED does not blink, it was probably installed with the polarity reversed. Another possibility is that the polarity of the diode (D1) is wrong. Check those, and if necessary remove and solder them again.) 
  
