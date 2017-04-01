@@ -93,7 +93,7 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 
 For those sourcing their own parts: 
 
-1. Open [[Templates for laser cutter|https://github.com/Safecast/bGeigieNanoKit/blob/master/lasercut%20files/standard%20nano%20editable.ai]].
+1. Open [[the GitHub repository containing templates for laser cutting|https://github.com/Safecast/bGeigieNanoKit/blob/master/lasercut%20files/standard%20nano%20editable.ai]].
 2. Click on RAW to download the  *"standard+nano+editable.ai"* file from GitHub. (A simple trick to view this *.ai* adobe illustrator format is to rename the extension from *.ai* to *.pdf* and then open it with your PDF reader.) 
 3. The average thickness of the three plates is 2.0mm. (According to Pieter on devices group: if all three are 2.5mm, that may be too much [what with possible extras like wireless battery recharger and BLEBee Xbee socket option] the Pelican case won't close. 1.5mm will work better. Or cut one of the plates (recommends the middle plate) from 2.5 and the other from 1.5mm to get a better "fit".) If you need access to a laser-cutting machine or address of a reasonable web order service, google search and ask around locally. Query technical cognoscenti on the devices group or email support at [info@safecast.org](mailto:info@safecast.org).
 
