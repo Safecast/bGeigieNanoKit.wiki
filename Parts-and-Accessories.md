@@ -55,7 +55,7 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 9.  Toggle Switch (mode)
 10.  Transistor 2sc1815 (T1)
 
-#### Additional small parts
+#### Additional Small Parts
 13. Audio port connector 3.5 mm 
 
 #### Headers 
@@ -92,7 +92,13 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 For those sourcing their own parts: open [[Templates for laser cutter|https://github.com/Safecast/bGeigieNanoKit/blob/master/lasercut%20files/standard%20nano%20editable.ai]]. (The link is also given on the nano catch-all page http://blog.safecast.org/bgeigie-nano/.) Click on RAW to download the  *"standard+nano+editable.ai"* file from GitHub. (A simple trick to view this *.ai* adobe illustrator format is to rename the extension from *.ai* to *.pdf* and then open it with pdf reader.) The average thickness of the three plates is 2.0mm. (According to Pieter on devices group: if all three are 2.5mm, that may be too much [what with possible extras like wireless battery recharger and BLEBee Xbee socket option] the Pelican case won't close. 1.5mm will work better. Or cut one of the plates (recommends the middle plate) from 2.5 and the other from 1.5mm to get a better "fit".) If you need access to a laser-cutting machine or address of a reasonable web order service, google search and ask around locally. Query technical cognoscenti on the devices group or email support at [info@safecast.org](mailto:info@safecast.org).
 
 - - - - - 
-All Nano parts are available from suppliers. To buy all of the parts retail would likely cost at least as much as the price of kit, which includes a $75.00 donation to Safecast in the distributor Medcom's [[bGeigie Nano Kit order|https://medcom.com/product/bgeigie-nano-geiger-counter-kit/]]. As of 7 Mar 2014, the Nano Kit is also available through [[Amazon|http://bit.ly/bgeigie]] from Geiger Counters, at $450.00 + $5.49 shipping in USA.)*
+***KIT ORDER FULFILLMENT:*** To request missing/replacement kit part(s) by air mail, contact [info@safecast.org](info@safecast.org). (If you're in a hurry, search your local and web DIY electronics sources, e.g. [[sparkfun|https://www.sparkfun.com/categories]].) See the [[Parts List|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]] (wiki page draft).
+
+All Nano parts are available from suppliers. To buy all of the parts retail would likely cost at least as much as the price of kit. 
+
+***DISTRIBUTOR:*** As of April 1, 2017, the Nano Kit is available through [[Amazon|http://bit.ly/bgeigie]] from Geiger Counters. 
+
+Alternatively, you can acquire parts separately and source your own kit. All parts are available off the shelf. A purple version [[bGeigie Nano PCB|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] is available at [[OSH PARK|http://oshpark.com/shared_projects/EElEjLq3]]. The [[IMI iRover board and LND 7317 GM tube|http://nanoxpress.com/nano-parts-accessories/]] are available at [[IMI Medcom|http://medcom.com/contact-international-medcom/]]. See [[Parts and accessories|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].
 
 ***
 
