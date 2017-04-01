@@ -89,10 +89,14 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 8. LASER CUT PANELS (3 cut plates: rear, middle, front). 
 
 
-For those sourcing their own parts: open [[Templates for laser cutter|https://github.com/Safecast/bGeigieNanoKit/blob/master/lasercut%20files/standard%20nano%20editable.ai]]. (The link is also given on the nano catch-all page http://blog.safecast.org/bgeigie-nano/.) Click on RAW to download the  *"standard+nano+editable.ai"* file from GitHub. (A simple trick to view this *.ai* adobe illustrator format is to rename the extension from *.ai* to *.pdf* and then open it with pdf reader.) The average thickness of the three plates is 2.0mm. (According to Pieter on devices group: if all three are 2.5mm, that may be too much [what with possible extras like wireless battery recharger and BLEBee Xbee socket option] the Pelican case won't close. 1.5mm will work better. Or cut one of the plates (recommends the middle plate) from 2.5 and the other from 1.5mm to get a better "fit".) If you need access to a laser-cutting machine or address of a reasonable web order service, google search and ask around locally. Query technical cognoscenti on the devices group or email support at [info@safecast.org](mailto:info@safecast.org).
+For those sourcing their own parts: 
+
+1. Open [[Templates for laser cutter|https://github.com/Safecast/bGeigieNanoKit/blob/master/lasercut%20files/standard%20nano%20editable.ai]].
+2. Click on RAW to download the  *"standard+nano+editable.ai"* file from GitHub. (A simple trick to view this *.ai* adobe illustrator format is to rename the extension from *.ai* to *.pdf* and then open it with your PDF reader.) 
+3. The average thickness of the three plates is 2.0mm. (According to Pieter on devices group: if all three are 2.5mm, that may be too much [what with possible extras like wireless battery recharger and BLEBee Xbee socket option] the Pelican case won't close. 1.5mm will work better. Or cut one of the plates (recommends the middle plate) from 2.5 and the other from 1.5mm to get a better "fit".) If you need access to a laser-cutting machine or address of a reasonable web order service, google search and ask around locally. Query technical cognoscenti on the devices group or email support at [info@safecast.org](mailto:info@safecast.org).
 
 - - - - - 
-***KIT ORDER FULFILLMENT:*** To request missing/replacement kit part(s) by air mail, contact [info@safecast.org](info@safecast.org). (If you're in a hurry, search your local and web DIY electronics sources, e.g. [[sparkfun|https://www.sparkfun.com/categories]].) See the [[Parts List|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]] (wiki page draft).
+***KIT ORDER FULFILLMENT:*** To request missing/replacement kit part(s) by air mail, contact [info@safecast.org](info@safecast.org). (If you're in a hurry, search your local and web DIY electronics sources, e.g. [[sparkfun|https://www.sparkfun.com/categories]].) See the [[Parts List|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].
 
 All Nano parts are available from suppliers. To buy all of the parts retail would likely cost at least as much as the price of kit. 
 
@@ -105,9 +109,16 @@ Alternatively, you can acquire parts separately and source your own kit. All par
 ## Accessory Tools, Options, and More
 *(Notes: on extra tools & hardware; also on desired or requested functions, tricked-out nanos, your custom applications...)*
 
-* FTDI breakout board 3.3V, for example this [[one| https://www.sparkfun.com/products/9873]], that [[one|https://www.adafruit.com/products/284]], or another [[one|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]]. A small tool necessary for loading firmware upgrades and fixes. See the Nano wiki page [[How to setup build environment on Mac OS X|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X/_edit]].
+* FTDI breakout board 3.3V
+Here are a few options:
+- [[one| https://www.sparkfun.com/products/9873]]
+- [[one|https://www.adafruit.com/products/284]]
+- [[one|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]]. 
 
-* [[Pocket AVR Programmer|https://www.sparkfun.com/products/9825]] for technical users to program the Nano firmware. (See [“Setup System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie “Setup System on Mac OS X”) on the [[bGeigie README.md|https://github.com/Safecast/SafecastBGeigie]], visit your local hackerspace, network with nano cognoscenti on devices group, read the Arduino programming manuals on sites like Arduino, adafruit, sparkfun, etc.)
+A small tool necessary for loading firmware upgrades and fixes. See the Nano wiki page [[How to Set Up the Build Environment on Mac OS X|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X/_edit]].
+
+* [[Pocket AVR Programmer|https://www.sparkfun.com/products/9825]] 
+This is for technical users to program the Nano firmware. (See [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie “Setup System on Mac OS X”) on the [[bGeigie README.md|https://github.com/Safecast/SafecastBGeigie]], visit your local hackerspace, network with nano cognoscenti on devices group, read the Arduino programming manuals on sites like Arduino, adafruit, sparkfun, etc.)
 
 * Wireless Low-voltage Bluetooth option: [[BLEBee v1.0.1 board|http://www.seeedstudio.com/depot/bluetooth-bee-p-598.html]]  and iOS app [[BLExplr|https://itunes.apple.com/us/app/blexplr/id524018027?mt=8]] designed by Dr. Michael Kroll. Also see the [[product page|http://www.mkroll.mobi/?page_id=1070]]; the [[BLEBee product forum|http://forum.mkroll.mobi/]], and; [[Safecast announcement|https://www.facebook.com/media/set/?set=a.628182673894097.1073741830.196772350368467&type=1]]. (Although BLE can talk to any Bluetooth 4.0, the BLExplr iOS apps work only in BLE-enabled apple devices. Similarly the Safecast Geigerbot is only in iOS.)
 
