@@ -13,7 +13,7 @@
 
 ## Parts List
 
-See the [Nano Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL) for placement guides and photos.
+See the [Nano Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/Assembly-Manual) for placement guides and photos.
 
 ### Large Parts
 
