@@ -39,7 +39,7 @@ You can buy a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmenta
 ![](https://raw.github.com/safecast/bGeigieNanoKit/0fe74739db57eaff2645784c28dcb78e88a4b2f0/nano%20manual%20named%20pics/Pieter_frustrated.jpg)
 
 
-## BEFORE YOU START: 
+## Before You Start: 
 Although it looks robust, the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, take time to gather tools, clear space, read the manual, and turn off distractions before you start. 
 
 ### WARNINGS: 
@@ -104,7 +104,7 @@ The ones in the photo are blue, but the ones in the kit might not be. They have 
 3. LEDs ("COUNT"; "LOG/ALARM")
 There are two LEDs, one blue and one red. Note that in the photo, the "case" or "package" of the blue LEDs is blue, while the red one is clear. Both may be clear in your kit, though, with the color indicated by marker pen. You can also try powering them up with a 3V battery to check.
 
-LEDs have polarity and must go in the proper orientation. One lead is longer than the other. This longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. Also, if you look carefully, one side of the plastic case is ﬂattened -- that's the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake. 
+> LEDs have polarity and must go in the proper orientation. One lead is longer than the other. This longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. Also, if you look carefully, one side of the plastic case is ﬂattened -- that's the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake. 
     3a. Place the blue LED in the "COUNT" spot.
     3b. Place the red LED in the "LOG/ALARM" spot. 
 
