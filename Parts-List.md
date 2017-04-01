@@ -117,13 +117,13 @@ A small tool necessary for loading firmware upgrades and fixes. See the Nano wik
 
 Here are a few options:
 
-- [[one| https://www.sparkfun.com/products/9873]]
-- [[one|https://www.adafruit.com/products/284]]
-- [[one|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]] 
+- [[SparkFun FTDI Basic Breakout - 3.3V| https://www.sparkfun.com/products/9873]]
+- [[Adafruit FTDI Friend + extras - v1.0|https://www.adafruit.com/products/284]]
+- [[GearMo USB to 3.3v TTL Header like FTDI TTL-232R-3V3 with Windows 10 Support|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]] 
 
 * [[Pocket AVR Programmer|https://www.sparkfun.com/products/9825]] 
 
-This is for technical users to program the Nano firmware. (See [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie “Setup System on Mac OS X”) on the [[bGeigie README.md|https://github.com/Safecast/SafecastBGeigie]], visit your local hackerspace, network with nano cognoscenti on devices group, read the Arduino programming manuals on sites like Arduino, Adafruit, SparkFun, etc.)
+This is for technical users to program the Nano firmware. (See [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie) on the [[bGeigie README.md|https://github.com/Safecast/SafecastBGeigie]], visit your local hackerspace, network with nano cognoscenti on devices group, read the Arduino programming manuals on sites like Arduino, Adafruit, SparkFun, etc.)
 
 * Wireless Low-voltage Bluetooth Option
 
