@@ -85,20 +85,20 @@ During step 4, after about 10 seconds, the display will show a message "NO SD CA
 Kalin wrote: “The grid on the pancake sensor is only useful when you take the unit out of the Pelican to look for surface contamination (alpha/beta). The grid itself has a very small shielding effect, mostly for alpha/beta and weak gamma. Given the standard +/- 15% accuracy of the unit, you can ignore it.” 
 “Averaging two different Nanos --you should only compare long-term counting (e.g. number of counts for 10 minutes). “ 
 
-To proceed further, you will need to update the device's firmware. 
+To proceed further, you will need to make sure you've [updated the device's firmware](https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-Update-the-Firmware). 
  
-######Alarm: al=### cpm setting , indicators, dip switches:
-- Speaker "clicks" and small Blue LED “Count” blinks (pulse flicker) for each pulse from the geiger tube. It can be dimmed by putting the DIP switch #1 Off.
+### Alarm
+- Speaker "clicks" and small Blue LED “Count” blinks (pulse flicker) for each pulse from the Geiger tube. It can be dimmed by setting DIP switch #1 to Off.
 - small Red LED “Log/Alarm”  flickers on pulse, remains lit on alarm. It will only glow if: GPS is locked, SD card is present, battery has more than 10% charge left, unit is on for one minute, geiger tube is providing a pulse). It can be dimmed by putting the DIP switch #2 Off.
 - the Piezo buzzer *[?? known bug? "It gets quieter over time. We're investigating changing the drive frequency of the buzzer which may help make the buzzer louder in general."]*
 
 
-#####DATA LOG
-* In recording mode the data log file is written to the micro-SD card. A key to the fields of the Data Log is given in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. Below is excerpt of example there of a logged *Radiation Data* Sentence with Device #300. (The github README also gives an example of *Device Status Sentence*, a hardware message mentioned here in passing.) 
+### DATA LOG
+* In recording mode, the data log file writes to the micro SD card. A key to the fields of the Data Log is available in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. 
 
 >**DATA LOG FILE FORMAT**
 
->The data is formatted similarly to NMEA sentences that GPS uses. It always starts with a $ and ends with a*. Following the star is a checksum.
+>The data is formatted similarly to NMEA sentences that GPS uses. It always starts with a $ and ends with a*. A checksum follows the star.
 
 >RADIATION DATA SENTENCE: This is the basic message containing the geo-located radiation measurement.
 
@@ -142,7 +142,7 @@ To proceed further, you will need to update the device's firmware.
 
 *(For possible updates, see the current [[README.md|https://github.com/Safecast/SafecastBGeigie/blob/master/README.md]] in the technical github, the source of above data format.)*
 
-Data log file name is made of 3 parts: #### the did number, ## month and ##  date (log initiated). For example "21080716.LOG" the data log for unit 2108 on 16 July. For space constraints the file date property is 01/01/2000, but every line has UTC time date stamp reading.  The log file name may appear out a day because of time zones dateline.
+Data log file name is made of three parts: #### the did number, ## month and ##  date (log initiated). For example "21080716.LOG" the data log for unit 2108 on 16 July. For space constraints the file date property is 01/01/2000, but every line has UTC time date stamp reading.  The log file name may appear out a day because of time zones dateline.
  
 A data log or section starts with several #-beginning comment lines: version number and deadtime...
 
@@ -169,25 +169,7 @@ A definition of [[dead time|http://en.wikipedia.org/wiki/Dead_time]] reads "For 
 
 Other Files on the MicroSD Card:  The micro-SD card is delivered with apple disc system files and folders which filenames begin with a dot. [Non-Apple devices users can delete these apple system files. Although there's plenty of space to leave the small files on the 2gb Micro-SD card. Main thing -- keep the two Nano configuration files.] 
 
-####7. Mounting on person, vehicle, stand, etc.
 
-Mobile sensor -- the Log mode display also shows height (m), distance traversed (km) and duration of measurement (hh:mm) The log file UTC date/time, TZ header, GPS coordinates, readings,… *[Mounting examples need editing and photos.]*
-
-**Car** Close window on straps. Tie straps to interior anchor, inside bar over window. In a blog there’s mention of child inadvertently opening back seat window and the bGeigie falling off the care, but it was recovered without damage. Don’t rely on window lock, but tie the strap to anchor.
-
-**Bicycle ** (See photos and film clip with bGeigie Nano with extra options (wireless, air quality sensors, bicycle exercise sensors) http://www.youtube.com/watch?feature=player_embedded&v=nHpVq1szhz0  at Tokyo Maker Faire Nov 3rd-4th 2013 https://groups.google.com/forum/?hl=en#!topic/safecast-japan/2DqAoqkWAn8
-
-**Carry, bag or pack attachment** 
-
-**Underwater** 
-
-**Helicopter drone** http://blog.safecast.org/2013/05/safecast-air-force-drone-program/
-
-**Airplane passenger** - strap onto utility tray near a window.  Pieter wrote: >”Some of you have asked how to mount a bGeigie [as a passenger in commercial flight]. The attached pictures are self explanatory. In this case the unit remained GPS lock even with the tray in the downward position. The key trick is to get the nano to lock onto the GPS -- this only works as long as you have a window seat and typically requires the unit to be very near to the window to get a good lock and may take a few minutes - after that the unit can be a little further a way (30-40cm) as long as there's a good 'view' from the unit to the window. Airplanes are very well shielded, and the ease of getting a good lock may vary from airplane model to exact seat location. Like use of all electronic equipment, please follow the instructions of the airline during take off, in flight and landing. < Pieter IMG_7688.jpg  ; IMG_7689.jpg
-
-**Snow** http://blog.safecast.org/2012/02/measuring-radiation-in-snow/ 
-
-**Baby carriage** (Baby can kick Nano out when you’re not looking. Keep Nano fastened.. The height from ground setting is preset at 1 meter for car window. (On 2nd thought the Nano is not a baby toy given possible contamination in sampling.)
 
 
 ####8. Safecast API: Uploading data to Safecast dataset via your API**
