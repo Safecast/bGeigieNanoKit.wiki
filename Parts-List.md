@@ -25,7 +25,7 @@ See the [Nano Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/A
 6. [[Adafruit Ultimate GPS|https://www.adafruit.com/products/746]]
 7. [[Monochrome 128x32 SPI OLED graphic display|https://www.adafruit.com/products/661]]
 8. [[2000mAh 3.7V 7.4Wh Lithium Polymer battery (Li-Po)| https://www.sparkfun.com/products/8483]]
-9. [[Pelican 1010 micro-case|http://www.pelican.com/cases_detail.php?Case=1010]]
+9. [[Pelican 1010 micro-case|http://www.pelican.com/us/en/product/watertight-protector-hard-cases/micro-case/standard/1010/]]
 
 ### Small Parts
 
