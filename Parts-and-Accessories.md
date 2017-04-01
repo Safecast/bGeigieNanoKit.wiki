@@ -1,6 +1,6 @@
 # Table of Contents
 
-(#parts-list)
+1. [Parts List](#parts-list)
     1. [Large Parts](#large-parts)
     2. [Small Parts](#small-parts)
         1. [Resistors](#resistors)
@@ -17,8 +17,8 @@ See the Kit Assembly [[Nano Manual|https://github.com/Safecast/bGeigieNanoKit/wi
 
 ### Large Parts
 
-1. [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]]. 
-2. Medcom IMI iRover HV board.
+1. [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]] 
+2. Medcom IMI iRover HV board
 3. [[bGeigieNanoKit v.1.0.l PCB (printed circuit board)|http://oshpark.com/shared_projects/EElEjLq3]]. See the [[blog announcement|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] of Nano's purple-color Community PCB available from OSH Park. (The color of the PCB that comes with the kit is blue.)
 4. [[Arduino Fio|https://www.sparkfun.com/products/10116]]
 5. [[OpenLog |https://www.sparkfun.com/products/9530]]
