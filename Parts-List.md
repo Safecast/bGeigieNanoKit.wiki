@@ -112,7 +112,7 @@ Alternatively, you can acquire parts separately and source your own kit. All par
 
 * FTDI breakout board 3.3V
 
-A small tool necessary for loading firmware upgrades and fixes. See the Nano wiki page [[How to Set Up the Build Environment on Mac OS X|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X/_edit]].
+A small tool necessary for loading firmware upgrades and fixes. 
 
 
 Here are a few options:
