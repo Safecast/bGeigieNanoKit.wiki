@@ -112,32 +112,29 @@ Alternatively, you can acquire parts separately and source your own kit. All par
 
 * FTDI breakout board 3.3V
 
-A small tool necessary for loading firmware upgrades and fixes. 
+    A small tool necessary for loading firmware upgrades and fixes. Here are a few options:
 
-
-Here are a few options:
-
-- [[SparkFun FTDI Basic Breakout - 3.3V| https://www.sparkfun.com/products/9873]]
-- [[Adafruit FTDI Friend + extras - v1.0|https://www.adafruit.com/products/284]]
-- [[GearMo USB to 3.3v TTL Header like FTDI TTL-232R-3V3 with Windows 10 Support|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]] 
+    - [[SparkFun FTDI Basic Breakout - 3.3V| https://www.sparkfun.com/products/9873]]
+    - [[Adafruit FTDI Friend + extras - v1.0|https://www.adafruit.com/products/284]]
+    - [[GearMo USB to 3.3v TTL Header like FTDI TTL-232R-3V3 with Windows 10 Support|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]] 
 
 * [[Pocket AVR Programmer|https://www.sparkfun.com/products/9825]] 
 
-This is for technical users to program the Nano firmware. (See [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie) on the [[bGeigie README.md|https://github.com/Safecast/SafecastBGeigie]], visit your local hackerspace, network with nano cognoscenti on devices group, read the Arduino programming manuals on sites like Arduino, Adafruit, SparkFun, etc.)
+    This is for technical users to program the Nano firmware. (See [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie) on the [[bGeigie README.md|https://github.com/Safecast/SafecastBGeigie]], visit your local hackerspace, network with nano cognoscenti on devices group, read the Arduino programming manuals on sites like Arduino, Adafruit, SparkFun, etc.)
 
 * Wireless Low-voltage Bluetooth Option
 
-[[BLEBee v1.0.1 board|http://www.seeedstudio.com/depot/bluetooth-bee-p-598.html]]  and iOS app [[BLExplr|https://itunes.apple.com/us/app/blexplr/id524018027?mt=8]] designed by Dr. Michael Kroll. 
+    [[BLEBee v1.0.1 board|http://www.seeedstudio.com/depot/bluetooth-bee-p-598.html]]  and iOS app [[BLExplr|https://itunes.apple.com/us/app/blexplr/id524018027?mt=8]] designed by Dr. Michael Kroll. 
 
-Also see the [[product page|http://www.mkroll.mobi/?page_id=1070]], the [[BLEBee product forum|http://forum.mkroll.mobi/]], and the [[Safecast announcement|https://www.facebook.com/media/set/?set=a.628182673894097.1073741830.196772350368467&type=1]]. (Although BLE can talk to any Bluetooth 4.0, the BLExplr iOS apps work only in BLE-enabled apple devices. Similarly the Safecast Geigerbot is only in iOS.)
+    Also see the [[product page|http://www.mkroll.mobi/?page_id=1070]], the [[BLEBee product forum|http://forum.mkroll.mobi/]], and the [[Safecast announcement|https://www.facebook.com/media/set/?set=a.628182673894097.1073741830.196772350368467&type=1]]. (Although BLE can talk to any Bluetooth 4.0, the BLExplr iOS apps work only in BLE-enabled apple devices. Similarly the Safecast Geigerbot is only in iOS.)
 
 * [[BoPET (Mylar) film|http://en.wikipedia.org/wiki/BoPET]] and/or Cut-Away Case for **alpha-/beta-window** or **beta/gamma window** 
 
-See Joe Moross' (jam) thread [["Beta window"|https://groups.google.com/forum/#!msg/safecast-devices/8a_aJ3otQCw/0dUudUVHXBEJ]] 14/9/2013 in devices group. "...As the plastic case blocks alpha- beta- particle radiation, a hole (40 to 45mm in diameter) for a custom alpha-/beta-window can be bored in the case over the sensor.  Emergency 'space blankets' are a good source for thin aluminized Mylar.  ...The thickness should be between 10 and 30 microns. Thinner than 10um and it's too fragile. Thicker than 30um and you'll block all the alpha particles and noticeably attenuate the betas as well. Optionally the Nano can be fitted with a beta/gamma only window, which is less fragile... You can use duck tape to seal the film over the hole as we did on the earliest bGeigies.  Or, if you want a neater appearance, try searching hobby stores for model airplane covering film. The "chrome" film is aluminized BoPET (expanded Mylar) usually 25um thick. It also has a thin layer (~5um) of thermoplastic adhesive.  Here's how it looks [[heat-sealed to a bGeigie3 prototype|http://plus.google.com/app/basic/photos/105805543171125420155/album/5912792455672511633]]. The mylar a/b window is only useful where there are sufficient airborne particles."
+    See Joe Moross' (jam) thread [["Beta window"|https://groups.google.com/forum/#!msg/safecast-devices/8a_aJ3otQCw/0dUudUVHXBEJ]] 14/9/2013 in devices group. "...As the plastic case blocks alpha- beta- particle radiation, a hole (40 to 45mm in diameter) for a custom alpha-/beta-window can be bored in the case over the sensor.  Emergency 'space blankets' are a good source for thin aluminized Mylar.  ...The thickness should be between 10 and 30 microns. Thinner than 10um and it's too fragile. Thicker than 30um and you'll block all the alpha particles and noticeably attenuate the betas as well. Optionally the Nano can be fitted with a beta/gamma only window, which is less fragile... You can use duck tape to seal the film over the hole as we did on the earliest bGeigies.  Or, if you want a neater appearance, try searching hobby stores for model airplane covering film. The "chrome" film is aluminized BoPET (expanded Mylar) usually 25um thick. It also has a thin layer (~5um) of thermoplastic adhesive.  Here's how it looks [[heat-sealed to a bGeigie3 prototype|http://plus.google.com/app/basic/photos/105805543171125420155/album/5912792455672511633]]. The mylar a/b window is only useful where there are sufficient airborne particles."
 
 * Extras to Charge Nano's Battery
 
-Small carbon footprint hikers might use an [[nPower® PEG hybrid kinetic powered charger|http://www.npowerpeg.com/new-how-it-works]] *(source: Kalin's thread on devices 20-12-2013)*. Alternatively, you can use [[Lithium/Iron Disulfide AA batteries (Li/FeS2)|http://www.batteryspace.com/prod-specs/CEV-L91.pdf]] and a 2xAA->USB charger such as the [[Arisuti ALICITY AD28S|http://www.yodobashi.com/%E3%82%A2%E3%83%AA%E3%82%B9%E3%83%86%E3%82%A3-ALICITY-AD28S-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E7%94%A8-%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E4%B9%BE%E9%9B%BB%E6%B1%A0%E4%BA%A4%E6%8F%9B%E5%BC%8F%E5%85%85%E9%9B%BB%E5%99%A8-%E5%8D%983%C3%972%E6%9C%AC%E3%82%B3%E3%83%BC%E3%83%89/pd/100000001001489695/]]. 
+    Small carbon footprint hikers might use an [[nPower® PEG hybrid kinetic powered charger|http://www.npowerpeg.com/new-how-it-works]] *(source: Kalin's thread on devices 20-12-2013)*. Alternatively, you can use [[Lithium/Iron Disulfide AA batteries (Li/FeS2)|http://www.batteryspace.com/prod-specs/CEV-L91.pdf]] and a 2xAA->USB charger such as the [[Arisuti ALICITY AD28S|http://www.yodobashi.com/%E3%82%A2%E3%83%AA%E3%82%B9%E3%83%86%E3%82%A3-ALICITY-AD28S-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3%E7%94%A8-%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E4%B9%BE%E9%9B%BB%E6%B1%A0%E4%BA%A4%E6%8F%9B%E5%BC%8F%E5%85%85%E9%9B%BB%E5%99%A8-%E5%8D%983%C3%972%E6%9C%AC%E3%82%B3%E3%83%BC%E3%83%89/pd/100000001001489695/]]. 
 
 If you need to go wireless there's a [[wireless charger (5V 500mA)|http://smart-prototyping.com/index.php?route=product%2Fproduct&path=65_80&product_id=211]] *(devices thread [[Wireless charger for bGeigieNanoKit...|https://groups.google.com/forum/?hl=en#!topic/safecast-devices]] --Kalin prefers [[Qi|http://www.qiwireless.com/]])*. If you don't have a handy spare computer USB port there's always a [[USB LiPoly Single Cell Battery Charger|https://www.sparkfun.com/products/10161]]. (If there's no possible recharge, you can always use a spare. Also bring double-sided tape, solder and tools to switch to your reserve battery. 
 
