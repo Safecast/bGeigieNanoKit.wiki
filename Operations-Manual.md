@@ -21,17 +21,25 @@
 ---- 
 
 ## Introduction
-The Safecast bGeigie Nano kit is a *geo-tagged mobile sensor of ionizing radiation* with Internet data sharing format and optional wireless capability. 
+The Safecast bGeigie Nano kit is a *geo-tagged mobile sensor of ionizing radiation*. It's equipped with Internet data sharing capability. It also has optional wireless capability. 
 
-Ionizing radiation is...
+The term "radiation" refers to energy emitted by a source. This includes light, heat, microwaves, and other types of energy. Ionizing radiation is a type radiation that has so much energy that it removes electrons from the atoms and molecules that make up air, water, and living tissue. This activity can harm the molecules in our bodies, leading to diseases like cancer. Radiation can come from either natural or man-made sources. Natural sources include radioactive rocks, elements, and a radioactive gas called radon. Man-made sources include medical diagnostic tests, such as x-rays.
 
-The Nano measures alpha, beta, and gamma radiation. Nano's maximum operating range is about 350,000cpm, or 1mSv/h (1 millisievert per hour dose rate or 1000µSv/h microsieverts per hour) (micro sometimes written with u, uSv=µSv). 
+The Nano measures alpha, beta, and gamma radiation. 
+
+Alpha Radiation - Alpha particles are charged particles that have a large mass and charge. As a result, they don't penetrate materials as easily as other types of ionizing radiation. They also don't travel very far.
+
+Beta Radiation - Beta particles are similar to electrons. They are lighter than alpha particles and travel farther, up to a few feet through air. 
+
+Gamma Radiation - Gamma particles are the most powerful form of ionizing radiation. They travel very far at the speed of light and penetrate most materials easily. Thick layers of concrete, lead, steel, or similar materials are required to stop gamma particles.
+
+The Nano's maximum operating range is about 350,000cpm, or 1mSv/h (1 millisievert per hour dose rate or 1000µSv/h microsieverts per hour) (micro sometimes written with u, uSv=µSv). 
 
 The Nano can be mounted on a car window. It can also be used in static or spot radiation detection. Nano users can submit their mobile radiation measurements to Safecast, an online global mapping system developed by Safecast and MIT Media Lab. 
 
-In addition, the Safecast Air records location, date, and time. The location data allows Safecast to map the measurements and understand the distribution of pollutants. Safecast uses the date and time information to track how PM concentrations change over time. The do-it-yourself kit allows for customization, cost savings, and learning.
+In addition, the Safecast Air records location, date, and time. The location data allows Safecast to map the measurements and understand the distribution of ionizing radiation. Safecast uses the date and time information to track how ionizing radiation concentrations change over time. The do-it-yourself kit allows for customization, cost savings, and learning.
 
-####2. LED display fields, Toggle Modes
+## LED display fields, Toggle Modes
 *[needs photos, explicit text?]*
 
 * The bGeigie Nano has two operating (display and recording) modes, controlled by the toggle switch at upper right. Label on the transparent top panel: (to the right) "bq/m^2; uS/h", (to left) "log; cpm".
@@ -41,28 +49,27 @@ In addition, the Safecast Air records location, date, and time. The location dat
 + The “down” position puts the Nano into recording (logging, mobile tracing) mode. Displayed on the OLED are indicators for CPM and µSv/h, number of satellites locked, altitude (height m), distance traversed (km), total duration of measurement (h:m) and time stamp (dd:hh:mm:ss). When bGeigie Nano is switched to recording mode, the display shows whether a micro SD memory card is inserted or not. [The photo] displays the “NO SD CARD” message, meaning no card is inserted. When a card is inserted properly, this message will disappear. 
 
 
-####3. Quick Start: Boot sequence
+## Quick Start: Boot Sequence
 
 * The power switch is a sliding switch at the lower right. To turn the unit on, slide it to the up position. First the SAFECAST logo will appear on the display as the splash screen for about one second. 
 
 * The next start-up screen has these the name of model “bGeigie Nano”, the firmware version number, battery charge level, basic settings, and the user’s name (or other customizable information) are indicated.  
 
-####4. How to measure in logging mode
+## How to Measure in Logging Mode
 * In recording (logging) mode the display also shows a lock GPS indication. When the device locks onto GPS, it show the number of satellites found, and a small red LED will glow. The picture shows the “No GPS” message. In this case, GPS lock can be achieved by placing the device near a window and waiting for a few minutes
 
-- small Red LED will only glow if: GPS is locked, SD card is present, battery has more than 10% charge left, unit is on for one minute, geiger tube is providing a pulse). It can be dimmed by putting the DIP switch #2 Off.
+- The small Red LED will only glow if: GPS is locked, SD card is present, battery has more than 10% charge left, unit is on for one minute, geiger tube is providing a pulse). It can be dimmed by putting the DIP switch #2 Off.
 
-- Speaker "clicks" and small Blue LED blinks for each pulse from the geiger tube. It can be dimmed by putting the DIP switch #1 Off.
+- The speaker "clicks" and small Blue LED blinks for each pulse from the geiger tube. It can be dimmed by putting the DIP switch #1 Off.
 
-- Red LED on GPS unit blinks every 1 second in case the GPS is not locked. After that blinks every 10 seconds once locked.
+- The red LED on GPS unit blinks every 1 second in case the GPS is not locked. After that blinks every 10 seconds once locked.
 
-- The date/time is in __UTC__ (formerly called GMT) and not in local time. (Because the system is global, it uses a single time reference, which is provided by the GPS.) The __date/time stamp__ is refreshed when a log data is written to the card, each line in file. The time stamp is used to create the LOG file name  (e.g. "21080716.LOG" example described in DATA LOG section below).  The UTC log filename may be +/- one day off from the local date of the measurement given time zones and IDL (International Date Line). The file metadata is not updated as the FAT library is slimmed down/missing features to fit in RAM. (The log's file creation date may read a default date of 01/01/2000. Sort logs by filename and not by date field.)  When uploading a log, please enter its metadata in the required fields and submit for approval. 
+- The date/time is in __UTC__ (formerly called GMT), rather than local time. The __date/time stamp__ refreshes when a log data is written to the card, each line in file. The time stamp is used to create the LOG file name  (e.g. "21080716.LOG" example described in DATA LOG section below).  The UTC log filename may be +/- one day off from the local date of the measurement given time zones and IDL (International Date Line). The file metadata is not updated as the FAT library is slimmed down/missing features to fit in RAM. (The log's file creation date may read a default date of 01/01/2000. Sort logs by filename and not by date field.)  When uploading a log, please enter its metadata in the required fields and submit for approval. 
 
 - **GPS Reset Procedure** (ver 1.3.0 and later):  1) turn off the bGeigie; 2) remove the SD card; 3) turn on the bGeigie; 4) leave it on one minute; 5) turn off again; 6) put in the SD card.
 During step 4, after about 10 seconds, the display will show a message "NO SD CARD/GPS Reset". (Powering up the unit without the SD card causes an error and a **general re-initialization including the GPS controller**.)
 
-
-####5. How to measure in surface mode
+## How to Measure in Surface Mode
 (using the Nano taken outside of its case for α- and more β-detection)
 
 - removal from its case (with or without the rubber liner)
@@ -80,7 +87,7 @@ Kalin wrote: “The grid on the pancake sensor is only useful when you take the 
 “Averaging two different Nanos --you should only compare long-term counting (e.g. number of counts for 10 minutes). “ 
 
 
-####6. microSD Files; Parameter Settings; Alarm; Data Log; 
+## microSD Files, Parameter Settings, Alarm, Data Log 
 + The __2gb micro-SD card__ that ships with the bGeigie Nano contains two pre-set ﬁles in the root directory, CONFIG.TXT for communication and SAFECAST.TXT for certain user data parameters, detailed below. If the files are corrupted or deleted from the micro-SD, the Nano will not work properly.  A new microSD card has to have FAT format and these two files in the root. Keep a backup.  Default settings are available online at: https://github.com/Safecast/bGeigieNanoKit/tree/master/SD%20card
 
 - Carefully edit the setting fields (user-name-text, time zone,...) via a micro SD card reader on a computer's USB. (The micro SD card may not be readable on a computer's card slot. Memory cards inserted in the direct SD slot on a computer may require the installation of an SDXC driver.) *Expert users may edit the calibrated nuclide efficiency fields like cpmf (counts per minute factor Cs137) with cpmn (counts per minute nuclide Cs137) -- but not for submitting data, not without first consulting the Safecast API dataset.??*
