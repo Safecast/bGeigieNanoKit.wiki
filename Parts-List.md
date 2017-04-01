@@ -8,7 +8,7 @@
         3. [Additional Small Parts](#additional-small-parts)
         4. [Headers](#headers)
         5. [Fasteners and Spacers](#fasteners-and-spacers)
-2. [Accessories and Options](accessories-and-options) 
+2. [Accessories and Options](#accessories-and-options) 
 3. [Licenses](#licenses)
 
 ## Parts List
