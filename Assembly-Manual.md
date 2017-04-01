@@ -96,7 +96,6 @@ The kit contains 11 resistors (of six types), as listed on the Small Parts Place
 
 
 1. Diode (D1)
-
     Take care with the polarity (see polarity note). The little black stripe on one end of the small orangish glass part should align with the small white stripe on the component outline on the board. 
 
 2. Capacitors (C1- C3)
