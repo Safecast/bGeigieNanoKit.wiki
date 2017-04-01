@@ -37,25 +37,24 @@ The Nano's maximum operating range is about 350,000cpm, or 1mSv/h (1 millisiever
 
 The Nano can be mounted on a car window. It can also be used in static or spot radiation detection. Nano users can submit their mobile radiation measurements to Safecast, an online global mapping system developed by Safecast and MIT Media Lab. 
 
-In addition, the Safecast Air records location, date, and time. The location data allows Safecast to map the measurements and understand the distribution of ionizing radiation. Safecast uses the date and time information to track how ionizing radiation concentrations change over time. The do-it-yourself kit allows for customization, cost savings, and learning.
-
-## LED display fields, Toggle Modes
-*[needs photos, explicit text?]*
-
-* The bGeigie Nano has two operating (display and recording) modes, controlled by the toggle switch at upper right. Label on the transparent top panel: (to the right) "bq/m^2; uS/h", (to left) "log; cpm".
-
-+ The “up” position (to the right) switches the unit into geiger counter mode without recording (no logging). Fields displayed on the OLED are indicators for uSv/h dose-rate (Cs137), max dose-rate, dosimeter, Bq/m2 display (Cs137), time stamp and Alarm LED. 
-
-+ The “down” position puts the Nano into recording (logging, mobile tracing) mode. Displayed on the OLED are indicators for CPM and µSv/h, number of satellites locked, altitude (height m), distance traversed (km), total duration of measurement (h:m) and time stamp (dd:hh:mm:ss). When bGeigie Nano is switched to recording mode, the display shows whether a micro SD memory card is inserted or not. [The photo] displays the “NO SD CARD” message, meaning no card is inserted. When a card is inserted properly, this message will disappear. 
+In addition, the Safecast Air records location, date, and time. The location data allows Safecast to map the measurements and understand the distribution of ionizing radiation. Safecast uses the date and time information to track how ionizing radiation concentrations change over time. The do-it-yourself kit allows for customization, cost savings, and learning. 
 
 
-## Quick Start: Boot Sequence
+## Powering the Device On
 
 * The power switch is a sliding switch at the lower right. To turn the unit on, slide it to the up position. First the SAFECAST logo will appear on the display as the splash screen for about one second. 
 
 * The next start-up screen has these the name of model “bGeigie Nano”, the firmware version number, battery charge level, basic settings, and the user’s name (or other customizable information) are indicated.  
 
-## How to Measure in Logging Mode
+## Overview of the Display Panel
+
+* The bGeigie Nano has two operating (display and recording) modes, controlled by the toggle switch at upper right. Label on the transparent top panel: (to the right) "bq/m^2; uS/h", (to left) "log; cpm".
+
++ The “up” position (to the right) switches the unit into Geiger counter mode without recording (no logging). Fields displayed on the OLED are indicators for uSv/h dose-rate (Cs137), max dose-rate, dosimeter, Bq/m2 display (Cs137), time stamp and Alarm LED. 
+
++ The “down” position puts the Nano into recording (logging, mobile tracking) mode. The OLED displays indicators for CPM and µSv/h, the number of satellites locked, altitude (meters), distance traversed (km), total duration of measurement (h:m), and time stamp (dd:hh:mm:ss). When bGeigie Nano is in recording mode, the display shows whether a micro SD memory card is inserted or not. 
+
+## Measuring Ionizing Radiation in Logging Mode
 * In recording (logging) mode the display also shows a lock GPS indication. When the device locks onto GPS, it show the number of satellites found, and a small red LED will glow. The picture shows the “No GPS” message. In this case, GPS lock can be achieved by placing the device near a window and waiting for a few minutes
 
 - The small Red LED will only glow if: GPS is locked, SD card is present, battery has more than 10% charge left, unit is on for one minute, geiger tube is providing a pulse). It can be dimmed by putting the DIP switch #2 Off.
@@ -69,7 +68,7 @@ In addition, the Safecast Air records location, date, and time. The location dat
 - **GPS Reset Procedure** (ver 1.3.0 and later):  1) turn off the bGeigie; 2) remove the SD card; 3) turn on the bGeigie; 4) leave it on one minute; 5) turn off again; 6) put in the SD card.
 During step 4, after about 10 seconds, the display will show a message "NO SD CARD/GPS Reset". (Powering up the unit without the SD card causes an error and a **general re-initialization including the GPS controller**.)
 
-## How to Measure in Surface Mode
+## Measuring Ionizing Radiation in Surface Mode
 (using the Nano taken outside of its case for α- and more β-detection)
 
 - removal from its case (with or without the rubber liner)
@@ -86,50 +85,7 @@ During step 4, after about 10 seconds, the display will show a message "NO SD CA
 Kalin wrote: “The grid on the pancake sensor is only useful when you take the unit out of the Pelican to look for surface contamination (alpha/beta). The grid itself has a very small shielding effect, mostly for alpha/beta and weak gamma. Given the standard +/- 15% accuracy of the unit, you can ignore it.” 
 “Averaging two different Nanos --you should only compare long-term counting (e.g. number of counts for 10 minutes). “ 
 
-
-## microSD Files, Parameter Settings, Alarm, Data Log 
-+ The __2gb micro-SD card__ that ships with the bGeigie Nano contains two pre-set ﬁles in the root directory, CONFIG.TXT for communication and SAFECAST.TXT for certain user data parameters, detailed below. If the files are corrupted or deleted from the micro-SD, the Nano will not work properly.  A new microSD card has to have FAT format and these two files in the root. Keep a backup.  Default settings are available online at: https://github.com/Safecast/bGeigieNanoKit/tree/master/SD%20card
-
-- Carefully edit the setting fields (user-name-text, time zone,...) via a micro SD card reader on a computer's USB. (The micro SD card may not be readable on a computer's card slot. Memory cards inserted in the direct SD slot on a computer may require the installation of an SDXC driver.) *Expert users may edit the calibrated nuclide efficiency fields like cpmf (counts per minute factor Cs137) with cpmn (counts per minute nuclide Cs137) -- but not for submitting data, not without first consulting the Safecast API dataset.??*
-
-- The following lists of parameters on the micro sd card is taken from the [[NanoSetup.cpp|https://github.com/Safecast/bGeigieNanoKit/blob/master/NanoSetup.cpp]]. The parameters are further mentioned with Data Log Format [ below in 6 – LED Display Fields, Toggle Modes].)
-
-#####CONFIG.TXT:#####
-The CONFIG.TXT on my nano kit sd card reads: "9600,26,3,2,1,1 baud,escape,esc#,mode,verb,echo". The default [[CONFIG.TXT|https://github.com/Safecast/bGeigieNanoKit/blob/master/SD%20card/CONFIG.TXT]] has: "9600,26,3,2". [9600 Baud rate; 26 Data bits; 3 Mark Parity (3=>bit is always logical 1); 2 stop bits (disables use of MARK parity)].
-
-
-#####SAFECAST.TXT:#####
->**nm=** User Name API User Name (or your any text) which appears on data log header line (and up to 15 characters appears on the 10 seconds start up LED display)
-
->**did=** #### Device ID (bGeigie Nano ####) the serial number on the top plate (or on the purple PCB?)
-
->**gt=** 0 Geiger Type [??]
-
->**gm=** 0 Geiger Mode [??]
-
->**cpmf=** 334 NANO_CPM_ FACTOR (Counts per Minute Detector Efficiency fFactor) 
-
->**cpmn=** Cs137 CPM Nuclide [Detector Efficiency for Cs137 reference Nuclide]
-
->**bqmf=** 37 NANO_BQM2_FACTOR (Bequerel Detector Efficiency per Meter Squared, Bq/M^2 Factor] (Bq. Eff.) preset value for counting efficiency for the Nano 
-
->**bqmn=** Cs137 BQM2 Nuclide [Detector Efficiency for Cs137 reference Nuclide]
-
->**al=** 150 Alarm threshold (in cpm)  The setting can be left blank (turned off), or set up to a maximum 99,999 CPM. [??]
-
->**tz=** +/-## Time Zone (local offset to UTC, e.g. Japan +9; Los Angeles -10) [This parameter seems superfluous to Nano's UTC GPS operation. As of v.1.2.9, the TZ is no longer mentioned in a header line in  log file. Perhaps this TZ parameter has some operation or programmable function.]  
-
->**cn=** ABC Country code [your 3-character string, eg. JPN] 
-
->**st=** 0 Sensor Type
-
->**ss=** 0 Sensor Shield
-
->**sh=** 100 Sensor eight (cm) [when if ever can should SH= be modified??]
-
->**sm=** 0 Sensor Mode
-
->**cw=** 60 Character width
+To proceed further, you will need to update the device's firmware. 
  
 ######Alarm: al=### cpm setting , indicators, dip switches:
 - Speaker "clicks" and small Blue LED “Count” blinks (pulse flicker) for each pulse from the geiger tube. It can be dimmed by putting the DIP switch #1 Off.
