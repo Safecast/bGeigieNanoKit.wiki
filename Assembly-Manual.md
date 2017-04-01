@@ -96,12 +96,15 @@ The kit contains 11 resistors (of six types), as listed on the Small Parts Place
 
 
 1. Diode (D1)
+    
     Take care with the polarity (see polarity note). The little black stripe on one end of the small orangish glass part should align with the small white stripe on the component outline on the board. 
 
 2. Capacitors (C1- C3)
+    
     The ones in the photo are blue, but the ones in the kit might not be. They have two leads. These have no polarity, and can go in either way. Take care not to split them in two by bending the leads outward too much. Itʼs ok for them to ride a little high off the board. 
 
 3. LEDs ("COUNT"; "LOG/ALARM")
+    
     There are two LEDs, one blue and one red. Note that in the photo, the "case" or "package" of the blue LEDs is blue, while the red one is clear. Both may be clear in your kit, though, with the color indicated by marker pen. You can also try powering them up with a 3V battery to check.
 
     LEDs have polarity and must go in the proper orientation. One lead is longer than the other. This longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. Also, if you look carefully, one side of the plastic case is ﬂattened -- that's the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake. 
@@ -109,17 +112,19 @@ The kit contains 11 resistors (of six types), as listed on the Small Parts Place
     3b. Place the red LED in the "LOG/ALARM" spot. 
 
 4. Transistor (T1)
+    
     Place the transistor in the "T1" spot. It has three leads, which you'll need to spread a bit in order for them to ﬁt. Mount the transistor so that its shape matches the corresponding shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram. 
  
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_2.jpg]]
 
 5. Switches
+    
     There are four switches. Some have labels above them on the top panel, nearby on the PCB board or on the component itself. Once you've built the Nano, the labels will be more legible when the case is open and the power is off.) 
 
-    5a. Dual DIP switch (SW1) 
+    1. Dual DIP switch (SW1) 
         Place the dual DIP switch in the "SW1" spot. It has 4 pins. It should be positioned with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The correct orientation is necessary for the switch to work. [Function: dims the alarm indicators (#1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”).] 
 
-    5b. Toggle switch
+    2. Toggle switch
         The toggle switch ﬁts above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with 2 pins. Solder them all in place. [Function: switches between bGeigie and xGeigie modes. Label on the transparent top panel: "bq/m^2 uS/h", "log cpm". (mode features are mentioned on the Specifications wiki page. See [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].]
 
     5c. Shift switch (S1) 
