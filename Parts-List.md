@@ -8,7 +8,7 @@
         3. [Additional Small Parts](#additional-small-parts)
         4. [Headers](#headers)
         5. [Fasteners and Spacers](#fasteners-and-spacers)
-2. [Accessory Tools, Options, and More](accessory-tools-options-and-more) 
+2. [Accessories and Options](accessories-and-options) 
 3. [Licenses](#licenses)
 
 ## Parts List
@@ -108,7 +108,7 @@ Alternatively, you can acquire parts separately and source your own kit. All par
 
 ***
 
-## Accessory Tools, Options, and More
+## Accessories and Options
 
 * FTDI breakout board 3.3V
 
@@ -141,7 +141,7 @@ Small carbon footprint hikers might use an [[nPower® PEG hybrid kinetic powered
 
 If you need to go wireless there's a [[wireless charger (5V 500mA)|http://smart-prototyping.com/index.php?route=product%2Fproduct&path=65_80&product_id=211]] *(devices thread [[Wireless charger for bGeigieNanoKit...|https://groups.google.com/forum/?hl=en#!topic/safecast-devices]] --Kalin prefers [[Qi|http://www.qiwireless.com/]])*. If you don't have a handy spare computer USB port there's always a [[USB LiPoly Single Cell Battery Charger|https://www.sparkfun.com/products/10161]]. (If there's no possible recharge, you can always use a spare. Also bring double-sided tape, solder and tools to switch to your reserve battery. 
 
-* You may also wish to add an GPS External Antenna.
+* You may also wish to add a GPS External Antenna.
 
 ***
 
