@@ -22,6 +22,7 @@
 9. [Plates and Screws](#plates-and-screws)
 10. [Pelican Case](#pelican-case)
 11. [Test Run and Diagnostics](#test-run-and-diagnostics)
+    1. [Additional Tests](#additional-tests) 
 12. [Notes](#notes)
 
 
