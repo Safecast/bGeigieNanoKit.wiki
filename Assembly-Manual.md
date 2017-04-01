@@ -96,13 +96,13 @@ The kit contains 11 resistors (of six types), as listed on the Small Parts Place
 
 
 1. Diode (D1)
-Take care with the polarity (see polarity note). The little black stripe on one end of the small orangish glass part should align with the small white stripe on the component outline on the board. 
+    Take care with the polarity (see polarity note). The little black stripe on one end of the small orangish glass part should align with the small white stripe on the component outline on the board. 
 
 2. Capacitors (C1- C3)
-The ones in the photo are blue, but the ones in the kit might not be. They have two leads. These have no polarity, and can go in either way. Take care not to split them in two by bending the leads outward too much. Itʼs ok for them to ride a little high off the board. 
+    The ones in the photo are blue, but the ones in the kit might not be. They have two leads. These have no polarity, and can go in either way. Take care not to split them in two by bending the leads outward too much. Itʼs ok for them to ride a little high off the board. 
 
 3. LEDs ("COUNT"; "LOG/ALARM")
-There are two LEDs, one blue and one red. Note that in the photo, the "case" or "package" of the blue LEDs is blue, while the red one is clear. Both may be clear in your kit, though, with the color indicated by marker pen. You can also try powering them up with a 3V battery to check.
+    There are two LEDs, one blue and one red. Note that in the photo, the "case" or "package" of the blue LEDs is blue, while the red one is clear. Both may be clear in your kit, though, with the color indicated by marker pen. You can also try powering them up with a 3V battery to check.
 
     LEDs have polarity and must go in the proper orientation. One lead is longer than the other. This longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. Also, if you look carefully, one side of the plastic case is ﬂattened -- that's the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake. 
     3a. Place the blue LED in the "COUNT" spot.
