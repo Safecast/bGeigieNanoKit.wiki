@@ -85,10 +85,10 @@ While we suggest starting from components that lie close to the board before the
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]]
 
-## Small Components 
+### Small Components 
 All of these will go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out.
 
-### Resistors
+#### Resistors
 The kit contains 11 resistors (of six types), as listed on the Small Parts Placement Guide (there is no R11).  Because resistors have no polarity, either side can go in either hole. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe). Pay close attention to the color ID stripes as listed on the placement guide. (Double check correct placement against the diagram before you solder. Soldered components are much easier to install than to remove.) If in doubt, measure them with an ohm meter. (A working multimeter is an inexpensive tool for electronics. One can master a voltmeter's basic functions by researching them on wikis or YouTube, or through coaching. Search for tutorials; you might start with the links at [http://en.wikipedia.org/wiki/Multimeter#External_links](http://en.wikipedia.org/wiki/Multimeter#External_links).  Ask for help if you need it. 
 
 
@@ -151,7 +151,7 @@ This is how the main board should look with all the small components installed:
 ***
 ***
 
-### Headers and Breakouts: 
+#### Headers and Breakouts: 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_3.jpg]]
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_4.jpg]]
@@ -184,7 +184,7 @@ The male headers have long pins on one side and short pins on the other. In most
 
 ***
 ***
-#### Back Side 
+##### Back Side 
 Although most of the headers and breakouts attach to the front of the main board, you'll attach one component to the back side (in addition to the audio out jack, if you're using one). Itʼs easier to do these ﬁrst. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_10_Image_0001.jpg]]
@@ -206,7 +206,7 @@ Although most of the headers and breakouts attach to the front of the main board
 ***
 ***
  
-#### Front Side
+##### Front Side
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_12_Image_0002.jpg]]
 (Location of the Fio on PCB)
 
@@ -230,7 +230,7 @@ Proper location of the angled male header on the Fio -- note it is inserted from
 
 Using the Fio as an alignment guide for the headers.
 
-**GPS** 
+#### GPS 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/gps_placement.jpg]]
 
