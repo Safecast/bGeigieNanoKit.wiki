@@ -1,6 +1,6 @@
-*bGeigie Nano user guide, draft. (User community editing. Plain text [[github flavored markdown|https://help.github.com/articles/github-flavored-markdown]], [[syntax|http://daringfireball.net/projects/markdown/syntax]] and [[cheatsheet|https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet]])*
+## bGeigie Nano Kit Operating Instructions (March 2017)
 
-###Table of Contents###
+# Table of Contents
 
 1.  Safecast designed Nano uses
 2.  LED display fields, Toggle Modes
@@ -9,18 +9,18 @@
 5.  How to measure in surface mode
 6.  microSD Files; Parameter Settings; Alarm; Data Log
 7.  Mounting on person, vehicle, stand, etc.
-8.   API, uploading sharing data to Safecast
-9.   Uploading data to other datasets (comparative note)
-10.  Downloading data from Safecast
-11.  iOS app -- Safecast Geiger Bot
-12.  Troubleshooting: Firmware, Hardware, Bugs, Cleaning, etc.
-13.  Warranty, Certification, Calibration, reliability, validity, units
-14.  Hardware Cautions
-15.  Resources, links, support
+8.  API, uploading sharing data to Safecast
+9.  Uploading data to other datasets (comparative note)
+10. Downloading data from Safecast
+11. iOS app -- Safecast Geiger Bot
+12. Troubleshooting: Firmware, Hardware, Bugs, Cleaning, etc.
+13. Warranty, Certification, Calibration, reliability, validity, units
+14. Hardware Cautions
+15. Resources, links, support
 
 ---- 
 
-####1. Safecast designed Nano uses
+## 1. Safecast designed Nano uses
 + __Model name__: The Safecast bGeigie Nano kit is a *geo-tagged mobile sensor of ionizing radiation* with internet data sharing format and optional wireless capability. It follows from the earlier, larger Bento Geigie. The word “bento” is Japanese for lunchbox; Geigie is cute for Geiger counter; nano followed the mini model. Together with the distributor Medcom, Safecast released the bGeigieNano kit in Spring 2013.
 
 + __Safecast background__: The design of the Nano kit mobile sensor reflects Safecast history and purpose. Although Safecast is best described by its website, especially the [[Safecast/About pages|http://blog.safecast.org/about/]], [[Safecast Japan's videos|https://vimeo.com/safecast/videos]], group forums, and own documents -- here is the essential background in 3 lines: Safecast began in Japan in response to a perceived lack of timely, open, public environmental radiation mapping information following the Fukushima nuclear accident. If the non-partisan, a-political Safecast organization has an agenda, it is in its "pro-data", “open data” banner. The slogan on the homepage header reads, *“Safecast is a global sensor network for collecting and sharing radiation measurements to empower people with data about their environments.”*
