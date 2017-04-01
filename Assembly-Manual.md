@@ -101,7 +101,7 @@ The kit contains 11 resistors (of six types), as listed on the Small Parts Place
 
 2. Capacitors (C1- C3)
     
-    The ones in the photo are blue, but the ones in the kit might not be. They have two leads. These have no polarity, and can go in either way. Take care not to split them in two by bending the leads outward too much. Itʼs ok for them to ride a little high off the board. 
+    The ones in the photo are blue, but the ones in the kit might not be. They have two leads. These have no polarity and can go in either way. Take care not to split them in two by bending the leads outward too much. Itʼs ok for them to ride a little high off the board. 
 
 3. LEDs ("COUNT"; "LOG/ALARM")
     
@@ -184,7 +184,7 @@ The male headers have long pins on one side and short pins on the other. In most
 
 ***
 ***
-##### Back Side 
+##### Headers and Breakouts: Back Side 
 Although most of the headers and breakouts attach to the front of the main board, you'll attach one component to the back side (in addition to the audio out jack, if you're using one). Itʼs easier to do these ﬁrst. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_10_Image_0001.jpg]]
@@ -197,30 +197,32 @@ Although most of the headers and breakouts attach to the front of the main board
 
 **OPTIONAL: Audio Out Jack **
 (This is for connecting an audio cable to an iPhone or another device.)
-2. Solder a 4-pin male header to the holes marked “audio out.” This means inserting the header from the backside and soldering the short pins from the front face. 
-3. Attach a thin piece of double-sided foam tape to the black plastic jack housing, and use it to hold the jack in place on the board. Double-check the orientation to make sure itʼs the same as in the photo!
-4. Solder the four header pins to the audio jack. 
-5. The audio connector might bump against a few of the OLED breakout pins on the rear of the main board; it's probably best to snip those pins off or file them down. 
+1. Solder a 4-pin male header to the holes marked “audio out.” This means inserting the header from the backside and soldering the short pins from the front face. 
+2. Attach a thin piece of double-sided foam tape to the black plastic jack housing, and use it to hold the jack in place on the board. Double-check the orientation to make sure itʼs the same as in the photo!
+3. Solder the four header pins to the audio jack. 
+4. The audio connector might bump against a few of the OLED breakout pins on the rear of the main board; it's probably best to snip those pins off or file them down. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page13.jpg]]
 ***
 ***
  
-##### Front Side
+##### Headers and Breakouts: Front Side
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_12_Image_0002.jpg]]
 (Location of the Fio on PCB)
 
-**Arduino Fio:** The Arduino Fio is a microcontroller board based on the Atmel AVR ATmega328P microcontroller. This is the programmable brain of the Nano. (Fio is the name of this version of Arduino board. FIO also stands for Funnel Input/Output. For background, see the [[Fio home page|http://arduino.cc/en/Main/ArduinoBoardFio]] on the [[arduino.cc website|http://arduino.cc/]]; also see the [[Sparkfun page|https://www.sparkfun.com/products/10116]] and [[wikipedia table of Arduinos|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].) 
+1. Arduino Fio 
+
+    The Arduino Fio is a microcontroller board based on the Atmel AVR ATmega328P microcontroller. This is the programmable brain of the Nano. (Fio is the name of this version of Arduino board. FIO also stands for Funnel Input/Output. For background, see the [[Fio home page|http://arduino.cc/en/Main/ArduinoBoardFio]] on the [[arduino.cc website|http://arduino.cc/]]; also see the [[Sparkfun page|https://www.sparkfun.com/products/10116]] and [[wikipedia table of Arduinos|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].) 
  
-NOTE: It has a small switch on the bottom side which should be turned OFF before soldering! 
+    NOTE: It has a small switch on the bottom side which should be turned OFF before soldering! 
  
-* There are four pairs of holes in the main board labeled CHG, BATT, SW, and DTR-CTS. Each gets a 2pin male header. Make sure you install these before you solder the the Fio to the board! (One of the most common problems we've seen is people forgetting to install these.) 
-*  A 14-pin length of male header goes on the left side of the Fio outline on the main board. 
-*  An 8-pin length of male header goes on the upper right side of the Fio outline. 
+2. There are four pairs of holes in the main board labeled CHG, BATT, SW, and DTR-CTS. Each gets a 2pin male header. Make sure you install these before you solder the Fio to the board (One of the most common problems we've seen is people forgetting to install these.) 
+3. A 14-pin length of male header goes on the left side of the Fio outline on the main board. 
+4. An 8-pin length of male header goes on the upper right side of the Fio outline. 
 You can use the Fio itself as an alignment guide to position the headers on the board properly. Soldering the end pins ﬁrst makes it easier to be sure everything is properly aligned. 
-*  A 6-pin length of angled male header goes on the Fio itself, in the row of holes beginning with GNDBLK and ending with DTR GRN. It is inserted from the top and soldered from the bottom (see photo). This is used to connect the Fio to a computer for programming. 
-* You can go ahead and solder the header pins to the top of the Fio now, or wait until all the headers are in place to solder the breakouts. 
-* Ensure you seat the Fio far enough down the header pins to allow enough clearance for the future bluetooth module to be installed and the enclosure lid to still be closed. The FTDI pins may also be difficult to use if attention is not paid to this positioning. 
+5. A 6-pin length of angled male header goes on the Fio itself, in the row of holes beginning with GNDBLK and ending with DTR GRN. It is inserted from the top and soldered from the bottom (see photo). This is used to connect the Fio to a computer for programming. 
+6. You can go ahead and solder the header pins to the top of the Fio now, or wait until all the headers are in place to solder the breakouts. 
+7. Ensure you seat the Fio far enough down the header pins to allow enough clearance for the future bluetooth module to be installed and the enclosure lid to still be closed. The FTDI pins may also be difficult to use if attention is not paid to this positioning. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_12_Image_0001.jpg]]
 
@@ -234,19 +236,21 @@ Using the Fio as an alignment guide for the headers.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/gps_placement.jpg]]
 
-Placement of GPS 
+Caption: Placement of GPS 
 
-(Global Positioning System receiver, which makes it possible to precisely locate where a reading was taken) 
-* A 9-pin length of male header (included in the GPS module bag) goes into the holes at the top of the "GPS" spot on the main board.
-* It's helpful to attach the GPS board with two 5mm stainless steel standoffs (long hex nuts), using two stainless steel screws and two nuts, to help keep the header properly positioned while soldering it.
-* Leaving the standoffs in place, solder the 9 pins to the top of the GPS breakout. 
-* NOTE:  The GPS unit comes with a metal battery clip. It's not needed, and in fact can cause problems if it's installed, so it's best to ignore it.
+(Global Positioning System receiver, which makes it possible to precisely locate where a reading was taken.) 
+1. A 9-pin length of male header (included in the GPS module bag) goes into the holes at the top of the "GPS" spot on the main board.
+2. It's helpful to attach the GPS board with two 5mm stainless steel standoffs (long hex nuts), using two stainless steel screws and two nuts, to help keep the header properly positioned while soldering it.
+3. Leaving the standoffs in place, solder the 9 pins to the top of the GPS breakout. 
 
-**Open Log:**
-(This writes the data to a micro-SD card) 
-* A 6-pin length of male header goes into the 6 holes at the top of the "OPEN LOG" spot on the main board; the long pins should be facing up with the OpenLog breakout held flat against the foam tape on the board.
-* Foam tape needs to be put on the main board beneath the OpenLog. This helps secure it, and prevents the microSD card from accidentally being inserted into the space between the logger and the main board. Also very importantly, it will insulate the metal face of the OpenLog from the pins of the 3-pin angled connector attached to the bottom of the mainboard, and prevent it from shorting! 
-* Once the OpenLog is secured with foam tape, solder the 6 pins of the header to the OpenLog from above (the other 4-holes remain unused).
+NOTE:  The GPS unit comes with a metal battery clip. It's not needed, and in fact can cause problems if it's installed, so it's best to ignore it.
+
+#### Open Log
+
+    (This writes the data to a micro-SD card) 
+1. A 6-pin length of male header goes into the 6 holes at the top of the "OPEN LOG" spot on the main board; the long pins should be facing up with the OpenLog breakout held flat against the foam tape on the board.
+2. Foam tape needs to be put on the main board beneath the OpenLog. This helps secure it, and prevents the microSD card from accidentally being inserted into the space between the logger and the main board. Also very importantly, it will insulate the metal face of the OpenLog from the pins of the 3-pin angled connector attached to the bottom of the mainboard, and prevent it from shorting! 
+3.Once the OpenLog is secured with foam tape, solder the 6 pins of the header to the OpenLog from above (the other 4-holes remain unused).
  (The microSD card is inserted into the microSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.)
 
 
@@ -264,11 +268,12 @@ caption: Placement of OpenLog, in relation to GPS breakout.
 ***
 ***
 
-**OLED display:** 
-(Organic Light-Emitting Diode display) There's more than one way to do this, but this is the method that has worked best for us: 
-* Solder the 8-pin female header to the holes on the main board at the top of the "LCD" spot (the leftmost one is marked DATA). 
-* Insert the long pins of an 8-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
-* Solder the 8-pin male header to the OLED board from the top. The display will be easily removable.  
+#### OLED display 
+
+    (Organic Light-Emitting Diode display) There's more than one way to do this, but this is the method that has worked best for us: 
+1. Solder the 8-pin female header to the holes on the main board at the top of the "LCD" spot (the leftmost one is marked DATA). 
+2. Insert the long pins of an 8-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
+3. Solder the 8-pin male header to the OLED board from the top. The display will be easily removable.  
   
 NOTE: If your kit came with a Monochrome 0.96" 128x64 OLED graphic display then please read the following: This display functions identically to the other one. However the spacing of the mounting holes is different. For this reason you should skip the step in the build instructions related to installing the M2x10 metal standoffs on the PCB near the display. If you put these standoffs on the display will not fit. Without them it works fine and they are not needed for normal function, it simply won’t be bolted to the PCB  
 
