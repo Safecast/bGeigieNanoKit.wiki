@@ -560,16 +560,8 @@ To test charging the battery, attach a mini USB cable to the Fio, then to a comp
 
 ***SCHEMATICS:*** available in Eagle format in their [[Safecast GitHub repository|https://github.com/Safecast/bGeigieNanoKit/tree/master/hardware]] (For help locating circuit, query the cognoscenti in the [[devices discussion and support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]].)
 
-***KIT ORDER FULFILLMENT:*** To request missing/replacement kit part(s) by air mail, contact [info@safecast.org](info@safecast.org). (If you're in a hurry, search your local and web DIY electronics sources, e.g. [[sparkfun|https://www.sparkfun.com/categories]].) See the [[Parts List|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]] (wiki page draft).
-
-***DISTRIBUTOR:*** As of April 1, 2017, the Nano Kit is also available through [[Amazon|http://bit.ly/bgeigie]] from Geiger Counters. 
-Alternatively, you can acquire parts separately and source your own kit. All parts are available off the shelf. A purple version [[bGeigie Nano PCB|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] is available at [[OSH PARK|http://oshpark.com/shared_projects/EElEjLq3]]. The [[IMI iRover board and LND 7317 GM tube|http://nanoxpress.com/nano-parts-accessories/]] are available at [[IMI Medcom|http://medcom.com/contact-international-medcom/]]. See [[Parts and accessories|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].
-
 ***CONGRATULATIONS!*** Report your build in the Devices discussion group. Help in Safecast efforts. Make good, safe use of this new tool. Enjoy!
 
 ---
 
-P.S. How long did your build take? Click on the photo for Peter Blakely's time-lapse "bGeigie nano assembly in 2 min" (29-3-2013). 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/assembly.jpg)]]
-[http://vimeo.com/62926075](http://vimeo.com/62926075)
+P.S. How long did your build take? Click on the photo for Peter Blakely's time-lapse ["bGeigie Nano assembly in 2 min"](http://vimeo.com/62926075). 
