@@ -1,6 +1,6 @@
 # Table of Contents
 
-#parts-list
+(#parts-list)
     1. [Large Parts](#large-parts)
     2. [Small Parts](#small-parts)
         1. [Resistors](#resistors)
