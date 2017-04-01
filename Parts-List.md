@@ -145,7 +145,7 @@ If you need to go wireless there's a [[wireless charger (5V 500mA)|http://smart-
 
 ***
 
-##Licenses
+## Licenses
 
 The hardware developed by Safecast is open source. You are free to open, manipulate, hack, break and or improve anything.
 
