@@ -150,7 +150,7 @@ One of the comment lines contains the deadtime. [[Deadtime|http://en.wikipedia.o
 
 Your device is designed to submit data to the Safecast database through the Safecast API. To enable data submission, you’ll need to obtain an API key. The key is a credential that gives you access to the API, much like a username and password give you access to an email account.
 
-If you’re a Safecast Air beta tester, we’ll send you the API key privately. Once the kit is out of beta testing, users will [register on the Safecast site](https://api.safecast.org/en-US/users/sign_up) to get an API key. 
+You can [register on the Safecast site](https://api.safecast.org/en-US/users/sign_up) to get an API key. 
 
 You can learn about how the Safecast API works by visiting the [API documentation](https://api.safecast.org/).
 
