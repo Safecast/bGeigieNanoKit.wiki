@@ -1,6 +1,6 @@
 ## bGeigie Nano Kit Operating Instructions (March 2017)
 
-# Table of Contents
+# Table of Contentspower
 
 1.  Introduction
 2.  LED display fields, Toggle Modes
@@ -42,11 +42,11 @@ In addition, the Safecast Air records location, date, and time. The location dat
 
 ## Powering the Device On
 
-* The power switch is a sliding switch at the lower right. To turn the unit on, slide it to the up position. First the SAFECAST logo will appear on the display as the splash screen for about one second. 
+The power switch is a sliding switch at the lower right. To turn the unit on, slide it to the up position. 
 
-* The next start-up screen has these the name of model “bGeigie Nano”, the firmware version number, battery charge level, basic settings, and the user’s name (or other customizable information) are indicated.  
+The SAFECAST logo will appear on the display as the splash screen for about one second. The next start-up screen has these the name of model “bGeigie Nano”, the firmware version number, battery charge level, basic settings, and the user’s name (or other customizable information) are indicated.  
 
-## Overview of the Display Panel
+## Switching Between Modes
 
 * The bGeigie Nano has two operating (display and recording) modes, controlled by the toggle switch at upper right. Label on the transparent top panel: (to the right) "bq/m^2; uS/h", (to left) "log; cpm".
 
@@ -94,13 +94,12 @@ To proceed further, you will need to make sure you've [updated the device's firm
 
 
 ### DATA LOG
-* In recording mode, the data log file writes to the micro SD card. A key to the fields in the Data Log is available in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. 
 
->**DATA LOG FILE FORMAT**
+In recording mode, the data log file writes to the micro SD card. A key to the fields in the Data Log is available in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. 
 
->The data is formatted similarly to the NMEA sentences that GPS uses. It always starts with a $ and ends with a*. A checksum follows the star.
+The data is formatted similarly to the NMEA sentences that GPS uses. It always starts with a $ and ends with a*. A checksum follows the star.
 
->RADIATION DATA SENTENCE: This is the basic message containing the geo-located radiation measurement.
+>Radiation Data Sentence: This is the basic message containing the geo-located radiation measurement.
 
 >EXAMPLE:
 
@@ -108,7 +107,7 @@ To proceed further, you will need to make sure you've [updated the device's firm
 
 **KEY**
 
-| Indicator | Description | Example|
+| Field | Description | Example|
 | ----- | ----------- | ---- |
 | Header   | Device model header | Mini=BMRDD, Nano=BNRDD, NX=BNXRDD. BNRDD |
 | Device ID | Device serial number | 300 |
@@ -129,9 +128,11 @@ To proceed further, you will need to make sure you've [updated the device's firm
 
 *(For possible updates, see the current [[README.md|https://github.com/Safecast/SafecastBGeigie/blob/master/README.md]] in the technical GitHub repository, the source of above data format.)*
 
-The data log file name is comprised of three parts: #### the did number, ## month and ##  date (log initiated). For example, "21080716.LOG" is the data log for the unit 2108 on 16 July. For space constraints, the file date property is 01/01/2000, but every line has UTC time date stamp reading.  The log file name may appear out a day because of time zones dateline.
+The data log file name is comprised of three parts: The DID number, the month the log was initiated, and the day the log was initiated. For example, "21080716.LOG" is the data log for the unit 2108 on 16 July. For space constraints, the file date property is 01/01/2000, but every line has UTC time date stamp reading.  The log file name may appear out a day because of time zones dateline.
  
-A data log or section starts with several #-beginning comment lines: version number and deadtime...
+A data log or section starts with several comment lines, which begin with a has sign (#).
+
+EXAMPLE:
 
 >\# NEW LOG
 
@@ -141,32 +142,27 @@ A data log or section starts with several #-beginning comment lines: version num
 
 >$BNRDD,2108,2013-12-06T13:03:58Z,22,2,115,A,3145.7607,N,03510.1975,E,734.90,V,3,908*64
 
-(Firmware version 1.1.1 printed a fourth comment line with parameter settings user name, time zone, country etc. Revised firmware probably dropped it as redundant, given the device i.d. and GPS coordinates besides the api user number and log metadata location.)  
- 
->\# NEW LOG
+One of the comment lines contains the deadtime. [[Deadtime|http://en.wikipedia.org/wiki/Dead_time]] is "the time after each event during which the system is not able to record another event".  You can find the *ENABLE_LND_DEADTIME compensation formula* in the [[bGeigieNano.ino master repository|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.ino]].
 
->\# format=1.1.1nano
+Other Files on the Micro SD Card:  The micro-SD card comes with Apple disc system files and folders. The file names for these begin with a dot. [Non-Apple devices users can delete these apple system files. Although there's plenty of space to leave the small files on the 2gb Micro SD card. The main thing is to keep the two Nano configuration files.] 
 
->\# deadtime=on
+### Uploading Data to the Safecast Database With the Safecast API
 
->\# nm=safecast,tz=248,cn=US,cpmf=334,st=0,ss=0,sh=100,sm=0
->$BNRDD,2108,2013-07-16T14:45:57Z,23,1,167988,A,3145.7794,N,03510.1883,E,764.20,A,10616837,0*71
+## About the Safecast API
 
-A definition of [[dead time|http://en.wikipedia.org/wiki/Dead_time]] reads "For detection systems that record discrete events... the dead time is the time after each event during which the system is not able to record another event".  The *ENABLE_LND_DEADTIME compensation formula* can be found in the [[bGeigieNano.ino master|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.ino]].
+Your device is designed to submit data to the Safecast database through the Safecast API. To enable data submission, you’ll need to obtain an API key. The key is a credential that gives you access to the API, much like a username and password give you access to an email account.
 
-Other Files on the MicroSD Card:  The micro-SD card is delivered with apple disc system files and folders which filenames begin with a dot. [Non-Apple devices users can delete these apple system files. Although there's plenty of space to leave the small files on the 2gb Micro-SD card. Main thing -- keep the two Nano configuration files.] 
+If you’re a Safecast Air beta tester, we’ll send you the API key privately. Once the kit is out of beta testing, users will [register on the Safecast site](https://api.safecast.org/en-US/users/sign_up) to get an API key. 
 
-####9. Uploading data to other datasets (comparative note)**
+You can learn about how the Safecast API works by visiting the [API documentation](https://api.safecast.org/).
 
-Nano data can be submitted to other radiation mapping datasets. For example the free [[geiger bot iOS app|https://sites.google.com/site/geigerbot/]] allows for uploading data to other servers besides the [[safecast api dataset|https://api.safecast.org/]]. Configuration include details of device, particular sensor, data format, connection, etc. The geigerbot app includes menu to connect to the free open-access server Pachube-Cosm-now called xively. (Cosm.com was bought by Pachube (pronounced Patch-Bay) which was renamed [[Xively|http://en.wikipedia.org/wiki/Xively]].) The connection also depends on the server side, if you need to program the nano or get what app or connection software... 
+### Uploading Data to Other Datasets
 
-Another question is comparison between static mapping networks -- which is more reliable, valid, useful, open, and for what purposes or interest. (The Safecast dataset might stand out in a comparison of non-governmental citizens radiation monitoring networks,  for its non-profit, volunteer structure, open design, open source, mobile monitoring, open datasets, log reliability requirements, mappings, visualization, and robustness of large number datapoints.)
-
-
+Nano data can be submitted to other radiation mapping datasets. For example, the free [[Geiger Bot iOS app|https://sites.google.com/site/geigerbot/]] allows you to upload data to servers other than the [[Safecast API dataset|https://api.safecast.org/]]. To do so, you'll need to configure the app with the details of your device, the particular sensor, data format, connection, etc.  
 
 ####11. iOS App: Safecast Geiger Bot App
 
-* Safecast Geiger Bot app works in iOS devices. 
+* The Safecast Geiger Bot app works on iOS devices. 
 
 Nick Dolezal  on Oct 12: 
 
