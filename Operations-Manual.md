@@ -2,28 +2,26 @@
 
 # Table of Contents
 
-1.  Introduction
-2.  Powering the Device On
-3.  Switching Between Modes
-4.  How to Measure Ionizing Radiation in Logging Mode
-5.  How to Measure Ionizing Radiation in Surface Mode
-    1. Alarm
-    2. Data Log
-7.  Mounting
-8.  Uploading Data to the Safecast Database With the Safecast API
-9.  Uploading Data to Other Datasets
-11. Using the iSafecast Geiger Bot App for iOS
-12. Troubleshooting
-    1. Troubleshooting the iSafecast Geiger Bot App for iOS
-    2. Troubleshooting the iSafecast Geiger Bot App's API
-    3. Other Troubleshooting
-        1. Firmware
-    4. Cleaning
-13. Warranty Information
-14. Hardware Cautions
-15. Resources and Support
-
----- 
+1.  [Introduction](#introduction)
+2.  [Powering the Device On](#powering-the-device-on)
+3.  [Switching Between Modes](#switching-between-modes)
+4.  [How to Measure Ionizing Radiation in Logging Mode](#how-to-measure-ionizing-radiation-in-logging-mode)
+5.  [How to Measure Ionizing Radiation in Surface Mode](#how-to-measure-ionizing-radiation-in-surface-mode)
+    1. [Alarm](#alarm)
+    2. [Data Log](#data-log)
+7.  [Mounting](#mounting)
+8.  [Uploading Data to the Safecast Database With the Safecast API](#uploading-data-to-the-safecast-database-with-the-safecast-api)
+9.  [Uploading Data to Other Datasets](#uploading-data-to-other-datasets)
+11. [Using the iSafecast Geiger Bot App for iOS](#using-the-isafecast-geiger-bot-app-for-ios)
+12. [Troubleshooting](#troubleshooting)
+    1. [Troubleshooting the iSafecast Geiger Bot App for iOS](troubleshooting-the-isafecast-geiger-bot-app-for-ios)
+    2. [Troubleshooting the iSafecast Geiger Bot App's API](troubleshooting-the-isafecast-geiger-bot-apps-api)
+    3. [Other Troubleshooting](#other-troubleshooting)
+        1. [Firmware](#firmware)
+    4. [Cleaning](#cleaning)
+13. [Warranty Information](#warranty-information)
+14. [Hardware Cautions](#hardware-cautions)
+15. [Resources and Support](#resources-and-support)
 
 ## Introduction
 The Safecast bGeigie Nano kit is a *geo-tagged mobile sensor of ionizing radiation*. It's equipped with Internet data sharing capability. It also has optional wireless capability. 
