@@ -5,9 +5,10 @@
 1.  Introduction
 2.  Powering the Device On
 3.  Switching Between Modes
-4.  How to measure in logging mode; GPS Reset
-5.  How to measure in surface mode
-6.  microSD Files; Parameter Settings; Alarm; Data Log
+4.  How to Measure Ionizing Radiation in Logging Mode
+5.  How to Measure Ionizing Radiation in Surface Mode
+    1. Alarm
+    2. Data Log
 7.  Mounting
 8.  Uploading Data to the Safecast Database With the Safecast API
 9.  Uploading Data to Other Datasets
@@ -92,7 +93,7 @@ To proceed further, you will need to make sure you've [updated the device's firm
 - The Piezo buzzer has a known bug in which "It gets quieter over time. We're investigating changing the drive frequency of the buzzer which may help make the buzzer louder in general."
 
 
-### DATA LOG
+### Data Log
 
 In recording mode, the data log file writes to the micro SD card. A key to the fields in the Data Log is available in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. 
 
@@ -141,9 +142,7 @@ EXAMPLE:
 
 >$BNRDD,2108,2013-12-06T13:03:58Z,22,2,115,A,3145.7607,N,03510.1975,E,734.90,V,3,908*64
 
-One of the comment lines contains the deadtime. [[Deadtime|http://en.wikipedia.org/wiki/Dead_time]] is "the time after each event during which the system is not able to record another event".  You can find the *ENABLE_LND_DEADTIME compensation formula* in the [[bGeigieNano.ino master repository|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.ino]].
-
-Other Files on the Micro SD Card:  The micro-SD card comes with Apple disc system files and folders. The file names for these begin with a dot. [Non-Apple devices users can delete these apple system files. Although there's plenty of space to leave the small files on the 2gb Micro SD card. The main thing is to keep the two Nano configuration files.] 
+One of the comment lines contains the deadtime. [[Deadtime|http://en.wikipedia.org/wiki/Dead_time]] is "the time after each event during which the system is not able to record another event".  You can find the *ENABLE_LND_DEADTIME compensation formula* in the [[bGeigieNano.ino master repository|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.ino]]. 
 
 ### Uploading Data to the Safecast Database With the Safecast API
 
