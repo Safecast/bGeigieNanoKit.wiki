@@ -88,17 +88,17 @@ Kalin wrote: “The grid on the pancake sensor is only useful when you take the 
 To proceed further, you will need to make sure you've [updated the device's firmware](https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-Update-the-Firmware). 
  
 ### Alarm
-- Speaker "clicks" and small Blue LED “Count” blinks (pulse flicker) for each pulse from the Geiger tube. It can be dimmed by setting DIP switch #1 to Off.
-- small Red LED “Log/Alarm”  flickers on pulse, remains lit on alarm. It will only glow if: GPS is locked, SD card is present, battery has more than 10% charge left, unit is on for one minute, geiger tube is providing a pulse). It can be dimmed by putting the DIP switch #2 Off.
-- the Piezo buzzer *[?? known bug? "It gets quieter over time. We're investigating changing the drive frequency of the buzzer which may help make the buzzer louder in general."]*
+- A speaker "clicks" and a small blue LED “Count” blinks (pulse flicker) for each pulse from the Geiger tube. It can be dimmed by setting DIP switch #1 to Off.
+- A small Red LED “Log/Alarm” flickers on pulse, and remains lit on alarm. It will only glow if the GPS is locked, the SD card is present, the battery has more than 10% charge left, the unit is on for one minute, and the Geiger tube is providing a pulse. It can be dimmed by putting the DIP switch #2 Off.
+- The Piezo buzzer has a known bug in which "It gets quieter over time. We're investigating changing the drive frequency of the buzzer which may help make the buzzer louder in general."
 
 
 ### DATA LOG
-* In recording mode, the data log file writes to the micro SD card. A key to the fields of the Data Log is available in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. 
+* In recording mode, the data log file writes to the micro SD card. A key to the fields in the Data Log is available in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. 
 
 >**DATA LOG FILE FORMAT**
 
->The data is formatted similarly to NMEA sentences that GPS uses. It always starts with a $ and ends with a*. A checksum follows the star.
+>The data is formatted similarly to the NMEA sentences that GPS uses. It always starts with a $ and ends with a*. A checksum follows the star.
 
 >RADIATION DATA SENTENCE: This is the basic message containing the geo-located radiation measurement.
 
@@ -108,41 +108,28 @@ To proceed further, you will need to make sure you've [updated the device's firm
 
 **KEY**
 
->01. **Header**: Device model header. Mini=BMRDD, Nano=BNRDD, NX=BNXRDD. BNRDD
+| Indicator | Description | Example|
+| ----- | ----------- | ---- |
+| Header   | Device model header | Mini=BMRDD, Nano=BNRDD, NX=BNXRDD. BNRDD |
+| Device ID | Device serial number | 300 |
+| Date  | Date formatted according to iso-8601 standard. Usually uses GMT. | 2012-12-16T17:58:31Z |
+| Radiation 1 minute  | number of pulses given by the Geiger tube in the last minute | 30 |
+| Radiation 5 seconds  | number of pulses given by the Geiger tube in the last 5 seconds | 1 |
+| Radiation total count   | total number of pulses recorded since startup |  116  |
+| Radiation count validity flag  | 'A' indicates the counter has been running for more than one minute and the 1 minute count is not zero. Otherwise, the flag is 'V' (void) | A |
+| Latitude | As given by GPS. The format is ddmm.mmmm where dd is decimal degrees and mm.mmmm is decimal minutes |  4618.9612 |
+| Hemisphere |  'N' (north), or 'S' (south) | N |
+| Longitude | As given by GPS. The format is ddmm.mmmm where dd is decimal degrees and mm.mmmm is decimal minutes | 00658.4831 |
+| East/West | 'W' (west) or 'E' (east) from the Prime Meridian | E |
+| Altitude |  The distance above sea level, as given by the GPS in meters | 443.7 |
+| GPS validity | 'A' ok, 'V' invalid | A |
+| Number of satellites | The number of satellites used by the GPS | 5 |
+| HDOP | Horizontal Dilution of Precision (HDOP), or relative accuracy of the horizontal position | 1.28 |
+|Checksum |  | *6D |
 
->02. **Device ID**: Device serial number. 300
+*(For possible updates, see the current [[README.md|https://github.com/Safecast/SafecastBGeigie/blob/master/README.md]] in the technical GitHub repository, the source of above data format.)*
 
->03. **Date**: Date formatted according to iso-8601 standard. Usually uses GMT. 2012-12-16T17:58:31Z
-
->04. **Radiation 1 minute**: number of pulses given by the Geiger tube in the last minute. 30
-
->05. **Radiation 5 seconds**: number of pulses given by the Geiger tube in the last 5 seconds. 1
-
->06. **Radiation total count**: total number of pulses recorded since startup. 116
-
->07. **Radiation count validity flag**: 'A' indicates the counter has been running for more than one minute and the 1 minute count is not zero. Otherwise, the flag is 'V' (void). A
-
->08. **Latitude**: As given by GPS. The format is ddmm.mmmm where dd is in degrees and mm.mmmm is decimal minute. 4618.9612
-
->09. **Hemisphere**: 'N' (north), or 'S' (south). N
-
->10. **Longitude**: As given by GPS. The format is dddmm.mmmm where ddd is in degrees and mm.mmmm is decimal minute. 00658.4831
-
->11. **East/West**: 'W' (west) or 'E' (east) from Greenwich. E
-
->12. **Altitude**: Above sea level as given by GPS in meters. 443.7
-
->13. **GPS validity**: 'A' ok, 'V' invalid. A
-
->14. **Number of sattelites**: number of satellites used by the GPS. 5
-
->15. **HDOP**: Horizontal Dilution of Precision (HDOP), relative accuracy of horizontal position. 1.28
-
->16. **Checksum**: *6D
-
-*(For possible updates, see the current [[README.md|https://github.com/Safecast/SafecastBGeigie/blob/master/README.md]] in the technical github, the source of above data format.)*
-
-Data log file name is made of three parts: #### the did number, ## month and ##  date (log initiated). For example "21080716.LOG" the data log for unit 2108 on 16 July. For space constraints the file date property is 01/01/2000, but every line has UTC time date stamp reading.  The log file name may appear out a day because of time zones dateline.
+The data log file name is comprised of three parts: #### the did number, ## month and ##  date (log initiated). For example, "21080716.LOG" is the data log for the unit 2108 on 16 July. For space constraints, the file date property is 01/01/2000, but every line has UTC time date stamp reading.  The log file name may appear out a day because of time zones dateline.
  
 A data log or section starts with several #-beginning comment lines: version number and deadtime...
 
@@ -169,26 +156,6 @@ A definition of [[dead time|http://en.wikipedia.org/wiki/Dead_time]] reads "For 
 
 Other Files on the MicroSD Card:  The micro-SD card is delivered with apple disc system files and folders which filenames begin with a dot. [Non-Apple devices users can delete these apple system files. Although there's plenty of space to leave the small files on the 2gb Micro-SD card. Main thing -- keep the two Nano configuration files.] 
 
-
-
-
-####8. Safecast API: Uploading data to Safecast dataset via your API**
-
-Where once data logs were sent by email, now this is done by the Safecast API. (API stands for Application programming interface.) The [[SUBMIT|https://api.safecast.org/]] header on the [[Safecast homepage|http://blog.safecast.org/]] header leads to https://api.safecast.org/. 
-
-The Safecast Dataset is meant to represent mobile background readings from a meter high on a car window for example. The nano can also read spot measures of items in front of you. Hence the two modes on the device - one for logging and one for spot measurements. You should not submit readings that are samples of "items" or stationary static logs to the dataset which is meant for mobile monitoring. Monitoring and data submission are mentioned elsewhere in manual, e.g. in Mode uses. 
-
-See the 3 Jan 2014 blog [[Useful data|http://blog.safecast.org/2014/01/useful-data/]]. Sean lists criteria for data integrity by individual logger and by radiation monitoring network. The api.Safecast.org dataset has these standards:
->* Every data point must have time stamp and GPS coordinates. City averages are unacceptable.
->* Device and user must have unique ID to provide ability to identify and track errors (user can remain anonymous but still needs ID)
->* The device used must have publicly available specs, including sensor size and manufacturer.
->* We prefer and recommend the 2″ pancake produced by LND.
->* If data is submitted to Safecast, data must be formatted correctly with all applicable metadata (the fields filled out correctly on submission).
->* Measurements should be taken at approx 1m height, with care to avoid interference etc.
->* Measurements should be in CPM, and note what kind of shielding (if any) was used.
-
-*[Perhaps concise guide to mobile logging, reliability and validity of data log and dataset, the rules for monitoring and submitting logs to the api.Safecast.org dataset can be posted also on the api menu.]*
-
 ####9. Uploading data to other datasets (comparative note)**
 
 Nano data can be submitted to other radiation mapping datasets. For example the free [[geiger bot iOS app|https://sites.google.com/site/geigerbot/]] allows for uploading data to other servers besides the [[safecast api dataset|https://api.safecast.org/]]. Configuration include details of device, particular sensor, data format, connection, etc. The geigerbot app includes menu to connect to the free open-access server Pachube-Cosm-now called xively. (Cosm.com was bought by Pachube (pronounced Patch-Bay) which was renamed [[Xively|http://en.wikipedia.org/wiki/Xively]].) The connection also depends on the server side, if you need to program the nano or get what app or connection software... 
@@ -196,16 +163,8 @@ Nano data can be submitted to other radiation mapping datasets. For example the 
 Another question is comparison between static mapping networks -- which is more reliable, valid, useful, open, and for what purposes or interest. (The Safecast dataset might stand out in a comparison of non-governmental citizens radiation monitoring networks,  for its non-profit, volunteer structure, open design, open source, mobile monitoring, open datasets, log reliability requirements, mappings, visualization, and robustness of large number datapoints.)
 
 
-####10. Downloading data from Safecast
-*whole dataset.csv in zip [Safecast] (Download Free)*
-CC0 legal status: web entry by joi. “The legal and ethical reasoning behind using CC0 for Safecast data”. Sept 5, 2011  http://creativecommons.org/publicdomain/zero/1.0/ 
-Creative Commons Zero, CC0 (occasionally written as CC Zero) is a public domain dedication that allows copyright holders to place works in the public domain to the extent legally possible, worldwide. “all rights granted” space of the public domain.
 
-Uses of data. analysis mapping , etc, mapped track of recording device..
-* https://github.com/bidouilles/safemaps Safecast interpolation tools … 
-
-
-####11. iOS app: Safecast Geiger Bot app
+####11. iOS App: Safecast Geiger Bot App
 
 * Safecast Geiger Bot app works in iOS devices. 
 
@@ -215,7 +174,7 @@ Nick Dolezal  on Oct 12:
 
 >Generally I would recommend only uploading data via the logfile to the Safecast website directly if possible. When the app does analog click counting, when properly configured it can be quite accurate, but a perfect digital copy of the data already exists. Uploading it as a "drive" also provides a context and metadata for more in-depth analysis later that individual measurement uploads do not have.
 
->In principle the app's analog click counting is quite simple -- it simply looks for samples in the recording buffer from the OS that exceed threshold X.
+>In principle the app's analog click counting is quite simple; it simply looks for samples in the recording buffer from the OS that exceed threshold X.
 
 >But there are many, many factors that can affect it. As a starting point I recommend verifying the output of the pulse with an oscilloscope; make sure the voltage is in the consumer line-level range (http://en.wikipedia.org/wiki/Line_level) and make sure the pulse width (duration) is at least 2 samples at 44.1 khz. (http://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem). Finally, verify the pin-out is correct -- both at the unit and at the end of the cable. The cable or device must also short mic and ground with a resistor of a certain impedance to be detected by the iPhone. If you overdo that or it's done with the cable and unit you won't see any input at all. (I don't know if the bGeigie does this on the unit like the Onyx does) If you don't have an oscilloscope, a DSO Nano is pretty cheap on eBay or Amazon.
 
