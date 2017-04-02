@@ -11,7 +11,7 @@
     2. [Data Log](#data-log)
 6.  [Uploading Data to the Safecast Database With the Safecast API](#uploading-data-to-the-safecast-database-with-the-safecast-api)
 7.  [Uploading Data to Other Datasets](#uploading-data-to-other-datasets)
-8. [Using the iSafecast Geiger Bot App for iOS](#using-the-isafecast-geiger-bot-app-for-ios)
+8. [Using Safecast With Mobile Apps](#using-safecast-with-mobile-apps)
 9. [Troubleshooting](#troubleshooting)
     1. [Troubleshooting the iSafecast Geiger Bot App for iOS](#troubleshooting-the-isafecast-geiger-bot-app-for-ios)
     2. [Troubleshooting the iSafecast Geiger Bot App's API](#troubleshooting-the-isafecast-geiger-bot-apps-api)
@@ -158,15 +158,14 @@ You can learn about how the Safecast API works by visiting the [API documentatio
 
 Nano data can be submitted to other radiation mapping datasets. For example, the free [[Geiger Bot iOS app|https://sites.google.com/site/geigerbot/]] allows you to upload data to servers other than the [[Safecast API dataset|https://api.safecast.org/]]. To do so, you'll need to configure the app with the details of your device, the particular sensor, data format, connection, etc.  
 
-### Using the iSafecast Geiger Bot App for iOS
+### Using Safecast With Mobile Apps 
 
-The Safecast Geiger Bot app works on iOS devices. 
+The official [Safecast app for iOS](https://itunes.apple.com/us/app/safecast/id571167450?mt=8) brings our extensive dataset of radiation measurements to your mobile device, and provides a full toolset to help you perform measurements with your own instrument such as a Geiger or scintillation counter (not included). The app functions as a virtual Geiger counter, allowing you to see your location on a map while displaying radiation readings that have been taken nearby. The app is currently for iOS only. 
 
-App author Nick Dolezal wrote on Oct 12: 
+In addition, the Safecast Drive app for [iOS](https://itunes.apple.com/us/app/safecast-drive/id996229604?mt=8) and [Android](https://play.google.com/store/apps/details?id=io.wizkers.safecast.drive&hl=en) enables you to:
 
->“The server update process for the app's map data runs every 4 hours starting at midnight GMT, and takes about 10 minutes to run on the server. It will not run if there weren't any new measurements since the last update, so you can have periods greater than 4 hours where the app will not update with the message "You already have the most recent data". It is not really ideal but at least it's working and it will be some time before I can come back to it.
-
->Generally I would recommend only uploading data via the logfile to the Safecast website directly if possible. When the app does analog click counting, when properly configured it can be quite accurate, but a perfect digital copy of the data already exists. Uploading it as a "drive" also provides a context and metadata for more in-depth analysis later that individual measurement uploads do not have.
+- Connect with your bGeigieNano (as long as you have the Bluetooth LE module installed), record data, and upload them to Safecast directly. No need to remove your MicroSD card anymore!
+- Access previous logs and update their status.
 
 ### Troubleshooting
 
