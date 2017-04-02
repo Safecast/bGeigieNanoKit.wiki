@@ -26,7 +26,8 @@
     2. [SD Card](#sd-card)
     3. [GPS Lock](#gps-lock)
     4. [Battery](#battery)
-12. [Notes](#notes)
+12. [Mounting](#mounting)
+13. [Notes](#notes)
 
 
 ## Introduction
@@ -548,6 +549,41 @@ Test the GPS lock by putting the unit near a window while it is powered up. In a
 #### Battery
 
 To test charging the battery, attach a mini USB cable to the Fio, then to a computer or USB charger. A yellow charge light should glow visibly underneath the Fio. It will go out when the battery is fully charged. 
+
+## Mounting
+
+### Mounting
+
+#### Mobile Sensor 
+
+When the Nano is mobile, the log mode display also shows height (m), distance traversed (km) and duration of measurement (hh:mm). 
+
+**Car** 
+
+To mount in a car, close the window on the straps. Tie the straps to an interior anchor, inside bar, or over the window. Tie the strap to an anchor, rather than relying on the window lock.
+
+**Bicycle** 
+
+See the photos and film clip detailing bGeigie Nano with extra options (such as wireless, air quality sensors, and bicycle exercise sensors) 
+
+- [Fukushimawheel at Tokyo Maker Faire Nov 3rd-4th 2013](http://www.youtube.com/watch?feature=player_embedded&v=nHpVq1szhz0)  
+- [https://groups.google.com/forum/?hl=en#!topic/safecast-japan/2DqAoqkWAn8](https://groups.google.com/forum/?hl=en#!topic/safecast-japan/2DqAoqkWAn8)
+
+**Helicopter Drone** 
+
+[Safecast Air Force Drone Program](http://blog.safecast.org/2013/05/safecast-air-force-drone-program/)
+
+**Airplane Passengers** 
+
+Strap onto the utility tray near a window.  Pieter wrote: >”Some of you have asked how to mount a bGeigie [as a passenger in commercial flight]. The attached pictures are self-explanatory. In this case the unit remained GPS lock even with the tray in the downward position. The key trick is to get the nano to lock onto the GPS -- this only works as long as you have a window seat and typically requires the unit to be very near to the window to get a good lock and may take a few minutes - after that the unit can be a little further away (30-40cm) as long as there's a good 'view' from the unit to the window. Airplanes are very well shielded, and the ease of getting a good lock may vary from airplane model to exact seat location. Like use of all electronic equipment, please follow the instructions of the airline during take off, in flight and landing. 
+
+**Snow** 
+
+To mount the Nano in the snow, see [http://blog.safecast.org/2012/02/measuring-radiation-in-snow/](http://blog.safecast.org/2012/02/measuring-radiation-in-snow/) 
+
+**Baby Carriage** 
+
+(Baby can kick Nano out when you’re not looking. Keep Nano fastened. The height from ground setting is preset at 1 meter for car window. (On 2nd thought the Nano is not a baby toy given possible contamination in sampling.)
 
 ***
 ***
