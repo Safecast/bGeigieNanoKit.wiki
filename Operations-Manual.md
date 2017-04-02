@@ -12,9 +12,14 @@
 7.  Mounting
 8.  Uploading Data to the Safecast Database With the Safecast API
 9.  Uploading Data to Other Datasets
-11. Safecast Geiger Bot App for iOS
+11. Using the iSafecast Geiger Bot App for iOS
 12. Troubleshooting
-13. Warranty
+    1. Troubleshooting the iSafecast Geiger Bot App for iOS
+    2. Troubleshooting the iSafecast Geiger Bot App's API
+    3. Other Troubleshooting
+        1. Firmware
+    4. Cleaning
+13. Warranty Information
 14. Hardware Cautions
 15. Resources and Support
 
@@ -156,15 +161,21 @@ You can learn about how the Safecast API works by visiting the [API documentatio
 
 Nano data can be submitted to other radiation mapping datasets. For example, the free [[Geiger Bot iOS app|https://sites.google.com/site/geigerbot/]] allows you to upload data to servers other than the [[Safecast API dataset|https://api.safecast.org/]]. To do so, you'll need to configure the app with the details of your device, the particular sensor, data format, connection, etc.  
 
-### iSafecast Geiger Bot App for iOS
+### Using the iSafecast Geiger Bot App for iOS
 
 The Safecast Geiger Bot app works on iOS devices. 
 
-Nick Dolezal  on Oct 12: 
+App author Nick Dolezal wrote on Oct 12: 
 
 >“The server update process for the app's map data runs every 4 hours starting at midnight GMT, and takes about 10 minutes to run on the server. It will not run if there weren't any new measurements since the last update, so you can have periods greater than 4 hours where the app will not update with the message "You already have the most recent data". It is not really ideal but at least it's working and it will be some time before I can come back to it.
 
 >Generally I would recommend only uploading data via the logfile to the Safecast website directly if possible. When the app does analog click counting, when properly configured it can be quite accurate, but a perfect digital copy of the data already exists. Uploading it as a "drive" also provides a context and metadata for more in-depth analysis later that individual measurement uploads do not have.
+
+### Troubleshooting
+
+#### Troubleshooting the iSafecast Geiger Bot App for iOS
+
+App author Nick Dolezal wrote on Oct 12:
 
 >In principle the app's analog click counting is quite simple; it simply looks for samples in the recording buffer from the OS that exceed threshold X.
 
@@ -183,17 +194,17 @@ Nick Dolezal  on Oct 12:
 
 >Finally, while I have not tested this, it's possible a paired Bluetooth headset could override the line input cable as an input source. I'm honestly not sure offhand how these get prioritized by iOS.<<  
 
->>Nick Dolezal 	
->The magi behind all things iOS in Safecast Land, Nick Dolezal, is working hard on the new version of the Safecast app (which will allow on demand refreshing of the map data) decided to whip up these alternate visualizations of the Safecast data. These maps show the frequency of samples taken – NOT READINGS OF THOSE SAMPLES – just showing how often a specific place has been measured. In this example, a location (like Fukushima) that has been measured repeatedly would show hot. Thought this was a really interesting look at the work Safecast has done over the last 2+ years
+>>Nick Dolezal is working hard on the new version of the Safecast app (which will allow on demand refreshing of the map data) decided to whip up these alternate visualizations of the Safecast data. These maps show the frequency of samples taken – NOT READINGS OF THOSE SAMPLES – just showing how often a specific place has been measured. In this example, a location (like Fukushima) that has been measured repeatedly would show hot. Thought this was a really interesting look at the work Safecast has done over the last 2+ years
 
 {{May 4 * Safecast Device Discussions and Support ›
 Onyx - iPhone Connection Guide
-[There’s instructions for app with ONYX but some might be relevant to app on NANO?]
+[There are instructions for using the app with ONYX, but some might be also relevant to app on NANO?]
 
-app-API Troubleshooting
+#### Troubleshooting the iSafecast Geiger Bot App's API
+
 >2.1 Further, on the main numeric display of the app, you can tap on the top part of the screen to show a console with detailed log messages regarding connection attempts and which input device is selected. If successful, the API upload will return HTTP 201 CREATED.
 
->3. Verify Input : 
+>3. Verify Input: 
 >A. Tap the min/max arrow button in the lower-right hand corner of the map to resize it into a small window.
 >B. The interface of the app has now changed. It is now split between fixed buttons at the bottom, and four possible display screens at the top, of which the map is 4 of 4. If you've used HP calculators and know what "Pipboy 3000" means, you can probably just stop reading right here. These four screens are: [Main Numeric Display] - [CPS/CPM graph] - [Audio input monitor graph] - [Map]
 
@@ -207,40 +218,43 @@ app-API Troubleshooting
 >A. Now tap the "Settings" icon on the fixed button panel, which is a machine gear. Scroll to the bottom of the list and select "Safecast".
 >B. Enter your API key. Change the upload interval as desired, but you shouldn't change the Safecast device.<< back to nano 
 
-According to the app author Nick Dolezal, the porting of geigerbot into android is unlikely. See “Android / Platform Support Mini-FAQ” in https://sites.google.com/site/geigerbot/docs , "The majority of what Geiger Bot does is heavily tied to iOS-specific frameworks. It would almost all have to be rewritten."  However, on 3 Dec 2013 on safecast google groups, Peter Franken posted a link to https://www.facebook.com/safecast4android, "Safecast for Android is a client-server orientated environment to visualize radioactive data on interactive maps."  Also "[this is] a ground up rebuild for Android. Instead of in app rendering it will use a server to do it out of app. So it is not a port [of geigerbot]." On 7 Feb 2014, Safecast announced that "The first version of the [[Safecast app for Android|https://play.google.com/store/apps/details?id=com.ultratendency.safecast&hl=en]] is out!" (Reportedly it does visualization of the safecast dataset mapping and does not yet do API uploads or geigerbot functions.)
+According to the app author Nick Dolezal, the porting of Geiger Bot into Android is unlikely. See “Android / Platform Support Mini-FAQ” in https://sites.google.com/site/geigerbot/docs, "The majority of what Geiger Bot does is heavily tied to iOS-specific frameworks. It would almost all have to be rewritten."  However, on 3 Dec 2013 on Safecast Google groups, Peter Franken posted a link to https://www.facebook.com/safecast4android, "Safecast for Android is a client-server orientated environment to visualize radioactive data on interactive maps."  Also "[this is] a ground up rebuild for Android. Instead of in-app rendering, it will use a server to do it outside of the app. So it is not a port [of Geiger Bot]." On 7 Feb 2014, Safecast announced that "The first version of the [[Safecast app for Android|https://play.google.com/store/apps/details?id=com.ultratendency.safecast&hl=en]] is out!" (Reportedly it does visualization of the Safecast dataset mapping, but does not yet do API uploads or Geiger Bot functions.)
 
-####12. Troubleshooting: Firmware, Hardware, Current bugs, Cleaning
-Reportedly there is an [[issues page|https://github.com/Safecast/teamdata/issues]] for Safecast github technical team. Volunteer users report problems and bugs in the devices discussion group. Feedback and support are forthcoming. Open issues are processed.  For example in Oct 2013 the Adafruit “Ultimate GPS” failed on 7 recent builds. Manufacturer support forum thread opened on 28 Oct 2013. http://forums.adafruit.com/viewtopic.php?f=22&t=45198  Issue resolved with V.1.3.2 firmware fix , 11.11, group threads https://groups.google.com/forum/?hl=en#!topic/safecast-devices/iRlxIvspjkE
+#### Other Troubleshooting
+Reportedly there is an [[issues page|https://github.com/Safecast/teamdata/issues]] for the Safecast GitHub technical team. Volunteer users report problems and bugs in the devices discussion group. 
 
-A reported possible bug (on back burner?): Piezo electric buzzer gets quieter over time. 
+A reported possible bug: Piezo electric buzzer gets quieter over time. 
 
 Display problems: >"Please check all solder joints carefully - you must have missed a joint or have a cold solder joint. It can cause the display to act unpredictably."
 
-####### Firmware: github; upgrades; troubleshooting
+##### Firmware
 * for the current version of firmware see the description of file bGeigieNano in https://github.com/Safecast/bGeigieNanoKit [V1.2.9 on 24-10-2013] 
 
 * Firmware upgrades of Fio via FTDI: [see [["How to setup build environment..."|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X]]
 
 * more questions: go to nano.safecast.org, devices support and discussion google group or email info@safecast.org
 
-######Cleaning
-(First remove the nano from the case .Never wet the Nano interior.) 
+### Cleaning
 
-*. Use a soft brush and air blower can be used o the Nano, carefully. (Vacuum?) (Electronics labs use unheated air blowers for dusting off parts)
+1. First remove the nano from the case. Never wet the Nano's interior. 
+2. Use a soft brush and air blower on the Nano, carefully. A vacuum may be another option (electronics labs use unheated air blowers for dusting off parts.)
+3. Rinse the liner in clean water, if necessary. 
+4. The case may be rinsed with clean slightly damp microfiber cloth. [Last rinse preferably in filtered or even distilled water-??]
+5. To wipe the LEDs., work with the screen display turned off and cool. Wipe the screen using light pressure.  Use clean, lint-free cotton, microfiber cloths or low-lint wipes. 
 
-* The liner may be rinsed in clean water. 
+### Warranty Information
 
-*The case may be rinsed with clean slightly damp microfiber coth. [Last rinse preferably in filtered or even distilled water-??]
+For warranty information, see the kit fulfillment in the Nano Manual Kit Assembly, or email [contact@safecast.org](contact@safecast.org). 
 
-*LED wipe?  Work with the screen display turned off and cool.  Wipe the screen using light pressure.  Use clean, lint free cotton, microfiber cloths or low-lint wipes. ( 
+#### Certification 
 
-####13. Warranty, Certification, Calibration, reliability, validity
+“The nano itself will go through official certification for gamma reading inside and outside of the pelican case. Once this has been done and we find any variance, the nano allows for easy recalibration in the parameter file that's on the nano's SD card. ; the Onyx certification we found accuracy within 2% over a wide range of radiation. itself (like the Onyx with the same GM pancake sensor) Source” [[Information, Misinformation, Disinformation (or, these aren’t the droids you’re looking for)|http://blog.safecast.org/2012/12/information-misinformation-disinformation-or-these-arent-the-droids-youre-looking-for-part-1/ ]] Part 1 December 29, 2012, which blog article compares different kinds of radiation detectors, radiation units, etc. 
 
-**Warranty** See kit fulfillment in the Nano Manual Kit Assembly. email contact@safecast.org. 
+**Calibration** 
 
-**Certification** “The nano itself will go through official certification for gamma reading inside and outside of the pelican case. Once this has been done and we find any variance, the nano allows for easy recallibration in the parameter file that's on the nano's SD card. ; the Onyx certification we found accuracy within 2% over a wide range of radiation. itself (like the Onyx with the same GM pancake sensor) Source” [[Information, Misinformation, Disinformation (or, these aren’t the droids you’re looking for)|http://blog.safecast.org/2012/12/information-misinformation-disinformation-or-these-arent-the-droids-youre-looking-for-part-1/ ]] Part 1 December 29, 2012, which blog article compares different kinds of radiation detectors, radiation units..…  
+User Jam wrote the following:
 
-**Calibration**: jam wrote in some blog or thread, the following:
+
 “The sensor is pre-calibrated so nothing needs to be done on that end. The calibration of the unit for Bq for Cs assumes the grid is in front of the pancake. The difference is around 5%. For gamma only, the grid has negligibly effect on the measured value.
 
 “The uSv/h conversion from CPM is calibrated assuming the grid is on the tube. As all Safecast measurements are done with the pancake WITH grid, please keep the grid on the tube. The grid itself will not block alpha or beta, but reduces the sensitivity a little bit as the grid covers a small portion of the sensor. In practice the difference with and without grid will be around 4-5% for a beta source, and less for a gamma source.
@@ -255,7 +269,7 @@ Display problems: >"Please check all solder joints carefully - you must have mis
 
 “Old analog clocks had a way to adjust their regulator too, but when have you ever heard of a digital quartz wristwatch needing adjustment? Never? Me neither.” - jam
 
-That said, e.g. example Univ of Maryland, Chapter II, Radiation Instrumentation http://www.des.umd.edu/rs/material/tmsg/rs4.html
+That said, see the example from the University of Maryland's [Radiation Instrumentation, Chapter II](http://www.des.umd.edu/rs/material/tmsg/rs4.html).
 
 >>GM counters are usually calibrated against a specified reference standard at a fixed distance from the detector (usually 1 centimeter) and a variable pulse generator.
 Efficiencies for instruments expressing results in terms of counts rates can be calculated from the following formula,: Divide the observed sample count rate by the detector efficiency to obtain the actual disintegration rate, when efficiency is calculated:
@@ -265,15 +279,17 @@ Known standard Disintegration Rate (dpm)
 
 Data interpretation, data sharing, interpretation, reliability, robustness, presentation, mapping, analysis, validity, reliability (learn to use correctly)… 
 
-* On radiation units* (borrowing from Kalin comparing bGeigie against droids): >”…there’s a reasonable degree of variation that can be caused by the slight differences in the specs of the various devices. Though grays (Gy) are the technically correct unit to use for measuring activity in terms of “absorbed” dose, sieverts (Sv), which represent a conversion of this to “equivalent” dose, are more familiar to most people. When we are looking at gamma or beta activity, grays and sieverts are essentially equivalent numerically, despite their different meanings (much like how 1 liter of water weighs 1 kilo), and the labeling of the droid’s display might be confusing to some citizens. …accuracy range of 20% and a detection range of from 0.01 microsievert/hr to 5.0 Sievert/hr, uses Geiger-Muller sensors placed at 1 meter height, displaying averaged samples updated every 60 seconds, etc.. It also states clearly that the readings are intended as a general guideline only. 
+**On Radiation Units**
 
-####14. Cautions, hardware protection
+(Borrowing from Kalin comparing bGeigie against droids): >”…there’s a reasonable degree of variation that can be caused by the slight differences in the specs of the various devices. Though grays (Gy) are the technically correct unit to use for measuring activity in terms of “absorbed” dose, sieverts (Sv), which represent a conversion of this to “equivalent” dose, are more familiar to most people. When we are looking at gamma or beta activity, grays and sieverts are essentially equivalent numerically, despite their different meanings (much like how 1 liter of water weighs 1 kilo), and the labeling of the droid’s display might be confusing to some citizens. …accuracy range of 20% and a detection range of from 0.01 microsievert/hr to 5.0 Sievert/hr, uses Geiger-Muller sensors placed at 1 meter height, displaying averaged samples updated every 60 seconds, etc.. It also states clearly that the readings are intended as a general guideline only. 
 
-* The Pelican micro case is shockproof and water-resistant. However it is not waterproof and it cannot be used underwater. Condensation can build up in the case due to temperature differences. This condensation will evaporate with time, or can simply be removed by opening the unit and drying it {with fibrefree cloth}. Closed-up inside its case the Nano can be used on bicycles without problem.
+#### Cautions and Hardware Protection
+
+* The Pelican micro case is shockproof and water-resistant. However, it is not waterproof and it cannot be used underwater. Condensation can build up in the case due to temperature differences. This condensation will evaporate with time, or can simply be removed by opening the unit and drying it {with fibrefree cloth}. Closed-up inside its case the Nano can be used on bicycles without problem.
 
 * Do not use the unit outside of its water resistant case with wet hands, when in the rain, or where too close to a dripping tap. 
 
-- The MICRO-SD CARD cannot be read over the USB port [??] -- instead use a micro SD card reader
+- The MICRO-SD CARD cannot be read over the USB port [??]; Use a micro SD card reader instead.
 
 **BATTERY Cautions:** (also see [[Nano Manual Kit Assembly|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]] (Charge via micro USB cable, yellow LED will dim once fully charged, full charge takes 5-6 hours, bGeigie nano runs approx 35-40 hours on a full charge in LOG mode. Battery indicators: icon in bottom right of display, and; Per cent of battery charged appears on startup screen.)
 
@@ -306,16 +322,13 @@ Although the Nano sensor inside its closed Pelican micro-case is well protected 
 > Measuring and learning about radiation is interesting. Please remember to not treat radiation sources casually. Exposure to even relatively low levels of radiation can result in negative health effects over time
 
 
-####15. RESOURCES, LINKS, SUPPORT
-*(for users of the Safecast bGeigie Nano mobile sensor of ionizing radiation...)* 
+#### Resources and Support
 
-Nano catch-all landing page [[http://blog.safecast.org/bgeigie-nano/]]
+-Nano catch-all landing page: [http://blog.safecast.org/bgeigie-nano/](http://blog.safecast.org/bgeigie-nano/)
 
-The Safecast website http://blog.safecast.org/ has articles, news, notices, API upload and open download of crowd-sourced radiation data and visualized mapping, etc
+The [Safecast website](http://blog.safecast.org/) has articles, news, notices, API upload and open download of crowd-sourced radiation data and visualized mapping, etc
 
-Join the Safecast Devices Discussions and Support: ([[devices group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. “A discussion group for the community using and hacking Safecast designed open source hardware including the Medcom Onyx and the bGeigie Nano”. It is listed among several links on the Safecast home page.
-
-Github is a community project development firmware archive. Safecast currently has 16 public github respositories, repos or buckets, including [[bGeigieNanoKit|https://github.com/Safecast/bGeigieNanoKit/]], the more veteran firmeware [[SafecastBGeigie|https://github.com/Safecast/SafecastBGeigie]], the electronics [[Eagle repo|https://github.com/Safecast/SafecastEagleHW]], etc.
+Join the [Safecast Devices Discussions and Support group](https://groups.google.com/forum/?hl=en#!forum/safecast-devices). 
 
 **Nano pages**: any nano user can edit these [[Nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]] (in various stages of community drafting):
 * [[Features/specifications|https://github.com/Safecast/bGeigieNanoKit/wiki/bGeigieNano-Features_specifications]]
@@ -326,6 +339,6 @@ Github is a community project development firmware archive. Safecast currently h
 * [[Parts and accessories|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]] (including tools and options)
 * [[Safety in radiation detection|https://github.com/Safecast/bGeigieNanoKit/wiki/Safety-in-radiation-detection]]
 
-Appropriate use of the Nano has a modest learning curve. Fortunately, the end user doesn’t have to master the fields of radiation safety, health physics and environmental sciences which in contrast are huge studies. Spot and mobile monitoring and crowd data-sharing projects require an orientation and a little practice.
+Appropriate use of the Nano has a modest learning curve. Fortunately, the end user doesn’t have to master the fields of radiation safety, health physics, and environmental sciences, which in contrast are huge studies. Spot and mobile monitoring and crowd data-sharing projects require an orientation and a little practice.
 
 The Safecast end user, the volunteer civilian monitor, **the citizen scientist** is helping to collect data, environmental information, for the public and for scientists. Scientists may use this data in their research methods, possibly making science, possibly discovering new knowledge in their fields. With Nano use and contribution of data logs to web datasets, Nano users learn and teach about radiation detection, safety and many issues. 
