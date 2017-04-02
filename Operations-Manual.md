@@ -57,11 +57,11 @@ In addition, the Safecast Air records location, date, and time. The location dat
 ## Measuring Ionizing Radiation in Logging Mode
 * In recording (logging) mode the display also shows a lock GPS indication. When the device locks onto GPS, it show the number of satellites found, and a small red LED will glow. The picture shows the “No GPS” message. In this case, GPS lock can be achieved by placing the device near a window and waiting for a few minutes
 
-- The small Red LED will only glow if: GPS is locked, SD card is present, battery has more than 10% charge left, unit is on for one minute, geiger tube is providing a pulse). It can be dimmed by putting the DIP switch #2 Off.
+- The small Red LED will only glow if the GPS is locked, the SD card is present, the battery has more than 10% charge left, the unit has been on for one minute, and the Geiger tube is providing a pulse. It can be dimmed by putting the DIP switch #2 Off.
 
-- The speaker "clicks" and small Blue LED blinks for each pulse from the geiger tube. It can be dimmed by putting the DIP switch #1 Off.
+- The speaker "clicks" and a small blue LED blinks for each pulse from the Geiger tube. It can be dimmed by putting the DIP switch #1 Off.
 
-- The red LED on GPS unit blinks every 1 second in case the GPS is not locked. After that blinks every 10 seconds once locked.
+- The red LED on GPS unit blinks every 1 second in case the GPS is not locked. After that, it blinks every 10 seconds once locked.
 
 - The date/time is in __UTC__ (formerly called GMT), rather than local time. The __date/time stamp__ refreshes when a log data is written to the card, each line in file. The time stamp is used to create the LOG file name  (e.g. "21080716.LOG" example described in DATA LOG section below).  The UTC log filename may be +/- one day off from the local date of the measurement given time zones and IDL (International Date Line). The file metadata is not updated as the FAT library is slimmed down/missing features to fit in RAM. (The log's file creation date may read a default date of 01/01/2000. Sort logs by filename and not by date field.)  When uploading a log, please enter its metadata in the required fields and submit for approval. 
 
