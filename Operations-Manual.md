@@ -1,22 +1,21 @@
 ## bGeigie Nano Kit Operating Instructions (March 2017)
 
-# Table of Contentspower
+# Table of Contents
 
 1.  Introduction
-2.  LED display fields, Toggle Modes
-3.  Start: Boot sequence
+2.  Powering the Device On
+3.  Switching Between Modes
 4.  How to measure in logging mode; GPS Reset
 5.  How to measure in surface mode
 6.  microSD Files; Parameter Settings; Alarm; Data Log
-7.  Mounting on person, vehicle, stand, etc.
-8.  API, uploading sharing data to Safecast
-9.  Uploading data to other datasets (comparative note)
-10. Downloading data from Safecast
-11. iOS app -- Safecast Geiger Bot
-12. Troubleshooting: Firmware, Hardware, Bugs, Cleaning, etc.
-13. Warranty, Certification, Calibration, reliability, validity, units
+7.  Mounting
+8.  Uploading Data to the Safecast Database With the Safecast API
+9.  Uploading Data to Other Datasets
+11. Safecast Geiger Bot App for iOS
+12. Troubleshooting
+13. Warranty
 14. Hardware Cautions
-15. Resources, links, support
+15. Resources and Support
 
 ---- 
 
@@ -148,8 +147,6 @@ Other Files on the Micro SD Card:  The micro-SD card comes with Apple disc syste
 
 ### Uploading Data to the Safecast Database With the Safecast API
 
-## About the Safecast API
-
 Your device is designed to submit data to the Safecast database through the Safecast API. To enable data submission, you’ll need to obtain an API key. The key is a credential that gives you access to the API, much like a username and password give you access to an email account.
 
 If you’re a Safecast Air beta tester, we’ll send you the API key privately. Once the kit is out of beta testing, users will [register on the Safecast site](https://api.safecast.org/en-US/users/sign_up) to get an API key. 
@@ -160,9 +157,9 @@ You can learn about how the Safecast API works by visiting the [API documentatio
 
 Nano data can be submitted to other radiation mapping datasets. For example, the free [[Geiger Bot iOS app|https://sites.google.com/site/geigerbot/]] allows you to upload data to servers other than the [[Safecast API dataset|https://api.safecast.org/]]. To do so, you'll need to configure the app with the details of your device, the particular sensor, data format, connection, etc.  
 
-####11. iOS App: Safecast Geiger Bot App
+### iSafecast Geiger Bot App for iOS
 
-* The Safecast Geiger Bot app works on iOS devices. 
+The Safecast Geiger Bot app works on iOS devices. 
 
 Nick Dolezal  on Oct 12: 
 
