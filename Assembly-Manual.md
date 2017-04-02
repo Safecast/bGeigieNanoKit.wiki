@@ -552,9 +552,7 @@ To test charging the battery, attach a mini USB cable to the Fio, then to a comp
 
 ## Mounting
 
-### Mounting
-
-#### Mobile Sensor 
+**Mobile Sensor** 
 
 When the Nano is mobile, the log mode display also shows height (m), distance traversed (km) and duration of measurement (hh:mm). 
 
@@ -571,7 +569,7 @@ See the photos and film clip detailing bGeigie Nano with extra options (such as 
 
 **Helicopter Drone** 
 
-[Safecast Air Force Drone Program](http://blog.safecast.org/2013/05/safecast-air-force-drone-program/)
+- [Safecast Air Force Drone Program](http://blog.safecast.org/2013/05/safecast-air-force-drone-program/)
 
 **Airplane Passengers** 
 
