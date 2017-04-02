@@ -280,17 +280,21 @@ Data interpretation, data sharing, interpretation, reliability, robustness, pres
 
 (Borrowing from Kalin comparing bGeigie against droids): >”…there’s a reasonable degree of variation that can be caused by the slight differences in the specs of the various devices. Though grays (Gy) are the technically correct unit to use for measuring activity in terms of “absorbed” dose, sieverts (Sv), which represent a conversion of this to “equivalent” dose, are more familiar to most people. When we are looking at gamma or beta activity, grays and sieverts are essentially equivalent numerically, despite their different meanings (much like how 1 liter of water weighs 1 kilo), and the labeling of the droid’s display might be confusing to some citizens. …accuracy range of 20% and a detection range of from 0.01 microsievert/hr to 5.0 Sievert/hr, uses Geiger-Muller sensors placed at 1 meter height, displaying averaged samples updated every 60 seconds, etc.. It also states clearly that the readings are intended as a general guideline only. 
 
-#### Hardware Cautions
+### Hardware Cautions
 
 * The Pelican micro case is shockproof and water-resistant. However, it is not waterproof and it cannot be used underwater. Condensation can build up in the case due to temperature differences. This condensation will evaporate with time, or can simply be removed by opening the unit and drying it {with fibrefree cloth}. Closed-up inside its case the Nano can be used on bicycles without problem.
 
 * Do not use the unit outside of its water resistant case with wet hands, when in the rain, or where too close to a dripping tap. 
 
-- The MICRO-SD CARD cannot be read over the USB port [??]; Use a micro SD card reader instead.
+- The MICRO SD CARD cannot be read over the USB port [??]. Use a micro SD card reader instead.
 
-**BATTERY Cautions:** (also see [[Nano Manual Kit Assembly|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]] (Charge via micro USB cable, yellow LED will dim once fully charged, full charge takes 5-6 hours, bGeigie nano runs approx 35-40 hours on a full charge in LOG mode. Battery indicators: icon in bottom right of display, and; Per cent of battery charged appears on startup screen.)
+**BATTERY Cautions:** 
 
-+ **NEVER charge the bGeigie while the unit is in ON.** Power MUST be turned OFF before charging to avoid permanent damage to the charge circuit. 
+Charge via the micro USB cable. The yellow LED will dim once fully charged. A full charge takes 5-6 hours. bGeigie nano runs approx 35-40 hours on a full charge in LOG mode. 
+
+The main battery indicator is the icon at the bottom right of the display. The percent of battery charged appears on the startup screen.
+
+**NEVER charge the bGeigie while the unit is in ON.** The power MUST be turned OFF before charging to avoid permanent damage to the charge circuit. 
 
 + Replace a broken (detached wire) battery with the same rating (2000mAh 3.7V Lithium Polymer (Li-Po, Li-Poly). The Nano charge circuit may overheat if larger batteries are used.
 
@@ -303,7 +307,9 @@ Although the Nano sensor inside its closed Pelican micro-case is well protected 
 
 - NEVER touch the membrane of the pancake sensor! (It can damage the sensor!) 
 
-- Air travel and air freight: Inside its tightly closed case the nano is safe in luggage and cargo holds (except from baggage delay, loss, etc.) Carry-on is preferred. See the thread [[travel advice|https://mail.google.com/mail/u/0/?hl=en&tab=wm#inbox/13fa6e90612f788a]], Pieter wrote, "I always carry the nano on board with me for the simple reason that I use the nano to Safecast at 10,000m height. It only works if you have a window seat... the nano is safest when in the cabin, but as long as the nano is in the Pelican case it should be perfectly safe to check it in as well. The Pelican case protects the nano very well. In fact LND ships the raw tubes in sealed cans, which much do the same as the Pelican case will."  
+**Air Travel and Air Freight** 
+
+Inside its tightly closed case the nano is safe in luggage and cargo holds (except from baggage delay, loss, etc.) Carry-on is preferred. See the thread [[travel advice|https://mail.google.com/mail/u/0/?hl=en&tab=wm#inbox/13fa6e90612f788a]], Pieter wrote, "I always carry the nano on board with me for the simple reason that I use the nano to Safecast at 10,000m height. It only works if you have a window seat... the nano is safest when in the cabin, but as long as the nano is in the Pelican case it should be perfectly safe to check it in as well. The Pelican case protects the nano very well. In fact LND ships the raw tubes in sealed cans, which much do the same as the Pelican case will."  
 
 [[Some of Onyx hardware precautions|http://medcom.com/wp-content/uploads/2013/03/Safecast-X-Kickstarter-Onyx-12.91.pdf]] , relevant for Nano??:
 > Precautions To keep the Onyx™ in good condition, handle it with care, and observe the following precautions:
