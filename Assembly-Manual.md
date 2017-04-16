@@ -32,11 +32,11 @@
 
 ## Introduction
 
-This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano). We're happy to be able to deliver this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
+This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](http://blog.safecast.org/bgeigie-nano/). We're happy to be able to deliver this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
 
 The kit format allows for cost savings and for DIY learning. The assembly can take as little as 3-4 hours depending on electronics skill and experience level, but beginners should probably allot about 8 hours. This assembly manual is for all users, including novices, so we are trying to make these instructions clear. If you're very experienced at assembling electronic devices, feel free to modify the order of the steps. 
 
-You can buy a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano).
+You can purchase a bGeigie nano kit at [kithub.cc](https://shop.kithub.cc/products/safecast-bgeigie-nano).
 
 -----
 
