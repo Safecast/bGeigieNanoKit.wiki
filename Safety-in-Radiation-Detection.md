@@ -9,7 +9,7 @@ Familiarity with your Geiger counter includes awareness of safe use.
 - Do not bring contaminated samples, used masks and gloves, or dusty clothing into clean environments. Bag your dusty, used gear before entering your vehicle or home. 
 - Wash your hands after leaving the field. Better yet, take a shower.
 
-Avoid radiation hazards that can be avoided. If you find some high hot sample or field – USE YOUR HEAD AND YOUR NANO. Don't touch it or hold it directly. Back off. Walk away. Monitor everything. Make sure to spot-read yourself. Did you, your belongings, or your shoes pick up contamination? Don’t track it with you into your house. Be especially careful with food to avoid ingestion of radiation. For example, if you have open leafy vegetables from the market that contacted the hot spot or the matter’s dusty vicinity, use the nano to spot check the food for possible contamination. If in doubt, throw it out. Don’t take food along when you sample, and wash your hands afterwards. 
+Avoid radiation hazards whenever possible. If you find some high hot sample or field – USE YOUR HEAD AND YOUR NANO. Don't touch it or hold it directly. Back off. Walk away. Monitor everything. Make sure to spot-read yourself. Did you, your belongings, or your shoes pick up contamination? Don’t track it with you into your house. Be especially careful with food to avoid ingestion of radiation. For example, if you have open leafy vegetables from the market that contacted the hot spot or the matter’s dusty vicinity, use the nano to spot check the food for possible contamination. If in doubt, throw it out. Don’t take food along when you sample, and wash your hands afterwards. 
 
 ## What Level of Radiation is Safe?
 
