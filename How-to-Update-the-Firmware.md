@@ -31,9 +31,9 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
 
 #### Build the Firmware From Scratch
 
-1. Install the latest FTDI serial driver: [http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
-2. Install Arduino sources: [https://arduino.googlecode.com/files/arduino-1.0.4-src.tar.gz](https://arduino.googlecode.com/files/arduino-1.0.4-src.tar.gz)
-3. Install CrossPack for AVR Development (contains AVRDUDE command and AVR cross-compiler): http://www.obdev.at/products/crosspack/index.html
+1. Install the [latest FTDI serial driver](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
+2. Install [Arduino sources](https://arduino.googlecode.com/files/arduino-1.0.4-src.tar.gz)
+3. Install [CrossPack for AVR Development](http://www.obdev.at/products/crosspack/index.html) (contains AVRDUDE command and AVR cross-compiler)
 4. Edit your environment $HOME/.bashrc to add the following lines:
 
          export ARDUINODIR=$HOME/arduino-1.0.4/
@@ -43,7 +43,7 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
 
 **Build and Upload the bGeigieNano Software**
 
-6. Download the latest software: [https://github.com/Safecast/bGeigieNanoKit/archive/master.zip](https://github.com/Safecast/bGeigieNanoKit/archive/master.zip)
+6. Download the [latest software](https://github.com/Safecast/bGeigieNanoKit/archive/master.zip)
 7. Build and upload the software:
 
          cp -r libraries $HOME/arduino-1.0.4/
@@ -54,14 +54,14 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
 
 #### Use a Prebuilt Image
 
-1. Install the latest FTDI serial driver: http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg
-2. Install CrossPack for AVR Development (contains avrdude command and AVR cross-compiler): http://www.obdev.at/products/crosspack/index.html
+1. Install the [latest FTDI serial driver](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
+2. Install [CrossPack for AVR Development](http://www.obdev.at/products/crosspack/index.html) (which contains AVRDUDE command and AVR cross-compiler)
 
 **Upload the bGeigieNano Software**
 
-3. From the terminal, type the following commands.
+3. Type the following commands into the terminal.
 
-- To find which USB device the Arduino is connected on (you should get something like /dev/tty.usbserial-A700eYeV):
+- To find which USB device the Arduino is connected on, type:
 
          ls /dev/tty.usbserial*
 
