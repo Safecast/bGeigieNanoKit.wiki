@@ -89,7 +89,7 @@ For those sourcing their own parts:
 2. Click on RAW to download the *"standard+nano+editable.ai"* file from GitHub. (To view this Adobe Illustrator file, rename the extension from *.ai* to *.pdf*, and then open it with your PDF reader.) 
 3. The average thickness of the three plates is 2.0mm. 
 
-Note that, according to Devices Group member Pieter, if all three plates have a thickness of 2.5mm, the Pelican case won't close. 1.5mm will work better. Another option is to cut one of the plates (preferably the middle one) from 2.5, and the other from 1.5mm to get a better "fit." If you need access to a laser-cutting machine or would like the address of a reasonable web order service, try searching the Internet, or asking around locally. You can also post to the devices group or email support at [info@safecast.org](mailto:info@safecast.org).
+Note that, according to Devices Group member Pieter, if all three plates have a thickness of 2.5mm, the Pelican case won't close. 1.5mm will work better. Another option is to cut one of the plates (preferably the middle one) from 2.5, and the other from 1.5mm to get a better "fit." If you need access to a laser-cutting machine or would like the address of a reasonable web order service, try searching the Internet, or asking around locally. You can also post to the [Devices Group](https://groups.google.com/forum/#!msg/safecast-devices) or email support at [info@safecast.org](mailto:info@safecast.org).
 
 ### Obtaining Parts
 
@@ -119,17 +119,17 @@ A small tool necessary for loading firmware upgrades and fixes. Here are a few o
 
 **[[Pocket AVR Programmer|https://www.sparkfun.com/products/9825]]** 
 
-This is for technical users who would like to program the Nano firmware. To learn more, see [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie), visit your local hackerspace, network with the Devices Group, or read the Arduino programming manuals on sites like [Arduino](https://www.arduino.cc/), [Adafruit](https://www.adafruit.com/), and [SparkFun](https://www.sparkfun.com).
+This is for technical users who would like to program the Nano firmware. To learn more, see [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie), visit your local hackerspace, network with the [Devices Group](https://groups.google.com/forum/#!msg/safecast-devices), or read the Arduino programming manuals on sites like [Arduino](https://www.arduino.cc/), [Adafruit](https://www.adafruit.com/), and [SparkFun](https://www.sparkfun.com).
 
-**Wireless Low-voltage Bluetooth Option**
+**Low-Voltage Bluetooth Wireless Option**
 
-[[BLEBee v1.0.1 board|http://www.seeedstudio.com/depot/bluetooth-bee-p-598.html]]  and iOS app [[BLExplr|https://itunes.apple.com/us/app/blexplr/id524018027?mt=8]] designed by Dr. Michael Kroll. 
+The [[BLEBee v1.0.1 board|http://www.seeedstudio.com/depot/bluetooth-bee-p-598.html]]  and iOS app [[BLExplr|https://itunes.apple.com/us/app/blexplr/id524018027?mt=8]] designed by Dr. Michael Kroll offer a low-voltage Bluetooth option. 
 
-Also see the [[product page|http://www.mkroll.mobi/?page_id=1070]], the [[BLEBee product forum|http://forum.mkroll.mobi/]], and the [[Safecast announcement|https://www.facebook.com/media/set/?set=a.628182673894097.1073741830.196772350368467&type=1]]. (Although BLE can talk to any Bluetooth 4.0, the BLExplr iOS apps work only in BLE-enabled apple devices. Similarly the Safecast Geigerbot is only in iOS.)
+For more on this option, see the [[product page|http://www.mkroll.mobi/?page_id=1070]], the [[BLEBee product forum|http://forum.mkroll.mobi/]], and the [[Safecast announcement|https://www.facebook.com/media/set/?set=a.628182673894097.1073741830.196772350368467&type=1]]. 
 
 **[[BoPET (Mylar) film|http://en.wikipedia.org/wiki/BoPET]] and/or Cut-Away Case for alpha-/beta Window or beta/gamma Window**
 
-See Joe Moross' (jam) thread [["Beta window"|https://groups.google.com/forum/#!msg/safecast-devices/8a_aJ3otQCw/0dUudUVHXBEJ]] 14/9/2013 in devices group. "...As the plastic case blocks alpha- beta- particle radiation, a hole (40 to 45mm in diameter) for a custom alpha-/beta-window can be bored in the case over the sensor.  Emergency 'space blankets' are a good source for thin aluminized Mylar.  ...The thickness should be between 10 and 30 microns. Thinner than 10um and it's too fragile. Thicker than 30um and you'll block all the alpha particles and noticeably attenuate the betas as well. Optionally the Nano can be fitted with a beta/gamma only window, which is less fragile... You can use duck tape to seal the film over the hole as we did on the earliest bGeigies.  Or, if you want a neater appearance, try searching hobby stores for model airplane covering film. The "chrome" film is aluminized BoPET (expanded Mylar) usually 25um thick. It also has a thin layer (~5um) of thermoplastic adhesive...The mylar a/b window is only useful where there are sufficient airborne particles."
+See Joe Moross' (jam) thread [["Beta window"|https://groups.google.com/forum/#!msg/safecast-devices/8a_aJ3otQCw/0dUudUVHXBEJ]] 14/9/2013 in the Devices Group. "...As the plastic case blocks alpha- beta- particle radiation, a hole (40 to 45mm in diameter) for a custom alpha-/beta-window can be bored in the case over the sensor.  Emergency 'space blankets' are a good source for thin aluminized Mylar.  ...The thickness should be between 10 and 30 microns. Thinner than 10um and it's too fragile. Thicker than 30um and you'll block all the alpha particles and noticeably attenuate the betas as well. Optionally the Nano can be fitted with a beta/gamma only window, which is less fragile... You can use duck tape to seal the film over the hole as we did on the earliest bGeigies.  Or, if you want a neater appearance, try searching hobby stores for model airplane covering film. The "chrome" film is aluminized BoPET (expanded Mylar) usually 25um thick. It also has a thin layer (~5um) of thermoplastic adhesive...The mylar a/b window is only useful where there are sufficient airborne particles."
 
 **Extras for Charging the Nano's Battery**
 
