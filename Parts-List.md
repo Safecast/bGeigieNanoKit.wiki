@@ -23,11 +23,11 @@ See the [Nano Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/A
 1. [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]] 
 2. Medcom IMI iRover HV board
 3. [[bGeigieNanoKit v.1.0.l PCB (printed circuit board)|http://oshpark.com/shared_projects/EElEjLq3]]. See the [[blog announcement|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] of Nano's purple-color Community PCB available from OSH Park. (The color of the PCB that comes with the kit is blue.)
-4. [[Arduino Fio|https://www.sparkfun.com/products/10116]]
-5. [[OpenLog |https://www.sparkfun.com/products/9530]]
+4. Arduino Fio
+5. OpenLog
 6. [[Adafruit Ultimate GPS|https://www.adafruit.com/products/746]]
 7. [[Monochrome 128x32 SPI OLED graphic display|https://www.adafruit.com/products/661]]
-8. [[2000mAh 3.7V 7.4Wh lithium polymer battery (Li-Po)| https://www.sparkfun.com/products/8483]]
+8. 2000mAh 3.7V 7.4Wh lithium polymer battery (Li-Po)
 9. [[Pelican 1010 micro-case|http://www.pelican.com/us/en/product/watertight-protector-hard-cases/micro-case/standard/1010/]]
 
 ### Small Parts
@@ -95,7 +95,7 @@ Note that, according to Devices Group member Pieter, if all three plates have a 
 
 #### Kit Order Fulfillment 
 
-To request missing/replacement kit part(s) by air mail, contact [info@safecast.org](info@safecast.org). You can also try searching the web for sources of DIY electronics, such as  [[sparkfun|https://www.sparkfun.com/categories]].) 
+To request missing/replacement kit part(s) by air mail, contact [info@safecast.org](info@safecast.org). You can also try searching the web for sources of DIY electronics.
 
 #### Distributor
 
@@ -113,14 +113,12 @@ Keep in mind that buying all of the parts at retail would likely cost at least a
 
 A small tool necessary for loading firmware upgrades and fixes. Here are a few options:
 
-- [[SparkFun FTDI Basic Breakout - 3.3V| https://www.sparkfun.com/products/9873]]
 - [[Adafruit FTDI Friend + Extras - v1.0|https://www.adafruit.com/products/284]]
 - [[GearMo USB to 3.3v TTL Header Like FTDI TTL-232R-3V3 With Windows 10 Support|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]] 
 
 **[[Pocket AVR Programmer|https://www.sparkfun.com/products/9825]]** 
 
-This is for technical users who would like to program the Nano firmware. To learn more, see [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie), visit your local hackerspace, network with the [Devices Group](https://groups.google.com/forum/#!msg/safecast-devices), or read the Arduino programming manuals on sites like [Arduino](https://www.arduino.cc/), [Adafruit](https://www.adafruit.com/), and [SparkFun](https://www.sparkfun.com).
-
+This is for technical users who would like to program the Nano firmware. To learn more, see [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie), visit your local hackerspace, network with the [Devices Group](https://groups.google.com/forum/#!msg/safecast-devices), or read the Arduino programming manuals on sites like [Arduino](https://www.arduino.cc/) and [Adafruit](https://www.adafruit.com/).
 **Low-Voltage Bluetooth Wireless Option**
 
 The [[BLEBee v1.0.1 board|http://www.seeedstudio.com/depot/bluetooth-bee-p-598.html]]  and iOS app [[BLExplr|https://itunes.apple.com/us/app/blexplr/id524018027?mt=8]] designed by Dr. Michael Kroll offer a low-voltage Bluetooth option. 
