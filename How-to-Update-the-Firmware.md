@@ -2,11 +2,12 @@
 
 1. [Introduction](#introduction)
 2. [Loading the Nano Firmware](#loading-the-nano-firmware)
-    1. [Build Yourself (Mac OS X)]()
-    2. Use a Prebuilt Image (Mac OS X)
-    3. Use the Uploader App (Mac OS X)
-    4. Linux Nano Firmware Installation
-    5. MS Windows 7 Nano Firmware Installation
+    1. Mac OS X
+        1. [Build the Firmware From Scratch](#build-the-firmware-from-scratch)
+        2. [Use a Prebuilt Image] (#use-a-prebuilt-image)
+        3. [Use the Uploader App] (#use-the-uploader-app)
+    2. Linux Nano Firmware Installation
+    3. MS Windows 7 Nano Firmware Installation
 3. Updating the Text Files on the SD Card
     1. Editing the Safecast Text File to Set Up the Wifi Connection
     2. Other Files on the SD Card
@@ -26,7 +27,9 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
 
 ## Loading the Nano Firmware
 
-### Build the Firmware Yourself (Mac OS X)
+### Mac OS X
+
+#### Build the Firmware Yourself (Mac OS X)
 *(For learning to compile source code, see http://www.ladyada.net/learn/avr/setup-mac.html.)*
 
 1. Install the latest FTDI serial driver: [http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
@@ -48,7 +51,7 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
          make
          make upload
 
-### Use a Prebuilt Image (Mac OS X)
+#### Use a Prebuilt Image (Mac OS X)
 
 1. Install the latest FTDI serial driver: http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg
 2. Install CrossPack for AVR Development (contains avrdude command and AVR cross-compiler): http://www.obdev.at/products/crosspack/index.html
@@ -70,14 +73,14 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
          /usr/local/bin/avrdude -DV -p atmega328p -P /dev/tty.usbserial-A700eYeV -c arduino -b 57600 -U flash:w:bGeigieNano.hex:i
 
 
-### Use the Uploader App (Mac OS X)
+#### Use the Uploader App (Mac OS X)
 The bGeigeiNano_V1.#.#_uploader.app.zip is in the [[Nano firmware master repo|https://github.com/Safecast/bGeigieNanoKit/blob/master/]], at the bottom of folder next to the current firmware hex file.  This uploader app will retrieve all software necessary for the build including the fdti driver.  
   
 1. With the Nano powered OFF, connect the FTDI breakout board 3.3V to your Nano fio pins (as described in tutorials at top)
 2. Connect a short-length USB cable to the mini USB on the breakout board and to the USB on your Mac.
 2. On your Mac, browse to the "bGeigeiNano_V1.#.#_uploader.app.zip" executable unzip file.  Click on the executable file's [[view RAW button|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigeiNano_V1.3.5_uploader.app.zip?raw=true]] to download the app's executable self-opening zip file.
 
-    Alternatively, if byou're rowsing in [[the Nano firmware master repo|https://github.com/Safecast/bGeigieNanoKit/blob/master/]], you first need to click once on the current *_V1.#.#.uploader.app.zip file to open the executable file page to see the "view RAW" (download) button.
+    Alternatively, if you're rowsing in [[the Nano firmware master repo|https://github.com/Safecast/bGeigieNanoKit/blob/master/]], you first need to click once on the current *_V1.#.#.uploader.app.zip file to open the executable file page to see the "view RAW" (download) button.
 
 3. Click on the downloaded *.uploader.app.zip executable self-opening file to unzip the app.
 
