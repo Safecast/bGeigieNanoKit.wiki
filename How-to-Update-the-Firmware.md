@@ -2,16 +2,16 @@
 
 1. [Introduction](#introduction)
 2. [Loading the Nano Firmware](#loading-the-nano-firmware)
-    1. Mac OS X
+    1. [Mac OS X](#mac-os-x)
         1. [Build the Firmware From Scratch](#build-the-firmware-from-scratch)
         2. [Use a Prebuilt Image] (#use-a-prebuilt-image)
         3. [Use the Uploader App] (#use-the-uploader-app)
-    2. Linux
-    3. MS Windows 7
-3. Updating the Text Files on the SD Card
-    1. Editing the Safecast Text File to Set Up the Wifi Connection
-    2. Other Files on the SD Card
-4. About the Safecast API
+    2. Linux(#linux)
+    3. MS Windows 7(ms-windows-7)
+3. [Updating the Text Files on the SD Card](#updating-the-text-files-on-the-sd-card)
+    1. [Editing the Safecast Text File to Set Up the Wifi Connection](#editing-the-safecast-text-file-to-set-up-the-wifi-connection)
+    2. [Other Files on the SD Card](#other-files-on-the-sd-card)
+4. [About the Safecast API](#about-the-safecast-api)
 
 ## Introduction
 
