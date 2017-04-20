@@ -8,6 +8,7 @@
         3. [Use the Uploader App](#use-the-uploader-app)
     2. [Linux](#linux)
     3. [MS Windows 7](#ms-windows-7)
+    4. [Next Steps](#next-steps)
 3. [Updating the Text Files on the SD Card](#updating-the-text-files-on-the-sd-card)
     1. [Editing the Safecast Text File to Set Up the Wifi Connection](#editing-the-safecast-text-file-to-set-up-the-wifi-connection)
     2. [Other Files on the Micro-SD Card](#other-files-on-the-micro-sd-card)
@@ -56,65 +57,66 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
 
 1. Install the [latest FTDI serial driver](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
 2. Install [CrossPack for AVR Development](http://www.obdev.at/products/crosspack/index.html) (which contains AVRDUDE command and AVR cross-compiler)
+3. Upload the bGeigieNano Software
 
-**Upload the bGeigieNano Software**
-
-3. Type the following commands into the terminal.
-
-- To find which USB device the Arduino is connected on, type:
+    a. To find which USB device the Arduino is connected on, type the following in Terminal:
 
          ls /dev/tty.usbserial*
 
-- To download the latest firmware for Arduino Fio:
+    b. To download the latest firmware for Arduino Fio, type:
 
          wget https://github.com/Safecast/bGeigieNanoKit/raw/master/bGeigieNano.hex
 
-- To upload the firmware to the Arduino Fio
+    c. To upload the firmware to the Arduino Fio, type:
 
          /usr/local/bin/avrdude -DV -p atmega328p -P /dev/tty.usbserial-A700eYeV -c arduino -b 57600 -U flash:w:bGeigieNano.hex:i
 
 
 #### Use the Uploader App
-The bGeigeiNano_V1.#.#_uploader.app.zip is in the [[Nano firmware master repo|https://github.com/Safecast/bGeigieNanoKit/blob/master/]], at the bottom of folder next to the current firmware hex file.  This uploader app will retrieve all software necessary for the build including the fdti driver.  
-  
-1. With the Nano powered OFF, connect the FTDI breakout board 3.3V to your Nano fio pins (as described in tutorials at top)
-2. Connect a short-length USB cable to the mini USB on the breakout board and to the USB on your Mac.
-2. On your Mac, browse to the "bGeigeiNano_V1.#.#_uploader.app.zip" executable unzip file.  Click on the executable file's [[view RAW button|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigeiNano_V1.3.5_uploader.app.zip?raw=true]] to download the app's executable self-opening zip file.
 
-    Alternatively, if you're rowsing in [[the Nano firmware master repo|https://github.com/Safecast/bGeigieNanoKit/blob/master/]], you first need to click once on the current *_V1.#.#.uploader.app.zip file to open the executable file page to see the "view RAW" (download) button.
+Download the Uploader app from the [bGeigie repository on GitHub](https://github.com/Safecast/bGeigieNanoKit/). The file for the app takes the form "bGeigeiNano_V1.#.#_uploader.app.zip". This app will retrieve all of the software necessary for the build, including the FTDI driver.  
+  
+1. With the Nano powered OFF, connect the FTDI breakout board 3.3V to your Nano Fio pins (as described in the tutorials)
+2. Connect a short USB cable to the mini-USB on the breakout board, and to the USB on your Mac.
+2. On your Mac, browse to the "bGeigeiNano_V1.#.#_uploader.app.zip" file and unzip it.  Click on the executable file's [[view RAW button|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigeiNano_V1.3.5_uploader.app.zip?raw=true]] to download the app's executable self-opening zip file.
+
+    Alternatively, if you're browsing in [[the Nano firmware master repo|https://github.com/Safecast/bGeigieNanoKit/blob/master/]], you first need to click once on the current *_V1.#.#.uploader.app.zip file to open the executable file page to see the "view RAW" (download) button.
 
 3. Click on the downloaded *.uploader.app.zip executable self-opening file to unzip the app.
 
-4. Find and click on the unzipped file "bGeigieNano_V1.#.#_uploader.app" (e.g. the current version "bGeigeiNano_V1.3.4_uploader.app").  The firmware will be flashed or loaded. The Nano should soon power up with the new firmware version number displayed in the top line of the splash screen "bGeigie Nano 1.#.#". If not, try again. 
+4. Find and click on the unzipped file "bGeigieNano_V1.#.#_uploader.app" (e.g. the current version is "bGeigeiNano_V1.3.5_uploader.app").  The firmware will be flashed or loaded. The Nano should soon power up with the new firmware version number displayed in the top line of the splash screen "bGeigie Nano 1.#.#". If not, try again. 
 
 5. Go to **general re-initialization** for GPS Reset (at top).
 
 ----
 ### Linux
-*Although Linux users may not need a guide to load Nano firmware, ftdichip.com has [[ftdi driver installation guides|http://www.ftdichip.com/Support/Documents/InstallGuides.htm]] including [[Linux|http://www.ftdichip.com/Support/Documents/AppNotes/AN_220_FTDI_Drivers_Installation_Guide_for_Linux%20.pdf]].*
+*Although Linux users may not need a guide to load Nano firmware, ftdichip.com has [[ftdi driver installation guides|http://www.ftdichip.com/Support/Documents/InstallGuides.htm]], including for [[Linux|http://www.ftdichip.com/Support/Documents/AppNotes/AN_220_FTDI_Drivers_Installation_Guide_for_Linux%20.pdf]].*
 
 ---- 
 ### MS Windows 7
 
-1. You will need to have the [FTDI driver](http://www.ftdichip.com/Drivers/VCP.htm). The driver allows for communication between the Nano Fio and the computer over the breakout board and a USB cable. 
-2. Plug the FDTI breakout board onto the 6 pin header, and then plug the recharging USB cable into your computer. The Nano will power up by itself (even though the Nano power switch is off). Note that you must use the 3.3V FTDI cable and insert it properly at the angled header pins on the FIO board. Make sure to follow pinout labels for which end is for the black wire, and which is green.
-3. Then run X-loader, select COM port, and then browse to HEX file (the **current version of the Nano firmware**  which is the [[bGeigieNano.hex file|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.hex]] in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]]. 
+1. To install the firmware on MS Windows, you will need to have the [FTDI driver](http://www.ftdichip.com/Drivers/VCP.htm). The driver allows for communication between the Nano Fio and the computer over the breakout board and a USB cable. 
+2. Plug the FDTI breakout board onto the 6-pin header, and then plug the recharging USB cable into your computer. The Nano will power up by itself (even though the Nano power switch is off). Note that you must use the 3.3V FTDI cable and insert it properly at the angled header pins on the FIO board. Make sure to follow the pinout labels for which end is for the black wire, and which is green.
+3. Then run X-loader, select COM port, and browse to HEX file (the **current version of the Nano firmware**  which is the [[bGeigieNano.hex file|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.hex]] in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]]. 
+---------------------
 
 Notes:
 
 - Leave the Nano power switch OFF when connecting the USB to the PC.
 
-- If you get the FTDI cable with the LED in the USB end, you will see light flashing when there is power and traffic while uploading happens. This helps as Xloader had a habit of getting hung up on first few attempts and would display "Uploading" when it had crashed until told to 'end task' through task manager.
+- If you have the kind of FTDI cable that places the LED at the USB end, you will see a light flashing when there's power, and also during uploads. 
 
-- Restart after the drivers load automatically on Windows 7 Pro after first connecting FTDI cable and Nano.  You may not need the drivers from the mini CD that came with cable.
+- Restart after the drivers load automatically on Windows 7 Pro after first connecting the FTDI cable and the Nano.  You may not need the drivers from the mini-CD that came with cable.
 
-- The hex file contains the firmware. Its GitHub address has been noted above in the Oct win-7 thread,  link and location of the firmware hex file (the **current version of the Nano firmware**  which is the [[bGeigieNano.hex file|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.hex]] in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]]. The Xloader uses a copy of that file on your drive. So first browse to that current bGeigieNano.hex in the GitHub archive. Press RAW button to see just the text. With notebook or a plain ASCII text editor, copy all that text into some anyfilename.hex on your drive, a TXT file with the extension “.hex”, the nano firmware file for XLoader.  The easiest location for the hex file is in the same XLoader folder.
+- The [hex file](https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.hex) contains the firmware. The Xloader uses a copy of that file on your drive. Click the RAW button to see the text in the file only. With Notebook or a plain ASCII text editor, copy all of the text into a new text file on your drive, and give it the file extension “.hex”.  It's best to save the hex file in the same XLoader folder.
 
-- The Arduino Fio uses ATmega328, according to the [[Sparkfun page|https://www.sparkfun.com/products/10116]] and this [[Arduino list|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].
+- The Arduino Fio uses ATmega328, according to this [[Arduino list|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].
 
-- The [[arduino.cc website|http://arduino.cc/]] has well-recommended guides and help. 
+- If you need more help, try reviewing [[Arduino's guides and help documentation|http://arduino.cc/]]. 
 
-AFTERWARDS **general re-initialization** for GPS Reset: Note for v.1.3.2 and higher: After you have applied the new firmware, you will need to reset the GPS unit to factory settings. To do so, remove the SD card and power on the nano. Wait for a minute, and then switch off the nano. The display will show a warning "No SD Card/GPS reset".  Insert the SD card and then switch on the nano and take it outside. The first GPS lock may take some time (a couple of minutes is typical but can be longer) Once locked, the next time you switch on, the lock should be immediate. *(Also in the [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]], see #4. Logging Mode: GPS Reset general re-initialization.)* 
+### Next Steps 
+
+**general re-initialization** for GPS Reset: Note for v.1.3.2 and higher: After you have applied the new firmware, you will need to reset the GPS unit to factory settings. To do so, remove the SD card and power on the nano. Wait for a minute, and then switch off the nano. The display will show a warning "No SD Card/GPS reset".  Insert the SD card and then switch on the nano and take it outside. The first GPS lock may take some time (a couple of minutes is typical but can be longer) Once locked, the next time you switch on, the lock should be immediate. *(Also in the [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]], see #4. Logging Mode: GPS Reset general re-initialization.)* 
 
 ## Updating the Text Files on the SD Card
 
