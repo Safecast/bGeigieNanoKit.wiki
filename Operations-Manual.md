@@ -244,11 +244,13 @@ You can report bugs and other issues at the [[issues page|https://github.com/Saf
 
 ### Cleaning
 
-1. Remove the nano from the case. Never wet the Nano's interior. 
+To clean the unit:
+
+1. Remove the Nano from the case. Never wet the Nano's interior. 
 2. Use a soft brush and air blower on the Nano, carefully. A vacuum may be another option (electronics labs use unheated air blowers for dusting off parts.)
 3. Rinse the liner in clean water, if necessary. 
-4. The case may be rinsed with clean slightly damp microfiber cloth. [Last rinse preferably in filtered or even distilled water-??]
-5. To wipe the LEDs., work with the screen display turned off and cool. Wipe the screen using light pressure.  Use clean, lint-free cotton, microfiber cloths or low-lint wipes. 
+4. The case may be rinsed with a clean, slightly damp microfiber cloth. 
+5. Turn the screen display off and wait until it's cool before wiping the LEDs. Wipe the screen using light pressure.  Use clean, lint-free cotton, microfiber cloths or low-lint wipes. 
 
 ### Warranty Information
 
@@ -256,98 +258,55 @@ For warranty information, email [contact@safecast.org](contact@safecast.org).
 
 **Calibration** 
 
-User Jam wrote the following:
+“The sensor is pre-calibrated. The calibration of the unit for Bq for Cs assumes the grid is in front of the pancake. The difference is around 5%. For gamma only, the grid has a negligible effect on the measured value.
 
-“The sensor is pre-calibrated so nothing needs to be done on that end. The calibration of the unit for Bq for Cs assumes the grid is in front of the pancake. The difference is around 5%. For gamma only, the grid has negligibly effect on the measured value.
+The uSv/h conversion from CPM is calibrated assuming the grid is on the tube. As all Safecast measurements are done with the pancake WITH grid, please keep the grid on the tube. The grid itself will not block alpha or beta radiation, but will reduce the sensitivity slightly, as the grid covers a small portion of the sensor. In practice, the difference with and without grid will be around 4-5% for a beta source, and less for a gamma source, according to bGeigie Nano user Jam.
 
-“The uSv/h conversion from CPM is calibrated assuming the grid is on the tube. As all Safecast measurements are done with the pancake WITH grid, please keep the grid on the tube. The grid itself will not block alpha or beta, but reduces the sensitivity a little bit as the grid covers a small portion of the sensor. In practice the difference with and without grid will be around 4-5% for a beta source, and less for a gamma source.
-
-“Geiger counters are very simple devices, the tube detects the particles flying through and counts them - this is the raw CPM count. The software we have preloaded the device with takes into account the sensor type and calibrates readings for Cs137 so all bGeigie Nano's have the same configuration and can be compared against each other.
-
-“So basically the only reason other devices like the inspector, has a calibration pot on them is to adjust for other type of isotopes accurately. Most devices are calibrated for Cs137. If you were interested in an accurate account of a different isotopes, then calibrating would be needed. The nano is set up to yes read for everything in CPM, but when talking about sieverts the math for the conversion only works for Cs137, Like most other units. Sieverts is the concentration of ionizing radiation absorbed per unit of a material's mass. Comparable to units of specific energy. If you wanted to know the amount of energy you are being blasted with of say, Sr90. The individual would have to find an accurate check source to recalibrate the device and input the correct math for the conversion. 
-
-“In the bad old days of analog Geiger counters, the pulses coming from the tube were fed to an integrator and that was used to generate a proportional current that would deflect the needle on the unit's display. As you might imagine, there were several ways that might not scale perfectly. Each integrator and amplifier was different as was the spring in the meter. And, they could change with time or temperature. Consequently, it was necessary to regularly feed them a pulse train of a known frequency and then adjust something until the needle pointed to the proper reading.
-
-“Digital technology alleviates all that. We count every pulse with a microprocessor and calculate the corresponding dose rate mathematically. The sensitivity of the sensors themselves is very consistent and stable. As is the time base for the processor. Unless something gets broken, a bGeigie Nano's calibration should never change. And if it does get broken, it is very likely to be obvious. 
-
-“Old analog clocks had a way to adjust their regulator too, but when have you ever heard of a digital quartz wristwatch needing adjustment? Never? Me neither.” - jam
-
-That said, see the example from the University of Maryland's [Radiation Instrumentation, Chapter II](http://www.des.umd.edu/rs/material/tmsg/rs4.html).
-
->>GM counters are usually calibrated against a specified reference standard at a fixed distance from the detector (usually 1 centimeter) and a variable pulse generator.
-Efficiencies for instruments expressing results in terms of counts rates can be calculated from the following formula,: Divide the observed sample count rate by the detector efficiency to obtain the actual disintegration rate, when efficiency is calculated:
-Efficiency = Observed Standard Count Rate (cpm)
-Known standard Disintegration Rate (dpm)
-<<
-
-Data interpretation, data sharing, interpretation, reliability, robustness, presentation, mapping, analysis, validity, reliability (learn to use correctly)… 
-
-**On Radiation Units**
-
-(Borrowing from Kalin comparing bGeigie against droids): >”…there’s a reasonable degree of variation that can be caused by the slight differences in the specs of the various devices. Though grays (Gy) are the technically correct unit to use for measuring activity in terms of “absorbed” dose, sieverts (Sv), which represent a conversion of this to “equivalent” dose, are more familiar to most people. When we are looking at gamma or beta activity, grays and sieverts are essentially equivalent numerically, despite their different meanings (much like how 1 liter of water weighs 1 kilo), and the labeling of the droid’s display might be confusing to some citizens. …accuracy range of 20% and a detection range of from 0.01 microsievert/hr to 5.0 Sievert/hr, uses Geiger-Muller sensors placed at 1 meter height, displaying averaged samples updated every 60 seconds, etc.. It also states clearly that the readings are intended as a general guideline only. 
+The software we have preloaded on the device takes the sensor type into account and calibrates readings for Cs137. All bGeigie Nanos have the same configuration and can be compared against one other. A bGeigie Nano's calibration should never change, unless the device is broken. 
 
 ### Hardware Cautions
 
-* The Pelican micro case is shockproof and water-resistant. However, it is not waterproof and it cannot be used underwater. Condensation can build up in the case due to temperature differences. This condensation will evaporate with time, or can simply be removed by opening the unit and drying it {with fibrefree cloth}. Closed-up inside its case the Nano can be used on bicycles without problem.
+- The Pelican micro case is shockproof and water-resistant. However, it is not waterproof and it cannot be used underwater. Condensation can build up inside the case, due to temperature differences. While this condensation will evaporate with time, you can also remove it by opening the unit and drying it with fiber-free cloth. 
 
-* Do not use the unit outside of its water resistant case with wet hands, when in the rain, or where too close to a dripping tap. 
+- Do not use the unit outside of its water-resistant case with wet hands, in the rain, or close to a dripping tap. 
 
-- The MICRO SD CARD cannot be read over the USB port [??]. Use a micro SD card reader instead.
+- The Micro-SD cannot be read through a USB port. Use a micro-SD card reader instead.
 
-**Batttery Cautions:** 
+**Battery Cautions:** 
 
-Charge via the micro USB cable. The yellow LED will dim once fully charged. A full charge takes 5-6 hours. bGeigie nano runs approx 35-40 hours on a full charge in LOG mode. 
+Charge the unit with the micro-USB cable. The yellow LED will dim once the unit is fully charged. A full charge takes 5-6 hours. The bGeigie Nano runs approx 35-40 hours on a full charge in recording mode. 
 
-The main battery indicator is the icon at the bottom right of the display. The percent of battery charged appears on the startup screen.
+The main battery indicator is the icon at the bottom right of the display. The percent of battery charge appears on the startup screen.
 
-**NEVER charge the bGeigie while the unit is in ON.** The power MUST be turned OFF before charging to avoid permanent damage to the charge circuit. 
+**NEVER charge the bGeigie while the unit is on.** The power MUST be turned OFF before charging to avoid permanent damage to the charge circuit. 
 
-+ Replace a broken (detached wire) battery with the same rating (2000mAh 3.7V Lithium Polymer (Li-Po, Li-Poly). The Nano charge circuit may overheat if larger batteries are used.
++ Replace a broken battery (that has a detached wire) with one that has the same rating (2000mAh 3.7V Lithium Polymer (Li-Po, Li-Poly). The Nano charge circuit may overheat if you use a larger battery.
 
-+ A Li-Po battery can be hazardous if mylar membrane is punctured. Handle carefully! 
-
++ A Li-Po battery can be hazardous if the mylar membrane is punctured. Please handle batteries carefully! 
 
 **SENSOR Cautions:**
 
-Although the Nano sensor inside its closed Pelican micro-case is well protected from shock and from pressure transients, sudden changes in pressure, like slamming a car door, can possibly damage the sensor. The pressure inside the tube is very low. The membrane is under constant tension from atmospheric pressure. Being at altitude *reduces* the strain on it. The membrane is basically extremely thin glass, mica to be precise; it's low density and very brittle. Any sharp shock can shatter it. Anything that pokes it will pop it like a party balloon. 
+Although the Nano sensor inside its closed Pelican micro-case is well protected from shock and pressure transients, sudden changes in pressure (such as slamming a car door) may damage the sensor. The pressure inside the tube is very low, and the membrane is under constant tension from atmospheric pressure. Being at altitude *reduces* the strain on it. Because the membrane is mica (basically extremely thin glass), it is low-density and very brittle. A sharp shock can shatter it, and it will pop if something pokes it. 
 
-- NEVER touch the membrane of the pancake sensor! (It can damage the sensor!) 
+- To avoid damage to the pancake sensor, NEVER touch the membrane! 
 
-**Air Travel and Air Freight** 
+**Onyx Hardware Precautions:**
 
-Inside its tightly closed case the nano is safe in luggage and cargo holds (except from baggage delay, loss, etc.) Carry-on is preferred. See the thread [[travel advice|https://mail.google.com/mail/u/0/?hl=en&tab=wm#inbox/13fa6e90612f788a]], Pieter wrote, "I always carry the nano on board with me for the simple reason that I use the nano to Safecast at 10,000m height. It only works if you have a window seat... the nano is safest when in the cabin, but as long as the nano is in the Pelican case it should be perfectly safe to check it in as well. The Pelican case protects the nano very well. In fact LND ships the raw tubes in sealed cans, which much do the same as the Pelican case will."  
+To keep the Onyx™ in good condition, handle it with care, and observe the following precautions:
 
-[[Some of Onyx hardware precautions|http://medcom.com/wp-content/uploads/2013/03/Safecast-X-Kickstarter-Onyx-12.91.pdf]] , relevant for Nano??:
-> Precautions To keep the Onyx™ in good condition, handle it with care, and observe the following precautions:
+- Do not contaminate the Onyx™ by touching it to radioactive surfaces or materials. Instead, hold it just above the surface that is suspected of contamination to take readings. 
 
-> Do not contaminate the Onyx™ by touching it to radioactive surfaces or materials. Instead, hold it just above the surface that is suspected of contamination to take readings. 
+- Do not leave the Onyx™ in temperatures over 122° F (50° C), or in direct sunlight for extended periods of time. 
 
-> Do not leave the Onyx™ in temperatures over 122° F (50° C) or in direct sunlight for extended periods of time. 
+- If the surface of the mica on your pancake detector becomes scratched or loses its coating, avoid making measurements with the detector window in direct sunlight, as this could affect the readings. 
 
-> If the surface of the mica on your pancake detector becomes scratched or loses its coating, avoid making measurements with the detector window in direct sunlight; this could affect the readings. 
-
-> Do not put the Onyx™ in a microwave oven. It cannot measure microwaves, and you may damage it or the oven. 
-
-> Measuring and learning about radiation is interesting. Please remember to not treat radiation sources casually. Exposure to even relatively low levels of radiation can result in negative health effects over time
+- Do not put the Onyx™ in a microwave oven. It cannot measure microwaves, and you may damage it or the oven. 
 
 
 #### Resources and Support
 
--Nano catch-all landing page: [http://blog.safecast.org/bgeigie-nano/](http://blog.safecast.org/bgeigie-nano/)
+- [Nano catch-all landing page](http://blog.safecast.org/bgeigie-nano/)
 
-The [Safecast website](http://blog.safecast.org/) has articles, news, notices, API upload and open download of crowd-sourced radiation data and visualized mapping, etc
+- [Safecast website](http://blog.safecast.org/) - articles, news, notices, API uploads, crowdsourced radiation data and maps, and more
 
-Join the [Safecast Devices Discussions and Support group](https://groups.google.com/forum/?hl=en#!forum/safecast-devices). 
-
-**Nano pages**: any nano user can edit these [[Nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]] (in various stages of community drafting):
-* [[Features/specifications|https://github.com/Safecast/bGeigieNanoKit/wiki/bGeigieNano-Features_specifications]]
-* [[How to setup build environment on Mac OS X|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X]] (+Nano firmware upgrade on MS-Windows)
-* [[Nano Wiki Home|https://github.com/Safecast/bGeigieNanoKit/wiki]] (index page in the NanoKit wiki folder)
-* [[NANO MANUAL|https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL]] (Kit assembly, connecting the pieces)
-* [[Nano Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]]   *(this page)*
-* [[Parts and accessories|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]] (including tools and options)
-* [[Safety in radiation detection|https://github.com/Safecast/bGeigieNanoKit/wiki/Safety-in-radiation-detection]]
-
-Appropriate use of the Nano has a modest learning curve. Fortunately, the end user doesn’t have to master the fields of radiation safety, health physics, and environmental sciences, which in contrast are huge studies. Spot and mobile monitoring and crowd data-sharing projects require an orientation and a little practice.
-
-The Safecast end user, the volunteer civilian monitor, **the citizen scientist** is helping to collect data, environmental information, for the public and for scientists. Scientists may use this data in their research methods, possibly making science, possibly discovering new knowledge in their fields. With Nano use and contribution of data logs to web datasets, Nano users learn and teach about radiation detection, safety and many issues. 
+- [Safecast Devices Discussions and Support group](https://groups.google.com/forum/?hl=en#!forum/safecast-devices) 
