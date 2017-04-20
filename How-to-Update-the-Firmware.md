@@ -135,7 +135,7 @@ You do not need to make any changes to config.txt. In the next step, you will ed
 
 After completing these steps, your safecast.txt file should look like this:
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast-txt.png)
+![](https://www.dropbox.com/s/d7r3u1ylzofivu8/safecast-txt.png?dl=0)
 
 The second to last line, opcn2_ids, contains information about the particulate sensor. The last line contains IDs for the humidity and temperature sensors.
 
