@@ -285,7 +285,7 @@ Data interpretation, data sharing, interpretation, reliability, robustness, pres
 
 - The MICRO SD CARD cannot be read over the USB port [??]. Use a micro SD card reader instead.
 
-**BATTERY Cautions:** 
+**Batttery Cautions:** 
 
 Charge via the micro USB cable. The yellow LED will dim once fully charged. A full charge takes 5-6 hours. bGeigie nano runs approx 35-40 hours on a full charge in LOG mode. 
 
