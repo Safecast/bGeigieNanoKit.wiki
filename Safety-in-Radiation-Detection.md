@@ -19,7 +19,7 @@ However, according to Safecast's Pieter Frankel, 100 counts per minute (equivale
 
 ## How can I find out the relative danger posed by my readings?    
 
-This is a very difficult question. For an introduction to the subject, we recommend reading the [Guide to the Safe Handling of Radioactive Materials in Research](http://shop.perkinelmer.com/content/manuals/gde_safehandlingradioactivematerials.pdf).
+This is a very difficult question. For an introduction to the subject, we recommend reading [Guide to the Safe Handling of Radioactive Materials in Research](http://shop.perkinelmer.com/content/manuals/gde_safehandlingradioactivematerials.pdf).
 
 If an instrument indicates an unexpectedly high dose rate, believe it and leave the area as soon as possible. Do not assume that it's an instrument failure. (Only assess the instrument's functionality once you're away from the high dose rate area. 
 
