@@ -6,8 +6,8 @@
         1. [Build the Firmware From Scratch](#build-the-firmware-from-scratch)
         2. [Use a Prebuilt Image] (#use-a-prebuilt-image)
         3. [Use the Uploader App] (#use-the-uploader-app)
-    2. Linux Nano Firmware Installation
-    3. MS Windows 7 Nano Firmware Installation
+    2. Linux
+    3. MS Windows 7
 3. Updating the Text Files on the SD Card
     1. Editing the Safecast Text File to Set Up the Wifi Connection
     2. Other Files on the SD Card
@@ -29,7 +29,7 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
 
 ### Mac OS X
 
-#### Build the Firmware Yourself (Mac OS X)
+#### Build the Firmware From Scratch
 *(For learning to compile source code, see http://www.ladyada.net/learn/avr/setup-mac.html.)*
 
 1. Install the latest FTDI serial driver: [http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
@@ -51,7 +51,7 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
          make
          make upload
 
-#### Use a Prebuilt Image (Mac OS X)
+#### Use a Prebuilt Image
 
 1. Install the latest FTDI serial driver: http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg
 2. Install CrossPack for AVR Development (contains avrdude command and AVR cross-compiler): http://www.obdev.at/products/crosspack/index.html
@@ -73,7 +73,7 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
          /usr/local/bin/avrdude -DV -p atmega328p -P /dev/tty.usbserial-A700eYeV -c arduino -b 57600 -U flash:w:bGeigieNano.hex:i
 
 
-#### Use the Uploader App (Mac OS X)
+#### Use the Uploader App
 The bGeigeiNano_V1.#.#_uploader.app.zip is in the [[Nano firmware master repo|https://github.com/Safecast/bGeigieNanoKit/blob/master/]], at the bottom of folder next to the current firmware hex file.  This uploader app will retrieve all software necessary for the build including the fdti driver.  
   
 1. With the Nano powered OFF, connect the FTDI breakout board 3.3V to your Nano fio pins (as described in tutorials at top)
@@ -93,7 +93,7 @@ The bGeigeiNano_V1.#.#_uploader.app.zip is in the [[Nano firmware master repo|ht
 *Although Linux users may not need a guide to load Nano firmware, ftdichip.com has [[ftdi driver installation guides|http://www.ftdichip.com/Support/Documents/InstallGuides.htm]] including [[Linux|http://www.ftdichip.com/Support/Documents/AppNotes/AN_220_FTDI_Drivers_Installation_Guide_for_Linux%20.pdf]].*
 
 ---- 
-### MS Windows 7 Nano Firmware Installation
+### MS Windows 7
 
 1. You will need to have the [FTDI driver](http://www.ftdichip.com/Drivers/VCP.htm). The driver allows for communication between the Nano Fio and the computer over the breakout board and a USB cable. 
 2. Plug the FDTI breakout board onto the 6 pin header, and then plug the recharging USB cable into your computer. The Nano will power up by itself (even though the Nano power switch is off). Note that you must use the 3.3V FTDI cable and insert it properly at the angled header pins on the FIO board. Make sure to follow pinout labels for which end is for the black wire, and which is green.
