@@ -15,7 +15,7 @@
 9. [Troubleshooting](#troubleshooting)
     1. [Troubleshooting the iSafecast Geiger Bot App for iOS](#troubleshooting-the-isafecast-geiger-bot-app-for-ios)
     2. [Troubleshooting the iSafecast Geiger Bot App's API](#troubleshooting-the-isafecast-geiger-bot-apps-api)
-    3. [Other Troubleshooting](#other-troubleshooting)
+    3. [Troubleshooting Other Issues](#troubleshooting-other-issues)
         1. [Firmware](#firmware)
     4. [Cleaning](#cleaning)
 10. [Warranty Information](#warranty-information)
@@ -214,30 +214,28 @@ Hardware factors that may affect output include:
 
 #### Troubleshooting the iSafecast Geiger Bot App's API
 
->2.1 Further, on the main numeric display of the app, you can tap on the top part of the screen to show a console with detailed log messages regarding connection attempts and which input device is selected. If successful, the API upload will return HTTP 201 CREATED.
+On the main numeric display of the app, you can tap on the top part of the screen to show detailed log messages containing information on connection attempts, and which input device is selected. If successful, the API upload will return HTTP 201 CREATED.
 
->3. Verify Input: 
->A. Tap the min/max arrow button in the lower-right hand corner of the map to resize it into a small window.
->B. The interface of the app has now changed. It is now split between fixed buttons at the bottom, and four possible display screens at the top, of which the map is 4 of 4. If you've used HP calculators and know what "Pipboy 3000" means, you can probably just stop reading right here. These four screens are: [Main Numeric Display] - [CPS/CPM graph] - [Audio input monitor graph] - [Map]
+**Verify Input**
 
->C. Tap the "<" button next to the white page dots under the map. You are now looking at the audio input monitor.
+1. Tap the min/max arrow button in the lower-right hand corner of the map to resize it into a small window. The interface will display fixed buttons at the bottom, and four possible display screens at the top. These four screens are "Main Numeric Display," "CPS/CPM graph," "Audio input monitor graph," and "Map."
 
->D. Verify you are correctly seeing counts from the Onyx appear. The black line represents the input. The red line which never moves is the threshold the input volume must exceed for it to be counted. The black line will be colored blue when it has been counted as a pulse.
+2. Tap the "<" button next to the white page dots under the map. The audio input monitor will appear.
 
->E. The two problems I've heard about so far preventing this from working are a bad serial cable, and a "Geiger Pulse" setting on the Onyx of something other than 6, which is the default. Confusingly, a bug in the Onyx release firmware prevents the Geiger Pulse from displaying properly. (it will always show 0) TL;DR: the Geiger Pulse setting on the Onyx will be fine unless changed from the default.
+3. Verify that the counts from the Onyx appear and that they're correct. The black line represents the input. The stationary red line represents the threshold the input volume must exceed for it to be counted. The black line will appear blue when it has been counted as a pulse.
 
->4. Configure Safecast Settings
->A. Now tap the "Settings" icon on the fixed button panel, which is a machine gear. Scroll to the bottom of the list and select "Safecast".
->B. Enter your API key. Change the upload interval as desired, but you shouldn't change the Safecast device.<< back to nano 
+If you're unable to verify input, you may have a defective serial cable. A "Geiger Pulse" setting on the Onyx of other than the default value of 6 may also cause problems. 
 
-According to the app author Nick Dolezal, the porting of Geiger Bot into Android is unlikely. See “Android / Platform Support Mini-FAQ” in https://sites.google.com/site/geigerbot/docs, "The majority of what Geiger Bot does is heavily tied to iOS-specific frameworks. It would almost all have to be rewritten."  However, on 3 Dec 2013 on Safecast Google groups, Peter Franken posted a link to https://www.facebook.com/safecast4android, "Safecast for Android is a client-server orientated environment to visualize radioactive data on interactive maps."  Also "[this is] a ground up rebuild for Android. Instead of in-app rendering, it will use a server to do it outside of the app. So it is not a port [of Geiger Bot]." On 7 Feb 2014, Safecast announced that "The first version of the [[Safecast app for Android|https://play.google.com/store/apps/details?id=com.ultratendency.safecast&hl=en]] is out!" (Reportedly it does visualization of the Safecast dataset mapping, but does not yet do API uploads or Geiger Bot functions.)
+4. Configure the App's Settings
 
-#### Other Troubleshooting
-Reportedly there is an [[issues page|https://github.com/Safecast/teamdata/issues]] for the Safecast GitHub technical team. Volunteer users report problems and bugs in the devices discussion group. 
+a. Tap the "Settings" icon on the fixed button panel (the machine gear). Scroll to the bottom of the list and select "Safecast."
+b. Enter your API key. Change the upload interval as desired, but do not change the Safecast device back to Nano. 
 
-A reported possible bug: Piezo electric buzzer gets quieter over time. 
+#### Troubleshooting Other Issues
 
-Display problems: >"Please check all solder joints carefully - you must have missed a joint or have a cold solder joint. It can cause the display to act unpredictably."
+If you experience problems with the display, check all solder joints carefully to verify that you haven't missed a joint, or that you don't have a cold solder joint. These issues can cause the display to act unpredictably.
+
+You can report bugs and other issues at the [[issues page|https://github.com/Safecast/bGeigieNanoKit/issues]] of the Safecast GitHub repository. Volunteer users report problems and bugs in the devices discussion group. 
 
 ##### Firmware
 * For the current version of the firmware, see the the .hex file in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]].
@@ -254,16 +252,11 @@ Display problems: >"Please check all solder joints carefully - you must have mis
 
 ### Warranty Information
 
-For warranty information, see the kit fulfillment in the Nano Manual Kit Assembly, or email [contact@safecast.org](contact@safecast.org). 
-
-#### Certification 
-
-“The nano itself will go through official certification for gamma reading inside and outside of the pelican case. Once this has been done and we find any variance, the nano allows for easy recalibration in the parameter file that's on the nano's SD card. ; the Onyx certification we found accuracy within 2% over a wide range of radiation. itself (like the Onyx with the same GM pancake sensor) Source” [[Information, Misinformation, Disinformation (or, these aren’t the droids you’re looking for)|http://blog.safecast.org/2012/12/information-misinformation-disinformation-or-these-arent-the-droids-youre-looking-for-part-1/ ]] Part 1 December 29, 2012, which blog article compares different kinds of radiation detectors, radiation units, etc. 
+For warranty information, email [contact@safecast.org](contact@safecast.org). 
 
 **Calibration** 
 
 User Jam wrote the following:
-
 
 “The sensor is pre-calibrated so nothing needs to be done on that end. The calibration of the unit for Bq for Cs assumes the grid is in front of the pancake. The difference is around 5%. For gamma only, the grid has negligibly effect on the measured value.
 
