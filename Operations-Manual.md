@@ -29,13 +29,13 @@ The term "radiation" refers to energy emitted by a source. This includes light, 
 
 The bGeigie Nano measures alpha, beta, and gamma radiation. 
 
-Alpha Radiation - Alpha particles are charged particles that have a large mass and charge. As a result, they don't penetrate materials as easily as other types of ionizing radiation. They also don't travel very far.
+| Type | Description |
+| ---- | ----------- |
+| Alpha Radiation | Alpha particles are charged particles that have a large mass and charge. As a result, they don't penetrate materials as easily as other types of ionizing radiation. They also don't travel very far. |
+| Beta Radiation | Beta particles are similar to electrons. They are lighter than alpha particles and travel farther, up to a few feet through air. |
+| Gamma Radiation | Gamma particles are the most powerful form of ionizing radiation. They travel very far at the speed of light and penetrate most materials easily. Thick layers of concrete, lead, steel, or similar materials are required to stop gamma particles. |
 
-Beta Radiation - Beta particles are similar to electrons. They are lighter than alpha particles and travel farther, up to a few feet through air. 
-
-Gamma Radiation - Gamma particles are the most powerful form of ionizing radiation. They travel very far at the speed of light and penetrate most materials easily. Thick layers of concrete, lead, steel, or similar materials are required to stop gamma particles.
-
-The Nano's maximum operating range is about 350,000cpm, or 1mSv/h (1 millisievert per hour dose rate or 1000µSv/h microsieverts per hour) (micro sometimes written with u, uSv=µSv). 
+The Nano's maximum operating range is about 350,000cpm, or 1mSv/h (1 millisievert per hour dose rate or 1000µSv/h microsieverts per hour) (micro is sometimes written with a u, uSv=µSv). 
 
 The Nano can be mounted on a car window. It can also be used in static or spot radiation detection. Nano users can submit their mobile radiation measurements to Safecast, an online global mapping system developed by Safecast and MIT Media Lab. 
 
