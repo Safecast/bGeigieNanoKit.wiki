@@ -10,7 +10,7 @@
     3. [MS Windows 7](#ms-windows-7)
 3. [Updating the Text Files on the SD Card](#updating-the-text-files-on-the-sd-card)
     1. [Editing the Safecast Text File to Set Up the Wifi Connection](#editing-the-safecast-text-file-to-set-up-the-wifi-connection)
-    2. [Other Files on the Micro SD Card](#other-files-on-the-micro-sd-card)
+    2. [Other Files on the Micro-SD Card](#other-files-on-the-micro-sd-card)
 4. [About the Safecast API](#about-the-safecast-api)
 
 ## Introduction
@@ -139,7 +139,7 @@ After completing these steps, your safecast.txt file should look like this:
 
 The second to last line, opcn2_ids, contains information about the particulate sensor. The last line contains IDs for the humidity and temperature sensors.
 
-### Other Files on the Micro SD Card
+### Other Files on the Micro-SD Card
 
 The micro-SD card comes with Apple disc system files and folders. The file names for these begin with a dot. [Non-Apple devices users can delete these apple system files. Although there's plenty of space to leave the small files on the 2gb Micro SD card. The main thing is to keep the two Nano configuration files.]
 
