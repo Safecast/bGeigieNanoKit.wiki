@@ -17,29 +17,32 @@ Unfortunately, there's very little agreement within the health physics world abo
 
 However, according to Safecast's Pieter Frankel, 100 counts per minute (equivalent to approximately .3 microSieverts per hour) above background level is considered contaminated.
 
-## WARNINGS 
-
-The indicators and dose equivalent rate displayed by Geiger Bot are not a guarantee of safety. There are types of radiation that are difficult to measure with standard GM tubes (alpha, soft beta, neutron, soft x-ray, etc). The greatest risk to your health is likely from ingesting or inhaling radioisotopes, and a gross radiation background count cannot directly measure that.
-
-Note that high-radiation zones are not for novices.
-
-For more on radiation safety and safe use, see these resources: 
-
-[[Radiation safety: Educated Guess|https://groups.google.com/forum/?hl=en#!searchin/safecast-japan/safety/safecast-japan/fV_DAWD63fo/uA_W_1rUhzgJ]]
-
-[[Video on Radiation Absorption Filtering Methods| http://blog.safecast.org/2011/05/radiation-measurement-experiment/]]
-
-[[Respirator Fact Sheet at National Personal Protective Technology Laboratory (CDC/NPPTL)|http://www.cdc.gov/niosh/npptl/topics/respirators/factsheets/respfact.html]]
-
------------------------
-
-## How can I find out the relative danger from these readings to put some perspective on to them?    
+## How can I find out the relative danger posed by my readings to put some perspective on them?    
 
 This is a very difficult question. For an introduction to the subject, we recommend reading the [Guide to the Safe Handling of Radioactive Materials in Research](http://shop.perkinelmer.com/content/manuals/gde_safehandlingradioactivematerials.pdf).
 
-“If an instrument indicates an unexpectedly high dose rate, believe it and leave the area as soon as possible. Do not assume that it is an instrument failure. (Only once away from the high dose rate area should the instrument functionality be assessed.)” -- from http://www.hse.gov.uk/pubns/irp7.pdf 
+If an instrument indicates an unexpectedly high dose rate, believe it and leave the area as soon as possible. Do not assume that it's an instrument failure. (Only assess the instrument's functionality once you're away from the high dose rate area. 
+
+## WARNINGS 
+
+The indicators and dose equivalent rate displayed by Geiger Bot are not a guarantee of safety. There are types of radiation that are difficult to measure with standard GM tubes (such as alpha, soft beta, neutron, and soft x-ray). The greatest risk to your health is likely from ingesting or inhaling radioisotopes, and a gross radiation background count cannot directly measure that.
+
+Note that high-radiation zones are not for novices.
+
+
+## Additional Resources
+
+For more on radiation safety and safe use, see these resources: 
+
+[Radiation Safety: Educated Guess](https://groups.google.com/forum/?hl=en#!searchin/safecast-japan/safety/safecast-japan/fV_DAWD63fo/uA_W_1rUhzgJ)
+
+[Video on Radiation Absorption Filtering Methods](http://blog.safecast.org/2011/05/radiation-measurement-experiment/)
+
+[[espirator Fact Sheet at National Personal Protective Technology Laboratory (CDC/NPPTL)](http://www.cdc.gov/niosh/npptl/topics/respirators/factsheets/respfact.html)
 
 The web has endless information on safe use of radiation detection devices. Find your own favorite safety page. Share your information and experience with others.
+
+------------------------------
 
 ## Sources:
 
@@ -47,3 +50,4 @@ The web has endless information on safe use of radiation detection devices. Find
 [Safecast blog](http://blog.safecast.org/2011/06/measuring-hot-particles-from-air-filters/)
 [[Blog Post: Farm Readings in Hanawa Near Shirakawa| http://blog.safecast.org/2011/06/farm-readings-in-hanawa-near-shirakawa/]]
 [[Geiger Bot app docs|https://sites.google.com/site/geigerbot/docs]]
+http://www.hse.gov.uk/pubns/irp7.pdf
