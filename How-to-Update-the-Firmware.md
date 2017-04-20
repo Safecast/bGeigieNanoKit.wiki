@@ -18,29 +18,28 @@
 Firmware is software that’s embedded in a device or piece of hardware. Before using your device, you will need to load Nano firmware upgrades and fixes. You'll also need to configure the text files that come on your SD card.
 
 **bGeigie Nano firmware loading (installation) requires:**
-- an **FTDI breakout board 3.3V** (a small accessory tool: i.e. this [[one| https://www.sparkfun.com/products/9873]]; that [[one|https://www.adafruit.com/products/284]], or; combined in USB cable [[another one|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]]);
-- a short length **USB-to-miniUSB cable**;
-- the Nano power switch turned **OFF** before connecting (powers up from the FTDI breakout connection to computer's USB);
-- **FTDI and AVR drivers** and the current version **Nano firmware**, which is the .hex file in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]]. ((1c)-mac uploader app automatically retrieves all software; (2) MS-Win XLoader includes AVR).
-
-(See relevant photos at Sparkfun [[Arduino Fio |https://www.sparkfun.com/products/10116]], Arduino [[Fio Programming|http://arduino.cc/en/Main/ArduinoBoardFioProgramming]] or at Setup System programming bGeigie [[README.md|https://github.com/Safecast/SafecastBGeigie]].) 
+- An **FTDI breakout board 3.3V** (a small accessory tool), such as: 
+   - [[FTDI Friend + extras - v1.0|https://www.adafruit.com/products/284]] 
+   - [[GearMo USB to 3.3v TTL Header like FTDI TTL-232R-3V3 with Windows 10 Support|https://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]])
+- A short-length **USB-to-miniUSB cable**
+- The Nano power switch to be turned **OFF** before connecting (powers up from the FTDI breakout connection to computer's USB)
+- **FTDI and AVR drivers** and the current version of the **Nano firmware**, which is the .hex file in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]]. The Mac uploader app automatically retrieves all software, and the MS-Win XLoader includes AVR.
 
 ## Loading the Nano Firmware
 
 ### Mac OS X
 
 #### Build the Firmware From Scratch
-*(For learning to compile source code, see http://www.ladyada.net/learn/avr/setup-mac.html.)*
 
 1. Install the latest FTDI serial driver: [http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
 2. Install Arduino sources: [https://arduino.googlecode.com/files/arduino-1.0.4-src.tar.gz](https://arduino.googlecode.com/files/arduino-1.0.4-src.tar.gz)
-3. Install CrossPack for AVR Development (contains avrdude command and AVR cross-compiler): http://www.obdev.at/products/crosspack/index.html
+3. Install CrossPack for AVR Development (contains AVRDUDE command and AVR cross-compiler): http://www.obdev.at/products/crosspack/index.html
 4. Edit your environment $HOME/.bashrc to add the following lines:
 
          export ARDUINODIR=$HOME/arduino-1.0.4/
          export BOARD=fio
 
-5. Restart a new terminal window
+5. Restart a new Terminal window
 
 **Build and Upload the bGeigieNano Software**
 
@@ -50,6 +49,8 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
          cp -r libraries $HOME/arduino-1.0.4/
          make
          make upload
+
+*To learn how to compile source code, see [Lady Ada's AVR Tutorial](http://www.ladyada.net/learn/avr/setup-mac.html).*
 
 #### Use a Prebuilt Image
 
