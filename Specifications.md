@@ -25,7 +25,7 @@ The bGeigie Nano has three modes.
 
 | bGeigie Mode         | xGeigie Mode | iGeigie Mode  |
 | -------------------- |--------------| ------------  |
-| Mobile radiation sensor logging with display indicators for CPM and µSv/h, number of satellites locked, altitude (m), distance traversed (km), total duration of measurement (h:m), and time stamp (dd:hh:mm:ss)  |  Geiger counter (no logging) with display indicators for µSv/h dose-rate (Cs137), max dose-rate, dosimeter, CPM, Bq/m2 (Cs137), time stamp, and alarm LED  | iPhone-compatible output for the Safecast iOS app, which displays dose rate, mapping and can upload data realtime to Safecast API  |
+| Mobile radiation sensor logging with display indicators for CPM and µSv/h, number of satellites locked, altitude (m), distance traversed (km), total duration of measurement (h:m), and time stamp (dd:hh:mm:ss)  |  Geiger counter (no logging) with display indicators for µSv/h dose-rate (Cs137), max dose-rate, dosimeter, CPM, Bq/m2 (Cs137), time stamp, and alarm LED  | iPhone-compatible output for the Safecast iOS app that displays dose rate, maps data, and uploads data to the Safecast API in real time |
 
 * Note that there is a **hot switch** for switching between bGeigie (logging) and xGeigie (no logging) modes. Data recording will be paused in xGeigie mode.
 
