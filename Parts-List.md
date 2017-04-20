@@ -34,7 +34,7 @@ See the [Nano Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/A
 
 #### Resistors 
 
-The kit contains a total of 11 resistors (of six different types, listed below). 
+The kit contains a total of 11 resistors. The resistors come in six different types: 
 
 1. 047     Ohm , x1 ;  (R7)
 2. 001   k Ohm , x4 ;  (R2; R4; R10; R12)
@@ -51,9 +51,9 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 1. Capacitors, 100nF Ceramic x3  (C1, C2, C3)
 2. Diode 1N4148 
 3. Dual-Dipswitch 
-4. LED Blue (Count)
-5. LED Red (Log/alarm)
-6. Piezo Buzzer (B1)
+4. LED, blue (Count)
+5. LED, red (Log/alarm)
+6. Piezo buzzer (B1)
 7. Push button (S5)
 8. On/off switch (power)
 9. Toggle Switch (mode)
@@ -71,23 +71,12 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 4. One 6-pin length female header 
 5. One 8-pin length female header
 
-*As detailed in the Manual, you should cut four of these headers, as follows:*
-
-1. One 40-pin (or “leg”) length, straight, male header. Cut this row into four pieces to mount the Arduino Fio (14-pin and 8-pin), the GPS (9-pin) and the OpenLog memory unit (6-pin).
-
-2. One 19-pin length, male header. Cut one (1x) 4-pin length for mounting the audio out jack which will be attached on the back side of the main board. Also cut four (x4) 2-pin lengths from this row.
-
-3. One 10-pin length, angled, male header: Cut this row into a 6-pin length which will be attached to the Arduino Fio for connecting to an external cable for loading ﬁrmware, etc. From the remainder of the row cut a 3-pin length which will be attached to the backside of the board as part of the “triple connector.”
-
-4. One 6-pin length, female header: Cut one 3-pin length to use for connecting the iRover cable to the triple connector (see Step 02)
-
 #### Fasteners and Spacers
 
-1. Black Plastic 10mm long, (x.dim?)  HEXAGONAL STANDOFFS (x12)  
-2. Clear plastic SCREWS and NUTS, to fasten black standoffs (x??)
-3. various Stainless STEEL STANDOFFS, SCREWS AND NUTS, (for connecting boards  (x??) **--still to do this line**
-      (E.g., the two nuts used to secure the LED display to the Nano are size M2 nut.)
-4. Double-sided Foam Tape (not thick, at least ?? length before division)
+1. Black Plastic 10mm long, with hexagonal standoffs (x12)  
+2. Clear plastic screws and nuts, to fasten black standoffs
+3. Various stainless steel standoffs, screws, and nuts (for connecting boards; e.g., the two nuts used to secure the LED display to the Nano are size M2)
+4. Double-sided foam tape
 5. Plastic square (insulation to protect battery)
 6. Strap(s) for mounting
 7. Clear neoprene feet (runners or pads) (x8)
@@ -96,23 +85,25 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 
 For those sourcing their own parts: 
 
-1. Open [[the GitHub repository containing templates for laser cutting|https://github.com/Safecast/bGeigieNanoKit/blob/master/lasercut%20files/standard%20nano%20editable.ai]].
-2. Click on RAW to download the  *"standard+nano+editable.ai"* file from GitHub. (A simple trick to view this *.ai* adobe illustrator format is to rename the extension from *.ai* to *.pdf* and then open it with your PDF reader.) 
-3. The average thickness of the three plates is 2.0mm. (According to Pieter on devices group: if all three are 2.5mm, that may be too much [what with possible extras like wireless battery recharger and BLEBee Xbee socket option] the Pelican case won't close. 1.5mm will work better. Or cut one of the plates (recommends the middle plate) from 2.5 and the other from 1.5mm to get a better "fit".) If you need access to a laser-cutting machine or address of a reasonable web order service, google search and ask around locally. Query technical cognoscenti on the devices group or email support at [info@safecast.org](mailto:info@safecast.org).
+1. Open [[the GitHub repository containing the templates for laser cutting|https://github.com/Safecast/bGeigieNanoKit/blob/master/lasercut%20files/standard%20nano%20editable.ai]].
+2. Click on RAW to download the *"standard+nano+editable.ai"* file from GitHub. (To view this Adobe Illustrator file, rename the extension from *.ai* to *.pdf*, and then open it with your PDF reader.) 
+3. The average thickness of the three plates is 2.0mm. 
+
+Note that, according to Devices Group member Pieter, if all three plates have a thickness of 2.5mm, the Pelican case won't close. 1.5mm will work better. Another option is to cut one of the plates (preferably the middle one) from 2.5, and the other from 1.5mm to get a better "fit." If you need access to a laser-cutting machine or would like the address of a reasonable web order service, try searching the Internet, or asking around locally. You can also post to the devices group or email support at [info@safecast.org](mailto:info@safecast.org).
 
 ### Obtaining Parts
 
 #### Kit Order Fulfillment 
 
-To request missing/replacement kit part(s) by air mail, contact [info@safecast.org](info@safecast.org). (If you're in a hurry, search your local and web DIY electronics sources, e.g. [[sparkfun|https://www.sparkfun.com/categories]].) 
-
-All Nano parts are available from suppliers. To buy all of the parts retail would likely cost at least as much as the price of kit. 
+To request missing/replacement kit part(s) by air mail, contact [info@safecast.org](info@safecast.org). You can also try searching the web for sources of DIY electronics, such as  [[sparkfun|https://www.sparkfun.com/categories]].) 
 
 #### Distributor
 
-As of April 1, 2017, the Nano Kit is available through [[Amazon|http://bit.ly/bgeigie]] from Geiger Counters. 
+As of April 1, 2017, the Nano Kit is available from [[Amazon|http://bit.ly/bgeigie]] through Geiger Counters. 
 
 Alternatively, you can acquire parts separately and source your own kit. All parts are available off the shelf. A purple version [[bGeigie Nano PCB|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] is available at [[OSH PARK|http://oshpark.com/shared_projects/EElEjLq3]]. 
+
+Keep in mind that buying all of the parts at retail would likely cost at least as much as the complete kit. 
 
 ***
 
