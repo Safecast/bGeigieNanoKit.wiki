@@ -27,7 +27,7 @@ The Safecast bGeigie Nano kit is a *geo-tagged mobile sensor of ionizing radiati
 
 The term "radiation" refers to energy emitted by a source. This includes light, heat, microwaves, and other types of energy. Ionizing radiation is a type radiation that has so much energy that it removes electrons from the atoms and molecules that make up air, water, and living tissue. This activity can harm the molecules in our bodies, leading to diseases like cancer. Radiation can come from either natural or human-made sources. Natural sources include radioactive rocks, elements, and a radioactive gas called radon. Human-made sources include nuclear power plants and medical diagnostic tests, such as x-rays.
 
-The Nano measures alpha, beta, and gamma radiation. 
+The bGeigie Nano measures alpha, beta, and gamma radiation. 
 
 Alpha Radiation - Alpha particles are charged particles that have a large mass and charge. As a result, they don't penetrate materials as easily as other types of ionizing radiation. They also don't travel very far.
 
