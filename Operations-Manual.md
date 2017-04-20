@@ -35,40 +35,51 @@ The bGeigie Nano measures alpha, beta, and gamma radiation.
 | Beta Radiation | Beta particles are similar to electrons. They are lighter than alpha particles and travel farther, up to a few feet through air. |
 | Gamma Radiation | Gamma particles are the most powerful form of ionizing radiation. They travel very far at the speed of light and penetrate most materials easily. Thick layers of concrete, lead, steel, or similar materials are required to stop gamma particles. |
 
-The Nano's maximum operating range is about 350,000cpm, or 1mSv/h (1 millisievert per hour dose rate or 1000µSv/h microsieverts per hour) (micro is sometimes written with a u, uSv=µSv). 
+The Nano's maximum operating range is about 350,000cpm, or 1mSv/h (1 millisievert per hour dose rate or 1000µSv/h microsieverts per hour). 
 
-The Nano can be mounted on a car window. It can also be used in static or spot radiation detection. Nano users can submit their mobile radiation measurements to Safecast, an online global mapping system developed by Safecast and MIT Media Lab. 
+The Nano can be mounted on a car window, or used for static or spot radiation detection. Nano users can submit their mobile radiation measurements to Safecast, an online global mapping system developed by Safecast and MIT Media Lab. 
 
-In addition, the Safecast Air records location, date, and time. The location data allows Safecast to map the measurements and understand the distribution of ionizing radiation. Safecast uses the date and time information to track how ionizing radiation concentrations change over time. The do-it-yourself kit allows for customization, cost savings, and learning. 
+The Nano also records location, date, and time. The location data allows Safecast to map the measurements and understand the distribution of ionizing radiation. Safecast uses the date and time information to track how ionizing radiation concentrations change over time. The do-it-yourself kit enables customization, cost savings, and learning. 
 
 
 ## Powering the Device On
 
-The power switch is a sliding switch at the lower right. To turn the unit on, slide it to the up position. 
+To turn the unit on, slide the switch at the lower right to the up position. 
 
-The SAFECAST logo will appear on the display as the splash screen for about one second. The next start-up screen has these the name of model “bGeigie Nano”, the firmware version number, battery charge level, basic settings, and the user’s name (or other customizable information) are indicated.  
+The SAFECAST logo will appear on the display for approximately one second. The next start-up screen displays the name of model (bGeigie Nano), the firmware version number, battery charge level, basic settings, and the user’s name (or other customizable information).  
 
 ## Switching Between Modes
 
-* The bGeigie Nano has two operating (display and recording) modes, controlled by the toggle switch at upper right. Label on the transparent top panel: (to the right) "bq/m^2; uS/h", (to left) "log; cpm".
+* The bGeigie Nano has two operating modes, "display" and "recording". To alternate between them, use the toggle switch at the upper right. Label on the transparent top panel: (to the right) "bq/m^2; uS/h", (to left) "log; cpm".
 
-+ The “up” position (to the right) switches the unit into Geiger counter mode without recording (no logging). Fields displayed on the OLED are indicators for uSv/h dose-rate (Cs137), max dose-rate, dosimeter, Bq/m2 display (Cs137), time stamp and Alarm LED. 
++ The “up” position (to the right) switches the unit into display mode (in which there is no data logging). The fields on the OLED indicate uSv/h dose-rate (Cs137), max dose-rate, dosimeter, Bq/m2 display (Cs137), time stamp, and alarm. 
 
-+ The “down” position puts the Nano into recording (logging, mobile tracking) mode. The OLED displays indicators for CPM and µSv/h, the number of satellites locked, altitude (meters), distance traversed (km), total duration of measurement (h:m), and time stamp (dd:hh:mm:ss). When bGeigie Nano is in recording mode, the display shows whether a micro SD memory card is inserted or not. 
++ The “down” position puts the Nano into recording mode. The OLED shows indicators for CPM and µSv/h, the number of satellites locked, altitude (meters), distance traversed (km), total duration of measurement (h:m), and time stamp (dd:hh:mm:ss). When the Nano is in recording mode, the OLED shows whether a micro-SD memory card is currently inserted. 
 
 ## Measuring Ionizing Radiation in Logging Mode
-* In recording (logging) mode the display also shows a lock GPS indication. When the device locks onto GPS, it show the number of satellites found, and a small red LED will glow. The picture shows the “No GPS” message. In this case, GPS lock can be achieved by placing the device near a window and waiting for a few minutes
 
-- The small Red LED will only glow if the GPS is locked, the SD card is present, the battery has more than 10% charge left, the unit has been on for one minute, and the Geiger tube is providing a pulse. It can be dimmed by putting the DIP switch #2 Off.
+While in recording mode, the OLED display also shows a GPS lock indicator. When the device locks onto a GPS signal, it will show the number of satellites found, and a small red LED will glow. If the device isn't getting a lock, try placing it near a window for a few minutes.
 
-- The speaker "clicks" and a small blue LED blinks for each pulse from the Geiger tube. It can be dimmed by putting the DIP switch #1 Off.
+The small red LED will only glow if the GPS is locked, the SD card is present, the battery has more than 10% charge left, the unit has been on for one minute, and the Geiger tube is providing a pulse. It can be dimmed by setting DIP switch #2 to "Off."
 
-- The red LED on GPS unit blinks every 1 second in case the GPS is not locked. After that, it blinks every 10 seconds once locked.
+The speaker "clicks" and a small blue LED blinks with each pulse from the Geiger tube. It can be dimmed by setting DIP switch #1 to "Off."
 
-- The date/time is in __UTC__ (formerly called GMT), rather than local time. The __date/time stamp__ refreshes when a log data is written to the card, each line in file. The time stamp is used to create the LOG file name  (e.g. "21080716.LOG" example described in DATA LOG section below).  The UTC log filename may be +/- one day off from the local date of the measurement given time zones and IDL (International Date Line). The file metadata is not updated as the FAT library is slimmed down/missing features to fit in RAM. (The log's file creation date may read a default date of 01/01/2000. Sort logs by filename and not by date field.)  When uploading a log, please enter its metadata in the required fields and submit for approval. 
+The red LED on the GPS unit blinks every 1 second when the GPS is not locked. Once locked, it blinks every 10 seconds.
 
-- **GPS Reset Procedure** (ver 1.3.0 and later):  1) turn off the bGeigie; 2) remove the SD card; 3) turn on the bGeigie; 4) leave it on one minute; 5) turn off again; 6) put in the SD card.
-During step 4, after about 10 seconds, the display will show a message "NO SD CARD/GPS Reset". (Powering up the unit without the SD card causes an error and a **general re-initialization including the GPS controller**.)
+The date and time are in __UTC__ (formerly called GMT), rather than local time. The __date/time stamp__ refreshes when log data is written to the card. The LOG's file name is based on the time stamp   (e.g., 21080716.LOG).  The UTC log filename may be +/- one day off from the local date of the measurement, depending on the difference between time zones and distance from the International Date Line (IDL). The file metadata is not updated, which means the log's file creation date may appear with a default date, such as 01/01/2000. For this reason, we recommend that you sort your logs by filename instead of the date field.  When uploading a log, please enter its metadata in the required fields, and submit it for approval. 
+
+**GPS Reset Procedure** (ver 1.3.0 and later)
+
+To reset the GPS device: 
+
+1) Turn off the bGeigie
+2) Remove the SD card
+3) Turn the bGeigie back on and leave it on for one minute 
+
+    After approximately 10 seconds, the display will show a message "NO SD CARD/GPS Reset". Note that powering the unit up without the SD card will cause an error and a **general re-initialization, including the GPS controller**.
+
+4) Turn the device off again
+5) Insert the SD card
 
 ## Measuring Ionizing Radiation in Surface Mode
 (using the Nano taken outside of its case for α- and more β-detection)
