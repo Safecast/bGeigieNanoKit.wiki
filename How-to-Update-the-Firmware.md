@@ -2,7 +2,7 @@
 
 1. [Introduction](#introduction)
 2. [Loading the Nano Firmware](#loading-the-nano-firmware)
-    1. Build Yourself (Mac OS X)
+    1. [Build Yourself (Mac OS X)]()
     2. Use a Prebuilt Image (Mac OS X)
     3. Use the Uploader App (Mac OS X)
     4. Linux Nano Firmware Installation
@@ -26,7 +26,7 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
 
 ## Loading the Nano Firmware
 
-### Build Yourself (Mac OS X)
+### Build the Firmware Yourself (Mac OS X)
 *(For learning to compile source code, see http://www.ladyada.net/learn/avr/setup-mac.html.)*
 
 1. Install the latest FTDI serial driver: [http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
