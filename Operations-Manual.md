@@ -224,15 +224,13 @@ A reported possible bug: Piezo electric buzzer gets quieter over time.
 Display problems: >"Please check all solder joints carefully - you must have missed a joint or have a cold solder joint. It can cause the display to act unpredictably."
 
 ##### Firmware
-* for the current version of firmware see the description of file bGeigieNano in https://github.com/Safecast/bGeigieNanoKit [V1.2.9 on 24-10-2013] 
+* For the current version of the firmware, see the the .hex file in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]].
 
-* Firmware upgrades of Fio via FTDI: [see [["How to setup build environment..."|https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-setup-build-environment-on-Mac-OS-X]]
-
-* more questions: go to nano.safecast.org, devices support and discussion google group or email info@safecast.org
+* To learn how to update the firmware of the Fio via FTDI, see the ["How to Update the Firmware" page](https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-Update-the-Firmware) of this wiki.
 
 ### Cleaning
 
-1. First remove the nano from the case. Never wet the Nano's interior. 
+1. Remove the nano from the case. Never wet the Nano's interior. 
 2. Use a soft brush and air blower on the Nano, carefully. A vacuum may be another option (electronics labs use unheated air blowers for dusting off parts.)
 3. Rinse the liner in clean water, if necessary. 
 4. The case may be rinsed with clean slightly damp microfiber cloth. [Last rinse preferably in filtered or even distilled water-??]
