@@ -31,12 +31,14 @@ The bGeigie Nano has three modes.
 
 ## Other Features
 
-* Dual use modular design: main unit can be taken out of case for α-, β-detection, for careful use as surface contamination spot meter 
-* Operating Range: μSv/h**: .000 to 1,000 ; mR/hr: .000 to 100 ; CPM: 0 to 350,000  
-* Accuracy: +/- 10% typical, +/- 15% maximum   [* as with Onyx ?]  
-* Temperature Range: -20 to +50 C, -4 to +122 F   [* as with Onyx ?] 
-* Calibration (in progress, TBA*) - Cesium-137 (gamma from daughter metastable Barium) 
-* Gamma Sensitivity -  334 CPM per uSv/h (3340 CPM per mR/hr) referenced to Cs-137
-* Certifications - (in progress, TBA*) 
+| Feature       | Description | 
+| ------------- |-------------| 
+| Dual use modular design | main unit can be taken out of case for α-, β-detection, for careful use as surface contamination spot meter |
+| Operating range | μSv/h: .000 to 1,000 ; mR/hr: .000 to 100 ; CPM: 0 to 350,000 |  
+| Accuracy | +/- 10% typical, +/- 15% maximum   [* as with Onyx ?]  |
+| Temperature range | -20 to +50 C, -4 to +122 F   [* as with Onyx ?] |
+| Calibration | Cesium-137 (gamma from daughter metastable Barium) |
+| Gamma sensitivity | 334 CPM per uSv/h (3340 CPM per mR/hr) referenced to Cs-137 |
+| Certifications | (in progress, TBA*) |
 
-Further information is available at the [Nano catch-all landing page](http://blog.safecast.org/bgeigie-nano/).  Other wiki pages include [[nano parts-and-accessories|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]]. 
+Further information is available at the [Nano catch-all landing page](http://blog.safecast.org/bgeigie-nano/).  
