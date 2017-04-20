@@ -181,30 +181,36 @@ In addition, the Safecast Drive app for [iOS](https://itunes.apple.com/us/app/sa
 
 #### Troubleshooting the iSafecast Geiger Bot App for iOS
 
-App author Nick Dolezal wrote on Oct 12:
+In principle, the app's analog click counting is simple; it looks for samples in the recording buffer from the OS that exceed threshold X.
 
->In principle the app's analog click counting is quite simple; it simply looks for samples in the recording buffer from the OS that exceed threshold X.
+However, a variety of factors can affect it. App author Nick Dolezal recommends taking the following steps:
 
->But there are many, many factors that can affect it. As a starting point I recommend verifying the output of the pulse with an oscilloscope; make sure the voltage is in the consumer line-level range (http://en.wikipedia.org/wiki/Line_level) and make sure the pulse width (duration) is at least 2 samples at 44.1 khz. (http://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem). Finally, verify the pin-out is correct -- both at the unit and at the end of the cable. The cable or device must also short mic and ground with a resistor of a certain impedance to be detected by the iPhone. If you overdo that or it's done with the cable and unit you won't see any input at all. (I don't know if the bGeigie does this on the unit like the Onyx does) If you don't have an oscilloscope, a DSO Nano is pretty cheap on eBay or Amazon.
+1. Verifying the output of the pulse with an oscilloscope (if you don't have an oscilloscope, you might want to buy an inexpensive DSO Nano online)
+2. Ensuring that the voltage is in the [consumer line-level range](http://en.wikipedia.org/wiki/Line_level)
+3. Ensuring that the pulse width (duration) is at least [two samples at 44.1 khz](http://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem)
+4. Verifying that the pin-out is correct, both at the unit and at the end of the cable. The cable or device must also short mic and ground with a resistor of a certain impedance to be detected by the iPhone. If you overdo that, or if it's done with the cable and unit, you may not see any input. 
 
->Software factors that may affect input include: app settings, OS settings (such as accessibility features), the iOS 7 microphone permissions, etc. To remove all doubt of software issues, there is at least one free oscilloscope app you can download off the App Store. (it is not a replacement for a hardware oscilloscope though if the signal isn't getting to the iPhone)
+Software factors that may affect input include: 
 
->Hardware factors include differing impedance in electronics or cables, non-voltage regulated output + low battery, noise from external power (really messes up gamma spectroscopy, actually), etc. There may be configuration settings affecting audio output or level as well; I don't know if the DIP switch for the speaker volume on the Nano affects the line out or not.
+- App settings
+- OS settings (such as accessibility features)
+- iOS 7 microphone permissions
 
->The most common issues I've seen from users are:
->1. Wrong cable (one user had some equivalent of a "null modem" cable which swapped wires internally -- should be straight/passthrough)
->2. Cable not wired correctly (either pin-wise or the short resistor the iPhone needs)
->3. Too high of input voltage (results in no audio route available and the audio engine's watchdog timer freaking out)
+Hardware factors that may affect output include:
 
->Note if the mic-ground in the cable isn't shorted correctly, the app will report an audio route change to "Headphones" on the console. The audio route required for a line input cable is "Headset".
+- Differing impedance in electronics or cables
+- Non-voltage regulated output + low battery
+- Noise from external power (interferes with gamma spectroscopy)
+- Configuration settings
 
->Finally, while I have not tested this, it's possible a paired Bluetooth headset could override the line input cable as an input source. I'm honestly not sure offhand how these get prioritized by iOS.<<  
+**Common Issues**
+
+1. Wrong cable - A "null modem" cable that swaps wires internally may cause problems. The cable should be straight/passthrough.
+2. Cable not wired correctly - Either pin-wise or the short resistor the iPhone needs.
+3. Input voltage too high - Interferes with the audio route and the audio engine's watchdog timer.
+4. Mic-ground in the cable not shorted correctly - The app will report an audio route change to "Headphones" on the console. The audio route required for a line input cable is "Headset."
 
 >>Nick Dolezal is working hard on the new version of the Safecast app (which will allow on demand refreshing of the map data) decided to whip up these alternate visualizations of the Safecast data. These maps show the frequency of samples taken – NOT READINGS OF THOSE SAMPLES – just showing how often a specific place has been measured. In this example, a location (like Fukushima) that has been measured repeatedly would show hot. Thought this was a really interesting look at the work Safecast has done over the last 2+ years
-
-{{May 4 * Safecast Device Discussions and Support ›
-Onyx - iPhone Connection Guide
-[There are instructions for using the app with ONYX, but some might be also relevant to app on NANO?]
 
 #### Troubleshooting the iSafecast Geiger Bot App's API
 
