@@ -76,41 +76,40 @@ To reset the GPS device:
 2) Remove the SD card
 3) Turn the bGeigie back on and leave it on for one minute 
 
-    After approximately 10 seconds, the display will show a message "NO SD CARD/GPS Reset". Note that powering the unit up without the SD card will cause an error and a **general re-initialization, including the GPS controller**.
+    After approximately 10 seconds, the display will show the message "NO SD CARD/GPS Reset." Note that powering the unit on without the SD card will cause an error and **re-initialize the unit, including the GPS controller**.
 
 4) Turn the device off again
 5) Insert the SD card
 
 ## Measuring Ionizing Radiation in Surface Mode
-(using the Nano taken outside of its case for α- and more β-detection)
 
-- removal from its case (with or without the rubber liner)
+Use surface mode to detect surface contamination. Removing the Nano from its case while in surface mode can increase the Nano's ability to detect alpha and beta radiation.
 
-- photo how to best take unit out of case by using both thumbs to push in and swivel out the unit. (Can be reinserted into case as above or inside the removable rubber liner.)
+1. Remove the Nano from its case (with or without the rubber liner). Use both thumbs to push the unit in and then swivel it out. When you reinsert the Nano into the case later on, you can do it either above or inside the removable rubber liner.
 
-- in uSv/Bq mode display also shows Peak dose rate (in uSv/h) and total accumulated dose (in uSv) and CPM 
+While in uSv/Bq mode, the display also shows the peak dose rate (in uSv/h), total accumulated dose (in uSv), and CPM. 
 
-- uSv dose rate (put in case, hold 1m above ground, tilt around 45 degrees, wait for 1 minute for stable reading)
+- To measure the uSv dose rate accurately, put the Nano in the case, hold it 1m above the ground, tilt it around 45 degrees, and then wait for approximately one minute for a stable reading.
 
-- bQ (take out of case, keep within 5cm to 1cm from surface, 1 minute for stable reading, read value on second line in Bq/m2, speaker sound to aid in finding hotspots)
+- To measure bQ accurately, take the Nano out of the case, keep it within 5cm to 1cm from the surface, and wait approximately one minute for a stable reading. Then, read the value on the second line in Bq/m2. The Nano will emit a speaker sound to aid in finding hotspots.
 
-- provides indication but has limitations  
-Kalin wrote: “The grid on the pancake sensor is only useful when you take the unit out of the Pelican to look for surface contamination (alpha/beta). The grid itself has a very small shielding effect, mostly for alpha/beta and weak gamma. Given the standard +/- 15% accuracy of the unit, you can ignore it.” 
-“Averaging two different Nanos --you should only compare long-term counting (e.g. number of counts for 10 minutes). “ 
+### Limitations  
 
-To proceed further, you will need to make sure you've [updated the device's firmware](https://github.com/Safecast/bGeigieNanoKit/wiki/How-to-Update-the-Firmware). 
+The grid on the pancake sensor is only useful when you remove the unit from the case to look for surface contamination. The grid itself has a very small shielding effect, mostly for alpha/beta and weak gamma radiation. The effect is minimal, and can be ignored.
+
+When averaging readings from two different Nanos, you should only compare long-term counting (e.g. number of counts for 10 minutes).
  
 ### Alarm
-- A speaker "clicks" and a small blue LED “Count” blinks (pulse flicker) for each pulse from the Geiger tube. It can be dimmed by setting DIP switch #1 to Off.
-- A small Red LED “Log/Alarm” flickers on pulse, and remains lit on alarm. It will only glow if the GPS is locked, the SD card is present, the battery has more than 10% charge left, the unit is on for one minute, and the Geiger tube is providing a pulse. It can be dimmed by putting the DIP switch #2 Off.
-- The Piezo buzzer has a known bug in which "It gets quieter over time. We're investigating changing the drive frequency of the buzzer which may help make the buzzer louder in general."
+- A speaker "clicks" and a small blue LED “Count” blinks with each pulse from the Geiger tube. It can be dimmed by setting DIP switch #1 to "Off."
+- A small Red LED “Log/Alarm” flickers on pulse, and remains lit on alarm. It will only glow if the GPS is locked, the SD card is present, the battery has more than 10% charge left, the unit has been on for one minute, and the Geiger tube is providing a pulse. It can be dimmed by setting DIP switch #2 to "Off."
+- The Piezo buzzer has a known bug in which it gets quieter over time. We are investigating changing the drive frequency of the buzzer, which may help make the buzzer louder in general.
 
 
 ### Data Log
 
-In recording mode, the data log file writes to the micro SD card. A key to the fields in the Data Log is available in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. 
+In recording mode, the data log file writes to the micro-SD card. A key to the fields in the Data Log is available in the [[bGeigie library README.md by fakufaku|https://github.com/Safecast/SafecastBGeigie]]. 
 
-The data is formatted similarly to the NMEA sentences that GPS uses. It always starts with a $ and ends with a*. A checksum follows the star.
+The data is formatted similarly to the NMEA sentences that GPS uses. It begins with a dollar sign ($) and ends with an asterisk (*). A checksum follows the star.
 
 >Radiation Data Sentence: This is the basic message containing the geo-located radiation measurement.
 
@@ -122,28 +121,28 @@ The data is formatted similarly to the NMEA sentences that GPS uses. It always s
 
 | Field | Description | Example|
 | ----- | ----------- | ---- |
-| Header   | Device model header | Mini=BMRDD, Nano=BNRDD, NX=BNXRDD. BNRDD |
-| Device ID | Device serial number | 300 |
-| Date  | Date formatted according to iso-8601 standard. Usually uses GMT. | 2012-12-16T17:58:31Z |
-| Radiation 1 minute  | number of pulses given by the Geiger tube in the last minute | 30 |
-| Radiation 5 seconds  | number of pulses given by the Geiger tube in the last 5 seconds | 1 |
-| Radiation total count   | total number of pulses recorded since startup |  116  |
-| Radiation count validity flag  | 'A' indicates the counter has been running for more than one minute and the 1 minute count is not zero. Otherwise, the flag is 'V' (void) | A |
-| Latitude | As given by GPS. The format is ddmm.mmmm where dd is decimal degrees and mm.mmmm is decimal minutes |  4618.9612 |
+| Header   | the device model header | Mini=BMRDD, Nano=BNRDD, NX=BNXRDD. BNRDD |
+| Device ID | the device serial number | 300 |
+| Date  | the date, formatted according to the ISO-8601 standard; usually uses GMT | 2012-12-16T17:58:31Z |
+| Radiation 1 minute  | the number of pulses given by the Geiger tube in the last minute | 30 |
+| Radiation 5 seconds  | the number of pulses given by the Geiger tube in the last 5 seconds | 1 |
+| Radiation total count   | the total number of pulses recorded since startup |  116  |
+| Radiation count validity flag  | 'A' indicates the counter has been running for more than one minute, and the one-minute count is not zero. Otherwise, the flag is 'V' (void) | A |
+| Latitude | as given by GPS; the format is ddmm.mmmm, where dd is decimal degrees and mm.mmmm is decimal minutes |  4618.9612 |
 | Hemisphere |  'N' (north), or 'S' (south) | N |
-| Longitude | As given by GPS. The format is ddmm.mmmm where dd is decimal degrees and mm.mmmm is decimal minutes | 00658.4831 |
+| Longitude | as given by GPS; he format is ddmm.mmmm where dd is decimal degrees and mm.mmmm is decimal minutes | 00658.4831 |
 | East/West | 'W' (west) or 'E' (east) from the Prime Meridian | E |
-| Altitude |  The distance above sea level, as given by the GPS in meters | 443.7 |
+| Altitude |  the distance above sea level, as given by the GPS in meters | 443.7 |
 | GPS validity | 'A' ok, 'V' invalid | A |
-| Number of satellites | The number of satellites used by the GPS | 5 |
-| HDOP | Horizontal Dilution of Precision (HDOP), or relative accuracy of the horizontal position | 1.28 |
+| Number of satellites | the number of satellites used by the GPS | 5 |
+| HDOP | the Horizontal Dilution of Precision (HDOP), or relative accuracy of the horizontal position | 1.28 |
 |Checksum |  | *6D |
 
-*(For possible updates, see the current [[README.md|https://github.com/Safecast/SafecastBGeigie/blob/master/README.md]] in the technical GitHub repository, the source of above data format.)*
+*(For possible updates, see the current [[README.md|https://github.com/Safecast/SafecastBGeigie/blob/master/README.md]] in the technical GitHub repository)*
 
-The data log file name is comprised of three parts: The DID number, the month the log was initiated, and the day the log was initiated. For example, "21080716.LOG" is the data log for the unit 2108 on 16 July. For space constraints, the file date property is 01/01/2000, but every line has UTC time date stamp reading.  The log file name may appear out a day because of time zones dateline.
- 
-A data log or section starts with several comment lines, which begin with a has sign (#).
+The data log file name is comprised of three parts: The DID number, the month the log was initiated, and the day the log was initiated. For example, "21080716.LOG" is the data log for unit 2108 from 16 July. Due to space constraints, the file date property is 01/01/2000. However, every line has UTC time date stamp reading.  The log file name may appear to be a day off due to time zone differences.
+
+A data log or section begins with several comment lines, which begin with hash signs (#).
 
 EXAMPLE:
 
@@ -155,7 +154,7 @@ EXAMPLE:
 
 >$BNRDD,2108,2013-12-06T13:03:58Z,22,2,115,A,3145.7607,N,03510.1975,E,734.90,V,3,908*64
 
-One of the comment lines contains the deadtime. [[Deadtime|http://en.wikipedia.org/wiki/Dead_time]] is "the time after each event during which the system is not able to record another event".  You can find the *ENABLE_LND_DEADTIME compensation formula* in the [[bGeigieNano.ino master repository|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.ino]]. 
+One of the comment lines contains the deadtime. [[Deadtime|http://en.wikipedia.org/wiki/Dead_time]] is "the time after each event during which the system is not able to record another event."  You can find the *ENABLE_LND_DEADTIME compensation formula* in the [[bGeigieNano.ino master repository|https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.ino]]. 
 
 ### Uploading Data to the Safecast Database With the Safecast API
 
@@ -167,7 +166,7 @@ You can learn about how the Safecast API works by visiting the [API documentatio
 
 ### Uploading Data to Other Datasets
 
-Nano data can be submitted to other radiation mapping datasets. For example, the free [[Geiger Bot iOS app|https://sites.google.com/site/geigerbot/]] allows you to upload data to servers other than the [[Safecast API dataset|https://api.safecast.org/]]. To do so, you'll need to configure the app with the details of your device, the particular sensor, data format, connection, etc.  
+Nano data can be submitted to other radiation mapping datasets. For example, the free [[Geiger Bot iOS app|https://sites.google.com/site/geigerbot/]] allows you to upload data to servers other than the [[Safecast API dataset|https://api.safecast.org/]]. To do so, you'll need to configure the app with the details of your device, the particular sensor, data format, connection, and other information.  
 
 ### Using Safecast With Mobile Apps 
 
@@ -175,8 +174,8 @@ The official [Safecast app for iOS](https://itunes.apple.com/us/app/safecast/id5
 
 In addition, the Safecast Drive app for [iOS](https://itunes.apple.com/us/app/safecast-drive/id996229604?mt=8) and [Android](https://play.google.com/store/apps/details?id=io.wizkers.safecast.drive&hl=en) enables you to:
 
-- Connect with your bGeigieNano (as long as you have the Bluetooth LE module installed), record data, and upload them to Safecast directly. No need to remove your MicroSD card anymore!
-- Access previous logs and update their status.
+- Connect with your bGeigieNano (if you have the Bluetooth LE module installed), record data, and upload the data to Safecast directly, without removing your MicroSD card
+- Access previous logs and update their status
 
 ### Troubleshooting
 
