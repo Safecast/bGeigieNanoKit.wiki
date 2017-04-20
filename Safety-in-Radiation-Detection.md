@@ -1,10 +1,4 @@
-*(20131127- Moved this stub on safety to its own wiki page here from the Section #01 in Nano Operation Manual draft.)*
-
-*(This is community wiki, please edit, please share your safety advice, links and experience.)* 
-
-Familiarity with the operation of your geiger counter includes awareness of safe use.  We don't all begin at the same place; many of us join Safecast as novices, others are already expert in radiation safety and detection. Some start out on their own; others have a team to consult. A naïve casual approach may not be hazardous, but it is inappropriate. 
-
-Safe radiation detection practice can be found in many sources. Below lists some mentioned in Safecast blogs, help, threads, films, etc.
+Familiarity with your Geiger counter includes awareness of safe use.  We've listed some sources where you can find best practices for safe radiation detection below.
 
 **BLOG**: [[Measuring hot particles from air filters| http://blog.safecast.org/2011/06/measuring-hot-particles-from-air-filters/]], guest blog by Marco Kaltofen, June 24, 2011, offers cautions and attaches an informative [[sampling guide|http://www.naticklabs.org/samplinginstructions.pdf]] for an air filters study. It focuses on sampling rules, various grades of filtering masks, bagging, labeling, shipping to laboratory of radioactive samples. Among Marco’s cautions relevant to radiation monitoring are the following: 
 
