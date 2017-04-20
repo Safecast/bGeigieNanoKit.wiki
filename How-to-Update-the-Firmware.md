@@ -10,7 +10,7 @@
     3. [MS Windows 7](#ms-windows-7)
 3. [Updating the Text Files on the SD Card](#updating-the-text-files-on-the-sd-card)
     1. [Editing the Safecast Text File to Set Up the Wifi Connection](#editing-the-safecast-text-file-to-set-up-the-wifi-connection)
-    2. [Other Files on the SD Card](#other-files-on-the-sd-card)
+    2. [Other Files on the Micro SD Card](#other-files-on-the-micro-sd-card)
 4. [About the Safecast API](#about-the-safecast-api)
 
 ## Introduction
