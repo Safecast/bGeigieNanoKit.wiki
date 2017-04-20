@@ -1,4 +1,4 @@
-Welcome to the bGeigie Nano Kit wiki! This documentation will guide you through the processing of building, mounting, and using your Safecast bGeigie Nano radiation sensor.
+Welcome to the bGeigie Nano Kit wiki! This documentation will guide you through the process of building, mounting, and using your Safecast bGeigie Nano radiation sensor.
 
 You can navigate through the documentation using the sidebar menu.
 
