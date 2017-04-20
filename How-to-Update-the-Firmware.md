@@ -116,17 +116,25 @@ Notes:
 
 ### Next Steps 
 
-**general re-initialization** for GPS Reset: Note for v.1.3.2 and higher: After you have applied the new firmware, you will need to reset the GPS unit to factory settings. To do so, remove the SD card and power on the nano. Wait for a minute, and then switch off the nano. The display will show a warning "No SD Card/GPS reset".  Insert the SD card and then switch on the nano and take it outside. The first GPS lock may take some time (a couple of minutes is typical but can be longer) Once locked, the next time you switch on, the lock should be immediate. *(Also in the [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]], see #4. Logging Mode: GPS Reset general re-initialization.)* 
+**Reset the GPS Unit**
+
+Note that for v.1.3.2 and higher, you will need to reset the GPS unit to factory settings after you've applied the new firmware. 
+
+1. Remove the SD card and power on the Nano. 
+2. Wait one minute, then switch off the nano. The display will show a warning "No SD Card/GPS reset." 
+3. Insert the SD card, and then switch the Nano on and take it outside. 
+
+It will typically take the Nano a few minutes to obtain its first GPS lock. Afterward, GPS locks should be immediate. 
 
 ## Updating the Text Files on the SD Card
 
-The SD card comes with two pre-loaded files, config.txt and safecast.txt.
+The SD card comes with two preloaded files, config.txt and safecast.txt.
 
-If the files are corrupted or deleted from the micro SD card, the Nano will not work properly.  A new micro SD card has to have FAT format and these two files in the root. Keep a backup.  Default settings are available online at [https://github.com/Safecast/bGeigieNanoKit/tree/master/SD%20card](https://github.com/Safecast/bGeigieNanoKit/tree/master/SD%20card)
+If the files are corrupted or deleted from the micro-SD card, the Nano will not work properly.  A new micro-SD card has to have FAT format, as well as the two text files in the root. We recommend maintaining a backup of those files.  The default settings for the files are available online at [https://github.com/Safecast/bGeigieNanoKit/tree/master/SD%20card](https://github.com/Safecast/bGeigieNanoKit/tree/master/SD%20card).
 
-You do not need to make any changes to config.txt. In the next step, you will edit the safecast.txt file to configure your wifi connection. You will also need to enter your Safecast account information and API key.
+You do not need to make any changes to config.txt. In the next step, you will edit the safecast.txt file to configure your Wi-Fi connection. You will also need to enter your Safecast account information and API key.
 
-### Editing the Safecast Text File to Set Up the Wifi Connection
+### Editing the Safecast Text File to Set Up the Wi-Fi Connection
 
 1. Insert the SD card into your computer.
 2. Open the safecast.txt file in a text editor that uses ASCII encoding (UTF-8 encoding will cause errors). We recommend using [Textmate](http://macromates.com/) for Mac and [EditPad Lite](http://www.editpadlite.com/) for Windows. Both of these editors are free. 
@@ -144,7 +152,7 @@ The second to last line, opcn2_ids, contains information about the particulate s
 
 ### Other Files on the Micro-SD Card
 
-The micro-SD card comes with Apple disc system files and folders. The file names for these begin with a dot. [Non-Apple devices users can delete these apple system files. Although there's plenty of space to leave the small files on the 2gb Micro SD card. The main thing is to keep the two Nano configuration files.]
+The micro-SD card comes with Apple disc system files and folders. The file names for these begin with a dot. [Non-Apple devices users can delete these Apple system files.]
 
 ## About the Safecast API
 
