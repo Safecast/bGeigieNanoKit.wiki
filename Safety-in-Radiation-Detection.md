@@ -34,11 +34,11 @@ Note that high-radiation zones are not for novices.
 
 For more on radiation safety and safe use, see these resources: 
 
-[Radiation Safety: Educated Guess](https://groups.google.com/forum/?hl=en#!searchin/safecast-japan/safety/safecast-japan/fV_DAWD63fo/uA_W_1rUhzgJ)
+- [Radiation Safety: Educated Guess](https://groups.google.com/forum/?hl=en#!searchin/safecast-japan/safety/safecast-japan/fV_DAWD63fo/uA_W_1rUhzgJ)
 
-[Video on Radiation Absorption Filtering Methods](http://blog.safecast.org/2011/05/radiation-measurement-experiment/)
+- [Video on Radiation Absorption Filtering Methods](http://blog.safecast.org/2011/05/radiation-measurement-experiment/)
 
-[[espirator Fact Sheet at National Personal Protective Technology Laboratory (CDC/NPPTL)](http://www.cdc.gov/niosh/npptl/topics/respirators/factsheets/respfact.html)
+- [Respirator Fact Sheet at National Personal Protective Technology Laboratory (CDC/NPPTL)](http://www.cdc.gov/niosh/npptl/topics/respirators/factsheets/respfact.html)
 
 The web has endless information on safe use of radiation detection devices. Find your own favorite safety page. Share your information and experience with others.
 
