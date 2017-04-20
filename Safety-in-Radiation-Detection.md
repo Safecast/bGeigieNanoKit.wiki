@@ -50,18 +50,3 @@ The web has endless information on safe use of radiation detection devices. Find
 Avoid radiation hazards that can be avoided. If you find some high hot sample or field – USE YOUR HEAD AND YOUR NANO. Don't touch it or hold it directly. Back off. Walk away. Monitor everything. Especially spot read yourself. Did you, your belongings, your shoes pick up contamination? Don’t track it with you into your house. Be especially careful with food. Avoid ingestion of radiation. For example, if you have open leafy vegetables from market which rested or contacted the hot spot or matter’s dusty vicinity, use the nano to spot check the food for possible contamination. If in doubt, throw it out. And don’t take food along, don’t mix food with monitoring -- as written in Marco’s rules. Wash your hands. (This is not paranoia, but rational, resilient, good practice.)
 
 “If an instrument indicates an unexpectedly high dose rate, believe it and leave the area as soon as possible. Do not assume that it is an instrument failure. (Only once away from the high dose rate area should the instrument functionality be assessed.)” -- from http://www.hse.gov.uk/pubns/irp7.pdf 
-
----
-
-Nano catch-all landing page **[[http://blog.safecast.org/bgeigie-nano/]]**.
-
-***
-
-**SAFE RADIATION DETECTION STORIES**
-
-*(Please share your advice and links above and add your practice story here.)* 
-
-*yw* - Many Nano users probably will not find any notable radiation. But you never know. You might stumble upon a notably high sample, such as my report on an **antique radium kit c.1904**, entry July 18 in devices thread entitled [[Suggestions for a good source of radiation to check the functionality|https://groups.google.com/forum/?hl=en#!searchin/safecast-devices/radium/safecast-devices/KGJOPe61in4/vUbLUtE1I7MJ]]. *If you high score the Nano on first use, you can return the game console for full refund and prize. Congratulations!* --Ah, the bGeigie Nano is not a toy. Safecast is not an internet game. There is a real need to learn and teach radiation safety and share data.
-
-
-*(end)*
