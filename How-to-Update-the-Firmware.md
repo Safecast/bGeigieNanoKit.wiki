@@ -121,7 +121,7 @@ Notes:
 Note that for v.1.3.2 and higher, you will need to reset the GPS unit to factory settings after you've applied the new firmware. 
 
 1. Remove the SD card and power on the Nano. 
-2. Wait one minute, then switch off the nano. The display will show a warning "No SD Card/GPS reset." 
+2. Wait one minute, then switch off the Nano. The display will show a warning "No SD Card/GPS reset." 
 3. Insert the SD card, and then switch the Nano on and take it outside. 
 
 It will typically take the Nano a few minutes to obtain its first GPS lock. Afterward, GPS locks should be immediate. 
