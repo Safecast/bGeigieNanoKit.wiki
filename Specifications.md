@@ -13,10 +13,9 @@
 | SD card | 2Gb micro-SD card; parameters configurable through settings file on micro-SD card (according to Safecast API geo-tagged logging format, customizations, etc.) |  
 |  3.5 mm Apple audio data communication cable and jack  |  Sends pulses to Safecast iOS app  |
 |  Realtime clock  |  |
-|  Pelican 1010 micro case  |  Clear plastic, hinged cover and strong latch. Water-resistant (not for submerging), crushproof, and dust proof when closed. Removable liner (in yellow, black, blue, or red). With strap, plastic buckle and carabiner (spring hook) for easy carry or secure mounting on vehicle. (Compact size fits some bicycle cases.) 
-*       **Dimensions**: see http://www.pelican.com/cases_detail_specs.php?Case=1010 
-*	**Function button** (user assignable)  |
-|  Wireless option** – BLE-enabled bluetooth, 802.15.4 or Wifi supported through Xbee socket  |  send data wirelessly to bGeigie Ninja or smartphone. Wireless components not included in this kit.  |
+|  Pelican 1010 micro case  |  Clear plastic, hinged cover and strong latch. Water-resistant (not for submerging), crushproof, and dust proof when closed. Removable liner (in yellow, black, blue, or red). With strap, plastic buckle and carabiner (spring hook) for easy carry or secure mounting on vehicle. (Compact size fits some bicycle cases.) Dimensions**: see http://www.pelican.com/cases_detail_specs.php?Case=1010 |
+| Function button   | user assignable |
+|  Wireless option** | BLE-enabled Bluetooth, 802.15.4 or Wi-Fi supported through Xbee socket; send data wirelessly to bGeigie Ninja or smartphone; wireless components not included in this kit.  |
 
 ## Features
 
