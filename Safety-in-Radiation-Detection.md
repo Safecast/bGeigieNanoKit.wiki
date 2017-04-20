@@ -44,7 +44,7 @@ The web has endless information on safe use of radiation detection devices. Find
 
 ------------------------------
 
-## Refernces:
+## References:
 
 - [Safecast Radiation-Specific FAQ](http://blog.safecast.org/faq/radiation/)
 - [Safecast Blog Post: Measuring Hot Particles From Air Filters](http://blog.safecast.org/2011/06/measuring-hot-particles-from-air-filters/)
