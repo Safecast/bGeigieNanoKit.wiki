@@ -137,7 +137,7 @@ Hikers might be interested in using an [[nPower® PEG portable solar charger|htt
 
 [[Wireless chargers (5V 500mA)|http://smart-prototyping.com/index.php?route=product%2Fproduct&path=65_80&product_id=211]] are also available. To learn more, consult the devices thread [[Wireless charger for bGeigieNanoKit...|https://groups.google.com/forum/?hl=en#!topic/safecast-devices]]. Some of our community members prefer [[Qi|http://www.qiwireless.com/]]. If you don't have a spare USB port on your computer, you can use a [[USB LiPoly Single Cell Battery Charger|https://www.sparkfun.com/products/10161]]. If there's no possible recharge, you can always use a spare. Bring double-sided tape, solder, and tools to switch to your reserve battery. 
 
-* You may also wish to add a GPS External Antenna.
+You may also wish to add a **GPS External Antenna**.
 
 ***
 
