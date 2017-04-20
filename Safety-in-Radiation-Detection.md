@@ -17,7 +17,7 @@ Unfortunately, there's very little agreement within the health physics world abo
 
 However, according to Safecast's Pieter Frankel, 100 counts per minute (equivalent to approximately .3 microSieverts per hour) above background level is considered contaminated.
 
-## How can I find out the relative danger posed by my readings to put some perspective on them?    
+## How can I find out the relative danger posed by my readings?    
 
 This is a very difficult question. For an introduction to the subject, we recommend reading the [Guide to the Safe Handling of Radioactive Materials in Research](http://shop.perkinelmer.com/content/manuals/gde_safehandlingradioactivematerials.pdf).
 
