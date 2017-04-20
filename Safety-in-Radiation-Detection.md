@@ -44,10 +44,10 @@ The web has endless information on safe use of radiation detection devices. Find
 
 ------------------------------
 
-## Sources:
+## Refernces:
 
-[Safecast Radiation-Specific FAQ](http://blog.safecast.org/faq/radiation/)
-[Safecast blog](http://blog.safecast.org/2011/06/measuring-hot-particles-from-air-filters/)
-[[Blog Post: Farm Readings in Hanawa Near Shirakawa| http://blog.safecast.org/2011/06/farm-readings-in-hanawa-near-shirakawa/]]
-[[Geiger Bot app docs|https://sites.google.com/site/geigerbot/docs]]
-http://www.hse.gov.uk/pubns/irp7.pdf
+- [Safecast Radiation-Specific FAQ](http://blog.safecast.org/faq/radiation/)
+- [Safecast Blog Post: Measuring Hot Particles From Air Filters](http://blog.safecast.org/2011/06/measuring-hot-particles-from-air-filters/)
+- [Safecast Blog Post: Farm Readings in Hanawa Near Shirakawa](http://blog.safecast.org/2011/06/farm-readings-in-hanawa-near-shirakawa/)
+- [Documentation for the Geiger Bot Mobile App](https://sites.google.com/site/geigerbot/docs)
+- [Selection, Use and Maintenance of Portable Monitoring Instruments](http://www.hse.gov.uk/pubns/irp7.pdf)
