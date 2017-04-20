@@ -15,7 +15,7 @@
 
 ## Introduction
 
-Firmware is software that’s embedded in a device or piece of hardware. Before using your device, you will need to load Nano firmware upgrades & fixes. You'll also need to configure the text files that come on your SD card.
+Firmware is software that’s embedded in a device or piece of hardware. Before using your device, you will need to load Nano firmware upgrades and fixes. You'll also need to configure the text files that come on your SD card.
 
 **bGeigie Nano firmware loading (installation) requires:**
 - an **FTDI breakout board 3.3V** (a small accessory tool: i.e. this [[one| https://www.sparkfun.com/products/9873]]; that [[one|https://www.adafruit.com/products/284]], or; combined in USB cable [[another one|http://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]]);
