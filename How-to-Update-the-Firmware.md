@@ -20,7 +20,7 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
 **bGeigie Nano firmware loading (installation) requires:**
 - An **FTDI breakout board 3.3V** (a small accessory tool), such as: 
    - [[FTDI Friend + extras - v1.0|https://www.adafruit.com/products/284]] 
-   - [[GearMo USB to 3.3v TTL Header like FTDI TTL-232R-3V3 with Windows 10 Support|https://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]])
+   - [[GearMo USB to 3.3v TTL Header like FTDI TTL-232R-3V3 with Windows 10 Support|https://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]]
 - A short-length **USB-to-miniUSB cable**
 - The Nano power switch to be turned **OFF** before connecting (powers up from the FTDI breakout connection to computer's USB)
 - **FTDI and AVR drivers** and the current version of the **Nano firmware**, which is the .hex file in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]]. The Mac uploader app automatically retrieves all software, and the MS-Win XLoader includes AVR.
