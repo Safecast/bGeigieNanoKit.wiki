@@ -1,21 +1,21 @@
 | Part          | Description | 
 | ------------- |-------------| 
-| [[LND 7317|http://www.lndinc.com/products/17/]] sensor  | “Pancake” Halogen-Quenched Geiger-Mueller (GM) tube; 2”; Effective diameter 1.75” (45 mm); Mica window density 1.5-2.0 mg/cm2; capable of detecting Alpha-, Beta- and Gamma-radiation. With Medcom iRover controller and HV (high voltage) supply. | 
+| [[LND 7317|http://www.lndinc.com/products/17/]] sensor  | “Pancake” Halogen-Quenched Geiger-Mueller (GM) tube, 2”; Effective diameter 1.75” (45 mm); Mica window density 1.5-2.0 mg/cm2. Capable of detecting Alpha, Beta and Gamma radiation. Comes with Medcom iRover controller and HV (high voltage) supply. | 
 | Alarm LED | Activates when radiation level meets the warning level you've set. The level ranges from 0 to 99,999 CPM (maximum to about 1mSv/h dose rate).    |
-| Dual CPU from Atmel/Arduino | The [[Arduino Fio|http://arduino.cc/en/Main/ArduinoBoardFio]] board is based on the Atmel AVR ATmega328P microcontroller. Open-source software. |
-|   OLED display  | 128×64 high contrast, two OLED display sizes supported  |
-|  Blue Indicator LED  |  For every nuclide detected  |
-|  Red Indicator LED*  |  For “recording” (bGeigie mode) or “alarm” (xGeigie mode) indicators  |
-|  Orange indicator LED  | For charge status  |
-|  Buzzer  | Can be switched off  |
-|  Battery status indicator  |  2000mAh 3.7V 7.4Wh Lithium Polymer battery** (Li-Po) for about 40-hours nonstop operation in bGeigie mode; mini-USB rechargeable  |
-| GPS Module | -165 dBm sensitivity, 10 Hz updates, 66 channels |
-| SD card | 2Gb micro-SD card; parameters configurable through settings file on micro-SD card (according to Safecast API geo-tagged logging format, customizations, etc.) |  
-|  3.5 mm Apple audio data communication cable and jack  |  Sends pulses to Safecast iOS app  |
-|  Realtime clock  |  |
-|  Pelican 1010 micro case  |  Clear plastic, hinged cover and strong latch. Water-resistant (not for submerging), crushproof, and dust proof when closed. Removable liner (in yellow, black, blue, or red). With strap, plastic buckle and carabiner (spring hook) for easy carry or secure mounting on vehicle. (Compact size fits some bicycle cases.) Dimensions**: see http://www.pelican.com/cases_detail_specs.php?Case=1010 |
-| Function button   | user assignable |
-|  Wireless option** | BLE-enabled Bluetooth, 802.15.4 or Wi-Fi supported through Xbee socket; send data wirelessly to bGeigie Ninja or smartphone; wireless components not included in this kit.  |
+| Dual CPU from Atmel/Arduino | The [[Arduino Fio|http://arduino.cc/en/Main/ArduinoBoardFio]] board is based on the Atmel AVR ATmega328P microcontroller, and uses open-source software. |
+|   OLED display  | 128×64 high-contrast. Supports two OLED display sizes.  |
+|  Blue indicator LED  |  Indicates when a nuclide is detected.  |
+|  Red indicator LED  |  Indicates whether the device is in recording mode (bGeigie mode) or alarm mode (xGeigie mode).  |
+|  Orange indicator LED  | Indicates charge status.  |
+|  Buzzer  | Can be switched off.  |
+|  Battery status indicator  |  For 2000mAh 3.7V 7.4Wh Lithium Polymer battery** (Li-Po) that powers about 40 hours of nonstop operation in bGeigie mode. Mini-USB rechargeable.  |
+| GPS module | -165 dBm sensitivity, 10 Hz updates, 66 channels. |
+| SD card | 2Gb micro-SD card. Parameters configurable through settings file on micro-SD card (according to Safecast API geo-tagged logging format, customizations, etc.) |  
+|  3.5 mm Apple audio data communication cable and jack  |  Sends pulses to the Safecast iOS app.  |
+|  Real-time clock  |  |
+|  Pelican 1010 micro case  |  Clear plastic, hinged cover and strong latch. Water-resistant (not for submerging), crushproof, and dust-proof when closed. Removable liner (in yellow, black, blue, or red). Comes with a strap, plastic buckle and carabiner (spring hook) for easy carrying or secure mounting on a vehicle. (Compact size fits some bicycle cases.)  |
+| Function button   | User assignable. |
+|  Wireless option | BLE-enabled Bluetooth, 802.15.4 or Wi-Fi supported through Xbee socket. Sends data wirelessly to bGeigie Ninja or smartphone app. Wireless components not included in this kit.  |
 
 ## Features
 
