@@ -131,19 +131,25 @@ Double-check for correct placement against the diagram before you solder. If in 
 
 4. Transistor (T1)
     
-    Place the transistor in the "T1" spot. It has three leads, which you may need to spread slightly in order for them to ﬁt. Mount the transistor so that its shape matches the corresponding shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram. 
+    Place the transistor in the "T1" spot. It has three leads, which you may need to spread slightly in order to make them ﬁt. Mount the transistor so that its shape matches the corresponding shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram. 
  
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_2.jpg]]
 
 5. Switches
     
-    There are four switches. Some are labeled on the top panel, nearby on the PCB board, or on the component itself. (The labels will be more legible once you've built the Nano, the case is open, and the power is off.) 
+    There are four switches. Some are labeled on the top panel, the PCB board, or on the component itself. (The labels will be more legible once you've built the Nano, the case is open, and the power is off.) 
 
     1. Dual DIP Switch (SW1) 
-        Place the dual DIP switch in the "SW1" spot. It has 4 pins. It should be positioned with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The correct orientation is necessary for the switch to work. [Function: dims the alarm indicators (#1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”).] 
+        The dual DIP switch dims the alarm indicators (#1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”). 
+
+        1a. Place the switch in the "SW1" spot. It has four pins. Position the switch with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The switch must be oriented correctly in order for it to work.
 
     2. Toggle Switch
-        The toggle switch ﬁts above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with 2 pins. Solder them all in place. [Function: switches between bGeigie and xGeigie modes. Label on the transparent top panel: "bq/m^2 uS/h", "log cpm". (mode features are mentioned on the Specifications wiki page. See [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].]
+        The toggle switch alternates between bGeigie and xGeigie modes. The label on the transparent top panel says "bq/m^2 uS/h", "log cpm".
+
+
+
+ ﬁts above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with two pins. Solder them all in place. [Function:  (mode features are mentioned on the Specifications wiki page. See [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].]
 
     3. Shift Switch (S1) 
         Place the shift switch in spot "S1." It has 3 leads which need to be soldered in place, plus 2 pins on the aluminum case which need to be nipped off. The 3 leads go in the 3 center holes in the board; the two outer holes are unused. (You could try ﬁling the aluminum case pins down enough to ﬁt in these holes, but it's secure enough attached by just the 3 leads.) [Function: "0 power 1"] 
