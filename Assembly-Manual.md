@@ -34,7 +34,7 @@
 
 This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](http://blog.safecast.org/bgeigie-nano/). We're happy to be able to deliver this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
 
-The kit format allows for cost savings and for DIY learning. The assembly can take as little as 3-4 hours depending on electronics skill and experience level, but beginners should probably allot about 8 hours. This assembly manual is for all users, including novices, so we are trying to make these instructions clear. If you're very experienced at assembling electronic devices, feel free to modify the order of the steps. 
+The kit is an excellent tool for DIY learning. Assembly can take as little as 3-4 hours, depending on your level of skill and experience with electronics. Beginners should allot approximately eight hours.  
 
 You can purchase a bGeigie nano kit at [kithub.cc](https://shop.kithub.cc/products/safecast-bgeigie-nano).
 
@@ -45,19 +45,25 @@ You can purchase a bGeigie nano kit at [kithub.cc](https://shop.kithub.cc/produc
 
 
 ## Before You Start: 
-Although it looks robust, the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured, rendering the tube useless. We recommend that you leave it in the box until you're ready to attach it (as described in Step 04). And as with any work, take time to gather tools, clear space, read the manual, and turn off distractions before you start. 
+Note that the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured. Should this occur, it will damage the tube irreparably. We recommend that you leave the pancake sensor in the box until you're ready to attach it. 
+
+As with any project, take the time to prepare by gathering the necessary tools, clearing space, reading the manual, and turning off distractions before you start. 
 
 ### WARNINGS: 
-The temperature of the soldering iron should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). Smoke from solder is dangerous for your health, so work in a well-ventilated area. Wear safety glasses when cutting off leads. Do not puncture the Li-Po battery. Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
+- The temperature of the soldering iron should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). 
+- Smoke from solder is dangerous for your health, so work in a well-ventilated area. 
+- Wear safety glasses when cutting off leads. 
+- Do not puncture the Li-Po battery. 
+- Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
  
 ### Tools You'll Need 
-* soldering iron or gun
-* solder 60/40
-* screwdriver (small Phillips-head/plus)
-* needle-nosed pliers
-* nippers (for cutting component leads)
-* double-sided foam tape 
-* clear acrylic nail polish (aka "nail top coat," without glitter)
+* Soldering iron or gun
+* Solder 60/40
+* Screwdriver (small Phillips-head/plus)
+* Needle-nosed pliers
+* Nippers (for cutting component leads)
+* Double-sided foam tape 
+* Clear acrylic nail polish (aka "nail top coat," without glitter)
 * 3.3V FTDI cable (e.g. TTL-232R-3V3)
 
 ___
@@ -65,9 +71,10 @@ ___
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/assembly.jpg]]
 
 ### Sort and Check Parts 
-The parts are packed in several smaller bags. 
 
-1. Identify, count and check the parts against the "kitting parts list" which should be included in the kit package. 
+The parts come in several smaller bags. 
+
+1. Identify, count, and check the parts against the "kitting parts list," which should be included in the kit package. 
 2. Also check them against the three placement diagrams in this manual, relevant photos, and the [[kit contents wiki page|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].  
 3. If parts are missing or damaged, please contact us at [info@safecast.org](mailto:info@safecast.org).
 
