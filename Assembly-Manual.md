@@ -58,7 +58,7 @@ As with any project, take the time to prepare by gathering the necessary tools, 
  
 ### Tools You'll Need 
 * Soldering iron or gun
-* Solder 60/40
+* Solder (60/40)
 * Screwdriver (small Phillips-head/plus)
 * Needle-nosed pliers
 * Nippers (for cutting component leads)
@@ -75,22 +75,22 @@ ___
 The parts come in several smaller bags. 
 
 1. Identify, count, and check the parts against the "kitting parts list," which should be included in the kit package. 
-2. Also check them against the three placement diagrams in this manual, relevant photos, and the [[kit contents wiki page|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-and-accessories]].  
+2. You can also check them against the three placement diagrams in this manual, relevant photos, and the [[Parts List wiki page|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List]].  
 3. If parts are missing or damaged, please contact us at [info@safecast.org](mailto:info@safecast.org).
 
 ***
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_03_Image_0002.jpg]]
 
 ## Main Board (PCB)
-Nearly all of the components attach to the main board (PCB), so itʼs a good place to start. You can resolve most questions by referring to the three large diagrams -- the Large Parts, Small Parts and Back Parts placement diagrams below (a paper printout of these diagrams can be handy).
+Nearly all of the components attach to the main board (PCB). Consult the Large Parts, Small Parts, and Back Parts placement diagrams below for help with placing parts.
 
-While we suggest starting from components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all the components first and then solder them, others place and solder each in turn as they go.
+While we suggest starting with the components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all of the components first and then solder them, while others prefer to place and solder one component at a time.
 
-1. Because dirt and oils can inhibit the solder bonds, it's a good idea to first wipe both sides of the PCB with isopropyl alcohol using a lint-free cloth. Handle the PCB by the edges whenever possible and avoid touching the board surfaces with your fingers.
+1. Because dirt and oils can inhibit the solder bonds, we recommend wiping both sides of the PCB with isopropyl alcohol first, using a lint-free cloth. Handle the PCB by the edges whenever possible, and avoid touching the surfaces of the board with your fingers.
 
-2. To begin and to make handling easier, attach four black plastic standoffs through the holes in the corners of the main board ﬁrst. 
+2. Start by attaching four black plastic standoffs to the main board. Insert them into the holes in the corners. 
 3. At each corner, insert a 10mm standoff from the upper face of the board. 
-4. Screw corresponding 8mm one to it from the bottom (relevant photos: see the standoffs in the four corners of the panels in the finished product).
+4. Attach the corresponding 8mm standoff to each 10mm standoff from the bottom.
 
 ***
 ***
@@ -98,10 +98,10 @@ While we suggest starting from components that lie close to the board before the
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]]
 
 ### Small Components 
-All of these will go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out.
+All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out.
 
 #### Resistors
-The kit contains 11 resistors (of six types), as listed on the Small Parts Placement Guide (there is no R11).  Because resistors have no polarity, either side can go in either hole. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe). Pay close attention to the color ID stripes as listed on the placement guide. (Double check correct placement against the diagram before you solder. Soldered components are much easier to install than to remove.) If in doubt, measure them with an ohm meter. (A working multimeter is an inexpensive tool for electronics. One can master a voltmeter's basic functions by researching them on wikis or YouTube, or through coaching. Search for tutorials; you might start with the links at [http://en.wikipedia.org/wiki/Multimeter#External_links](http://en.wikipedia.org/wiki/Multimeter#External_links).  Ask for help if you need it. 
+The kit contains 11 resistors (of six types), as listed on the Small Parts Placement Guide.  Because resistors have no polarity, either side can go in either hole. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe). Pay close attention to the color ID stripes as listed on the placement guide. (Double check correct placement against the diagram before you solder. Soldered components are much easier to install than to remove.) If in doubt, measure them with an ohm meter. (A working multimeter is an inexpensive tool for electronics. One can master a voltmeter's basic functions by researching them on wikis or YouTube, or through coaching. Search for tutorials; you might start with the links at [http://en.wikipedia.org/wiki/Multimeter#External_links](http://en.wikipedia.org/wiki/Multimeter#External_links).  Ask for help if you need it. 
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_1.jpg]]
