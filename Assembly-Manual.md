@@ -1,4 +1,4 @@
-##  bGeigie Nano Kit Assembly Instructions, Version 6b (revised March 2017)
+##  bGeigie Nano Kit Assembly Instructions, Version 6b (revised April 2017)
 
 ![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side.jpg)
 
