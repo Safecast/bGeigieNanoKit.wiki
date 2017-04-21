@@ -122,21 +122,22 @@ Double-check for correct placement against the diagram before you solder. If in 
 
 3. LEDs ("COUNT"; "LOG/ALARM")
     
-    There are two LEDs, one blue and one red. Note that in the photo, the "case" or "package" of the blue LEDs is blue, while the red one is clear. Both may be clear in your kit, though, with the color indicated by marker pen. You can also try powering them up with a 3V battery to check.
+    There are two LEDs, one blue (for "COUNT") and one red (for "LOG/ALARM"). In the photo, the "case" or "package" of the blue LED is blue, while the one for the red LED is clear. However, both may be clear in your kit, with the color indicated by marker pen. You can also try powering the LEDs up with a 3V battery to check.
 
-    LEDs have polarity and must go in the proper orientation. One lead is longer than the other. This longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. Also, if you look carefully, one side of the plastic case is ﬂattened -- that's the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake. 
-    3a. Place the blue LED in the "COUNT" spot.
-    3b. Place the red LED in the "LOG/ALARM" spot. 
+    LEDs have polarity and must be oriented the proper way. One lead is longer than the other. The longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. The side of the plastic case that's ﬂattened is the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake. 
+
+    3a. Place the blue LED in the "COUNT" spot
+    3b. Place the red LED in the "LOG/ALARM" spot
 
 4. Transistor (T1)
     
-    Place the transistor in the "T1" spot. It has three leads, which you'll need to spread a bit in order for them to ﬁt. Mount the transistor so that its shape matches the corresponding shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram. 
+    Place the transistor in the "T1" spot. It has three leads, which you may need to spread slightly in order for them to ﬁt. Mount the transistor so that its shape matches the corresponding shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram. 
  
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_2.jpg]]
 
 5. Switches
     
-    There are four switches. Some have labels above them on the top panel, nearby on the PCB board or on the component itself. Once you've built the Nano, the labels will be more legible when the case is open and the power is off.) 
+    There are four switches. Some are labeled on the top panel, nearby on the PCB board, or on the component itself. (The labels will be more legible once you've built the Nano, the case is open, and the power is off.) 
 
     1. Dual DIP Switch (SW1) 
         Place the dual DIP switch in the "SW1" spot. It has 4 pins. It should be positioned with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The correct orientation is necessary for the switch to work. [Function: dims the alarm indicators (#1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”).] 
