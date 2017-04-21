@@ -101,7 +101,12 @@ While we suggest starting with the components that lie close to the board before
 All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out.
 
 #### Resistors
-The kit contains 11 resistors (of six types), as listed on the Small Parts Placement Guide.  Because resistors have no polarity, either side can go in either hole. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe). Pay close attention to the color ID stripes as listed on the placement guide. (Double check correct placement against the diagram before you solder. Soldered components are much easier to install than to remove.) If in doubt, measure them with an ohm meter. (A working multimeter is an inexpensive tool for electronics. One can master a voltmeter's basic functions by researching them on wikis or YouTube, or through coaching. Search for tutorials; you might start with the links at [http://en.wikipedia.org/wiki/Multimeter#External_links](http://en.wikipedia.org/wiki/Multimeter#External_links).  Ask for help if you need it. 
+
+The kit contains 11 resistors (of six types), as listed in the Small Parts Placement Guide.  
+
+Pay close attention to the color ID stripes as listed on the placement guide. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe).
+
+Double-check for correct placement against the diagram before you solder. If in doubt, measure the resistors with an ohm meter. Ask for help if you need it. 
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_1.jpg]]
@@ -109,11 +114,11 @@ The kit contains 11 resistors (of six types), as listed on the Small Parts Place
 
 1. Diode (D1)
     
-    Take care with the polarity (see polarity note). The little black stripe on one end of the small orangish glass part should align with the small white stripe on the component outline on the board. 
+    Be careful to orient this resistor correctly, in accordance with its polarity. The black stripe on one end of the small orange glass part should align with the small white stripe on the component's outline on the board. 
 
 2. Capacitors (C1- C3)
     
-    The ones in the photo are blue, but the ones in the kit might not be. They have two leads. These have no polarity and can go in either way. Take care not to split them in two by bending the leads outward too much. Itʼs ok for them to ride a little high off the board. 
+    While the capacitors in the photo are blue, the ones in your kit may be another color. They have two leads. These capacitors have no polarity and can be inserted either way. Avoid bending the leads too far outward, which can split the capacitors in two. 
 
 3. LEDs ("COUNT"; "LOG/ALARM")
     
