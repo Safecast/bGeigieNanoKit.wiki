@@ -143,16 +143,20 @@ Double-check for correct placement against the diagram before you solder. If in 
         The dual DIP switch dims the alarm indicators (#1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”). 
 
         1a. Place the switch in the "SW1" spot. It has four pins. Position the switch with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The switch must be oriented correctly in order for it to work.
+        2a. Solder the switch in place.
 
     2. Toggle Switch
-        The toggle switch alternates between bGeigie and xGeigie modes. The label on the transparent top panel says "bq/m^2 uS/h", "log cpm".
+        The toggle switch alternates between [bGeigie and xGeigie modes](https://github.com/Safecast/bGeigieNanoKit/wiki/Operations-Manual#switching-between-modes). The label on the transparent top panel says "bq/m^2 uS/h", "log cpm".
 
-
-
- ﬁts above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with two pins. Solder them all in place. [Function:  (mode features are mentioned on the Specifications wiki page. See [[Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].]
+2a. Place the toggle switch above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with two pins. 
+2b. Solder them all in place. 
 
     3. Shift Switch (S1) 
-        Place the shift switch in spot "S1." It has 3 leads which need to be soldered in place, plus 2 pins on the aluminum case which need to be nipped off. The 3 leads go in the 3 center holes in the board; the two outer holes are unused. (You could try ﬁling the aluminum case pins down enough to ﬁt in these holes, but it's secure enough attached by just the 3 leads.) [Function: "0 power 1"] 
+        The shift switch   [Function: "0 power 1"] .
+
+        3a. Nip off the two pins on the aluminum case. 
+        3b. Place the shift switch in spot "S1." The three leads go in the three center holes in the board; the two outer holes are unused. (You could try ﬁling the aluminum case pins down enough to ﬁt in these holes, but it's secure enough attached by just the three leads.)
+        3c. Solder the three leads in place.
 
     4. Push Button Switch
     Goes in the "Fn" spot. (Early versions of the kit had two leads; now shipped with either two leads or four short legs.The actual color varies based on what is available.) The function is user assignable, is optional, and is currently not implemented. Feel free to add code for a custom function.
