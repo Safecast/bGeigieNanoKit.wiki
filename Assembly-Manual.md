@@ -490,42 +490,44 @@ Caption: The rear plate should have clear plastic nuts.
 ***
 
 ## Pelican Case
-The Pelican case is a standard Pelican Micro Case 1010 model. (The sticker, the manufacturer's logo label, can be peeled off and cleaned. Do not use acetone/solvents to remove the sticker glue, as it will react with the box and destroy it.) The case has a (black, yellow, blue, or red) removable rubber liner. Cut a hole in this removable rubber liner to ﬁt the pancake sensor, as follows: 
+
+The Pelican case is a standard Pelican Micro Case 1010 model. The manufacturer's logo label can be peeled off. Do not use acetone/solvents to remove the sticker glue, as it will react with the box and destroy it. The case has a removable rubber liner, which may be black, yellow, blue, or red. 
+
+1. Cut a hole in this removable rubber liner to ﬁt the pancake sensor, as follows: 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/cutting_liner.jpg]]
-1. Itʼs easiest to use the opening in the rear plate as a hole-cutting template. Push it snugly into the rubber liner, and trace the circular opening with a pen, pencil, or thin marker. Remove the liner from the case before cutting the hole in the rubber liner.
 
-2. Use an X-acto, Olfa, or similar knife to cut the liner hole (Joeʼs half a sawed beer can of correct diameter also works as a sensor window cutter!).
+    1a. Use the opening in the rear plate as a hole-cutting template. Push it snugly into the rubber liner, and trace the circular opening with a pen, pencil, or thin marker. Remove the liner from the case before cutting the hole in the rubber liner.
+
+2. Use an X-ACTO, Olfa, or similar knife to cut the liner hole.
 
     As an alternative, you can use the following can cutter hack:
 
     [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg]]
 
-    Safecast community member Joe devised this hack to simplify cutting nice holes for the sensor in the rubber lining of the Pelican case, which takes advantage of the fact that the sensor is almost exactly the same diameter as a standard aluminum drink can. To use this approach: 
+    Safecast community member Joe devised this hack to simplify cutting neat holes for the sensor in the rubber lining of the Pelican case. This method takes advantage of the fact that the sensor is almost exactly the same diameter as a standard aluminum drink can. To use this approach: 
 
         * Remove the top face of the can, using a sturdy knife or another method (Joe uses a razor saw).
-        * Sharpen the thick aluminum edge a bit as shown in the photo. It doesn't have to be extremely sharp to work.
+        * Sharpen the thick aluminum edge slightly, as shown in the photo. It doesn't have to be extremely sharp to work.
         * Place the rubber liner on a block of wood or similar surface, and use the rear acrylic plate (the one with the hole for the sensor) to gauge or mark the position of the hole. 
-        * Align the can carefully, push down hard with your palm, and rotate it a couple of time slowly. 
+        * Align the can carefully, push down hard with your palm, and rotate it slowly a couple of times. 
 
     This method requires a bit of a knack, but it makes the best holes!
-
-  
   [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/front_plate_assembly.jpg]]
 
-3. Replace the liner into the plastic case, and gently but ﬁrmly insert the assembled bGeigie Nano into the liner. Check that the sensor is properly aligned with the opening in the liner. (Alternatively, place the Nano into the liner and insert them together into the case.) It should be a very snug ﬁt. Close the case. The case closes properly when the clasp shuts tightly with a click. (If you can't completely close the case, check carefully for any jammed points, fix them, and try again.)
+3. Put the liner back into the plastic case, and gently but ﬁrmly insert the assembled bGeigie Nano into the liner. Check that the sensor is properly aligned with the opening in the liner (alternatively, place the Nano into the liner and insert them together into the case). It should be a very snug ﬁt. Close the case. The clasp shuts tightly with a click. 
 
-4. Eight clear neoprene feet or runners are provided in the kit to stick on the four corners of the top and bottom sides of the case. Theyʼre not absolutely necessary, but these pads make it easier to mount the device in many situations. 
-
-5. Strap(s)are provided to make it easier to mount the Nano on a car or other vehicle. (Meanwhile [[#10 “Mounting tips” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)
-
-In this conﬁguration, the Nano is fully operational for most types of data gathering.
-
-An optional beta window can be made if desired. [See in #2 Uses in the Operation Manual, or in Options in the Parts List page].
-
-An Apple audio cord is provided for iGeigie mode update to online databases. See the "Safecast API User Manual". (In draft [[#11 “API, uploading data to Safecast” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)
+4. Eight clear, neoprene runners are provided in the kit. Place them on the four corners of the top and bottom sides of the case. While the runners are optional, they often make it easier to mount the device.  
 
 #### Congratulations, your Nano kit assembly is finished! 
+
+Here are a few additional options: 
+
+- Strap(s) are also provided to make it easier to mount the Nano on a car or other vehicle.
+
+- An [optional beta window](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List#accessories-and-options) can be made if desired.
+
+- An Apple audio cord is provided for iGeigie mode updates to online databases. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/closed_front.jpg]]
 
@@ -538,31 +540,39 @@ An Apple audio cord is provided for iGeigie mode update to online databases. See
 
 ## Test Run and Diagnostics
 
-!! IMPORTANT: Make sure you're running the most recent firmware. You can download it at:
-[https://github.com/Safecast/bGeigieNanoKit](https://github.com/Safecast/bGeigieNanoKit)
+!! IMPORTANT: Make sure you're running the [most recent firmware](https://github.com/Safecast/bGeigieNanoKit). 
 
-If you've just ﬁnished assembling the main board, including the breakouts, it's a good idea to do a test power-up. We recommend this because it's much easier to ﬁx problems that might be due to misplaced or poorly connected components before the unit is fully assembled. The same sequence can be used for diagnostics after the entire nano is assembled. 
+If you've just ﬁnished assembling the main board, including the breakouts, it's a good idea to do a test power-up. We recommend this because it's much easier to ﬁx problems that might be due to misplaced or poorly-connected components before the unit is fully assembled. The same sequence can be used for diagnostics after the entire Nano is assembled. 
 
 Before connecting the battery: 
 
-1. There is a small ON/OFF switch on the underside of the Fio. Make sure that it is in the OFF position. If you didn't remember to do this before attaching the Fio, it's accessible (barely!) on the assembled unit.  If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function. 
+1. There is a small ON/OFF switch on the underside of the Fio. Make sure that it is in the OFF position. If you didn't do this before attaching the Fio, it's accessible on the assembled unit (though harder to reach).  If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function. 
  
-    1. Remove the SD card if you've previously inserted it.  
-    2. Set the switches on the main board.:  
-        1. DIP switch: both in ON position  
-        2. Toggle switch: Can be in either position, but we suggest moving it to the down position (log/cpm)  
-        3. Slider switch (power): in OFF position  
+    1a. Remove the SD card if you've previously inserted it.  
+    2a. Set the switches on the main board:  
+        i. DIP switch - both should be in the ON position  
+        ii. Toggle switch - While this can be in either position, we suggest moving it to the down position (log/cpm)  
+        iii. Slider switch (power) - OFF position  
 
 2. Plug the battery connector to the Fio. 
 3. Turn the power switch to ON. 
 
-What appears on the display may change with upgrades to the ﬁrmware. With ﬁrmware version XXXX, the display should show: 
+What appears on the display may change with upgrades to the ﬁrmware. In general, the display should show: 
 
-    * The splash screen, with the word SAFECAST.  
-    * The welcome screen:  Unit version number  Unit ID number  Battery charge level  Mode indicator  Alarm setting  Customizable text string (useful for putting a name)  
+    * The splash screen, with the word SAFECAST  
+    * The welcome screen:  
+        - Unit version number  
+        - Unit ID number  
+        - Battery charge level  
+        - Mode indicator  
+        - Alarm setting  
+        - Customizable text string (useful for putting a name)  
     * The main screen  
-        * With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected),  the main screen should display [photo]:  Left column:  0 CPM  0 uSv/hr  NO SD CARD (when the SD card is installed, this should display Date/time).  Right column:  battery charge indicator  No GPS (probably, though in certain conditions it may lock quickly and show the number of GPS satellites it's  receiving signals from)  ---m (height)  XXhXXm (elapsed time) 
-        * With the toggle switch in the up position (Bqm2/uSv/h), the display should show:  Only one column:  0uSv/hr  0CPM 0Bq/m2, alternating with Mx=0 (max reading since reset) Ds=0 (cumulative dose since reset)  NO SD CARD, etc, as above  
+        - With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected), the main screen should display:  
+            - Left column: 0 CPM  0 uSv/hr  NO SD CARD (when the SD card is installed, this should display Date/time)  
+            - Right column: Battery charge indicator  No GPS (probably, though in certain conditions it may lock quickly and show the number of GPS satellites it's receiving signals from)  ---m (height)  XXhXXm (elapsed time) 
+        - With the toggle switch in the up position (Bqm2/uSv/h), the display should show:  
+            - Only one column:  0uSv/hr  0CPM 0Bq/m2, alternating with Mx=0 (max reading since reset) Ds=0 (cumulative dose since reset)  NO SD CARD, etc, as above  
     * Several LEDs should illuminate:  
         * The red power light should be glowing visibly glow beneath the upper end of the Fio  
         * A small red LED on the GPS breakout should blink
@@ -577,37 +587,37 @@ This completes the basic test. The following steps describe additional tests.
 
 #### Counter Function 
 
-To test the counter function with the sensor disconnected, use a knife blade or other small piece of metal to make a brief connection between the plus and middle pins on the triple-connector. The blue COUNT LED should light, the speaker should click softly, and the display will show counts each time the pins are touched. 
+To test the counter function with the sensor disconnected, use a knife blade or other small piece of metal to make a brief connection between the plus and middle pins on the triple-connector. The blue COUNT LED should light up, the speaker should click softly, and the display should show counts each time the pins are touched. 
 
-If the blue LED does not blink, it was probably installed with the polarity reversed. Another possibility is that the polarity of the diode (D1) is wrong. Check those, and if necessary remove and solder them again. 
+If the blue LED doesn't blink, it was probably installed with the polarity reversed. Another possibility is that the polarity of the diode (D1) is wrong. Remove and solder those components again if necessary. 
  
 #### SD Card  
 
-1. Because the card is only detected at startup, switch the power off ﬁrst.  
-2. Insert the card.
-3. When the unit powers up, a date/time reading should appear at the bottom of the left column (where NO SD CAD was before), but it will not be correct until the GPS has locked. 
+1. Because the SD card is only detected at startup, switch the power off ﬁrst.  
+2. Insert the SD card.
+3. When the unit powers up, a date/time reading should appear at the bottom of the left column (replacing NO SD CAD), but it will not be correct until the GPS has locked. 
 
 #### GPS Lock
 
-Test the GPS lock by putting the unit near a window while it is powered up. In a minute or two (maybe longer) the "No GPS " indicator will change to indicate the number of satellites it has locked to (such as "4 [upcaret]"). A height reading should also appear, such as "3m." Since firmware version 1.3.0, Nano initiates a GPS reset procedure when there's no SD card at boot time. To test the GPS lock, make sure you've inserted the SD card first (see the Nano Operational Manual for more information).
+Test the GPS lock by putting the unit near a window while it's powered on. After a few minutes, the "No GPS" indicator will change to indicate the number of satellites it has locked to (e.g., "4 [upcaret]"). A height reading should also appear (e.g., "3m"). Since firmware version 1.3.0, Nano initiates a GPS reset procedure when there's no SD card inserted at boot time. To test the GPS lock, make sure you've inserted the SD card first. See the bGeigie Nano [Operational Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/Operations-Manual) for more information.
 
 #### Battery
 
-To test charging the battery, attach a mini USB cable to the Fio, then to a computer or USB charger. A yellow charge light should glow visibly underneath the Fio. It will go out when the battery is fully charged. 
+To test charging the battery, attach a mini-USB cable to the Fio, then to a computer or USB charger. A yellow charge light should glow visibly underneath the Fio. The light will go out when the battery is fully charged. 
 
 ## Mounting
 
 **Mobile Sensor** 
 
-When the Nano is mobile, the log mode display also shows height (m), distance traversed (km) and duration of measurement (hh:mm). 
+When the Nano is mobile, the log mode display also shows height (m), distance traversed (km), and duration of measurement (hh:mm). 
 
 **Car** 
 
-To mount in a car, close the window on the straps. Tie the straps to an interior anchor, inside bar, or over the window. Tie the strap to an anchor, rather than relying on the window lock.
+To mount the Nano in a car, close the window on the straps. Tie the straps to an interior anchor or inside bar, or hang them over the window. Tie the strap to an anchor, rather than relying on the window lock.
 
 **Bicycle** 
 
-See the photos and film clip detailing bGeigie Nano with extra options (such as wireless, air quality sensors, and bicycle exercise sensors) 
+See the photos and YouTube video listed below to learn more about extra options for the bGeigie Nano (such as wireless capability, air quality sensors, and bicycle exercise sensors). 
 
 - [Fukushimawheel at Tokyo Maker Faire Nov 3rd-4th 2013](http://www.youtube.com/watch?feature=player_embedded&v=nHpVq1szhz0)  
 - [https://groups.google.com/forum/?hl=en#!topic/safecast-japan/2DqAoqkWAn8](https://groups.google.com/forum/?hl=en#!topic/safecast-japan/2DqAoqkWAn8)
@@ -616,31 +626,17 @@ See the photos and film clip detailing bGeigie Nano with extra options (such as 
 
 - [Safecast Air Force Drone Program](http://blog.safecast.org/2013/05/safecast-air-force-drone-program/)
 
-**Airplane Passengers** 
-
-Strap onto the utility tray near a window.  Pieter wrote: >”Some of you have asked how to mount a bGeigie [as a passenger in commercial flight]. The attached pictures are self-explanatory. In this case the unit remained GPS lock even with the tray in the downward position. The key trick is to get the nano to lock onto the GPS -- this only works as long as you have a window seat and typically requires the unit to be very near to the window to get a good lock and may take a few minutes - after that the unit can be a little further away (30-40cm) as long as there's a good 'view' from the unit to the window. Airplanes are very well shielded, and the ease of getting a good lock may vary from airplane model to exact seat location. Like use of all electronic equipment, please follow the instructions of the airline during take off, in flight and landing. 
-
 **Snow** 
 
 To mount the Nano in the snow, see [http://blog.safecast.org/2012/02/measuring-radiation-in-snow/](http://blog.safecast.org/2012/02/measuring-radiation-in-snow/) 
-
-**Baby Carriage** 
-
-(Baby can kick Nano out when you’re not looking. Keep Nano fastened. The height from ground setting is preset at 1 meter for car window. (On 2nd thought the Nano is not a baby toy given possible contamination in sampling.)
 
 ***
 ***
 
 ## Notes
 
-***PARAMETER SETTINGS:*** The micro-SD card that ships with the bGeigie Nano contains two pre-set ﬁles, CONFIG.TXT for communication rate and SAFECAST.TXT for certain operating parameters. The parameters are defined in [[source|https://github.com/Safecast/bGeigieNanoKit/blob/master/NanoSetup.cpp]] and to be listed elsewhere in this [[nano-wiki|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]] -- in the [[Nano Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]]. Edit the parameters accordingly.    Keep a backup of your 2 files in case the micro-SD card becomes damaged or corrupted. Default settings are available online in their [[safecast github folder|https://github.com/Safecast/bGeigieNanoKit/tree/master/SD%20card]].
-
-***TROUBLESHOOTING:*** Search, query and report the problem in the [[Safecast Devices Discussions and Support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. Also contact [info@safecast.org](info@safecast.org).
-
-***SCHEMATICS:*** available in Eagle format in their [[Safecast GitHub repository|https://github.com/Safecast/bGeigieNanoKit/tree/master/hardware]] (For help locating circuit, query the cognoscenti in the [[devices discussion and support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]].)
+Schematics are available in Eagle format in the [[Safecast GitHub repository|https://github.com/Safecast/bGeigieNanoKit/tree/master/hardware]].
 
 ***CONGRATULATIONS!*** Report your build in the Devices discussion group. Help in Safecast efforts. Make good, safe use of this new tool. Enjoy!
 
----
-
-P.S. How long did your build take? Click on the photo for Peter Blakely's time-lapse ["bGeigie Nano assembly in 2 min"](http://vimeo.com/62926075). 
+P.S. - How long did your build take? Click on the photo for Peter Blakely's time-lapse video, ["bGeigie Nano assembly in 2 min"](http://vimeo.com/62926075). 
