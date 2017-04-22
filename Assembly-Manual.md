@@ -159,12 +159,16 @@ Double-check for correct placement against the diagram before you solder. If in 
         3c. Solder the three leads in place.
 
     4. Push Button Switch
-    Goes in the "Fn" spot. (Early versions of the kit had two leads; now shipped with either two leads or four short legs.The actual color varies based on what is available.) The function is user assignable, is optional, and is currently not implemented. Feel free to add code for a custom function.
-NOTE: With switches that have two leads, we found it useful to bend the switch over for clearance, but switches that have 4 legs can fit easily in a vertical orientation (switch facing up).
+    The function of the push button switch is user assignable, optional, and not currently implemented.  If you would like, you can write code to give it a custom function.
+
+    NOTE: With switches that have two leads, it's helpful to bend the switch over for clearance, but switches that have four legs can easily fit in a vertical orientation (switch facing up).
+
+    4a. Place the push button switch in the "Fn" spot (optional).  
 
     5. Audio
-    There are two items, but you'll only insert one at this point.
-    * NOW: Piezo buzzer: Goes in the large circular spot in the upper left quadrant of the main board, and has two leads.  It can go in any orientation.
+    While there are two audio items, you'll only install the Piezo buzzer in this step. 
+
+    5a. Place the Piezo buzzer in the large circular spot in the upper left quadrant of the main board. This component has two leads, and can go in any orientation.
 
     * LATER and OPTIONAL (no longer included): Audio jack: This is actually for sending click data to an external device, such as an iPhone. If you have obtained one yourself, itʼs best to wait until the next step, *“Headers and Breakouts”* for this. 
 (This part can currently be ordered from Sparkfun as part # 11570 : TRRS 3.5mm Jack Breakout)
@@ -173,7 +177,7 @@ https://www.sparkfun.com/products/11570
 ***
 ***
 
-This is how the main board should look with all the small components installed: 
+After you've installed all of the small components, the main board should look like this: 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_07_Image_0001.jpg]]
 ***
@@ -184,23 +188,23 @@ This is how the main board should look with all the small components installed:
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_3.jpg]]
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_4.jpg]]
 
-Breakouts sometimes are called “daughter boards” or “shields.”  They include The OLED display, the Arduino Fio, the GPS module, and the OpenLog memory unit. Each should be in its own small bag or package.  The "headers" are long black components with pins or legs. They come in several types and lengths, several of which you will need to cut to the proper size (wirecutters work well for this). You'll use these to attach the breakouts to the board. The headers in the kit include everything you need for all of the breakouts. A 9-pin male header for the GPS module should be in the GPS module bag, and an 8-pin length male header should be included in the OLED bag. (There should be enough headers for the audio out connector as well if you're installing one). Installation instructions follow. Most of the headers go on the front face of the main board, but one or two go on the backside, as discussed below. Refer to the placement guides. 
+Breakouts sometimes are called “daughter boards” or “shields.”  They include The OLED display, the Arduino Fio, the GPS module, and the OpenLog memory unit. Each of these breakouts should come in its own small bag or package.  The "headers" are long black components with pins or legs. They come in several types and lengths, several of which you will need to cut to the proper size. The headers are used to attach the breakouts to the board. The headers in the kit include everything you need for all of the breakouts. A nine-pin male header for the GPS module should be in the GPS module bag, and an eight-pin length male header should be included in the OLED bag. 
 
-Be careful when cutting the long headers to length. Refer to the Large Parts Placement Guide guide and to the relevant photos in this Manual. As mentioned above, we recommend using wirecutters, but it's also possible to cut them by scoring them with a knife and snapping them off. Some people prefer to cut them all to length ﬁrst, while others prefer to cut them as needed.
+Be careful when cutting the long headers to length. Refer to the Large Parts Placement Guide guide and the relevant photos in this Manual. We recommend using wire cutters, but it's also possible to cut them by scoring them with a knife and snapping them off. 
 
 Cut the long headers in the kit to length as follows:
 
-1. One 40-pin (or “leg”) length, straight, male header: Cut this into four pieces to mount the Arduino Fio (14-pin and 8-pin), the OpenLog memory unit (6-pin), and the GPS (9-pin) if necessary (i.e., if you can't find a 9-pin length in the GPS module bag) 
+1. One 40-pin (or “leg”) length, straight, male header: Cut this into four pieces to mount the Arduino Fio (14-pin and eight-pin), the OpenLog memory unit (six-pin), and the GPS (nine-pin) if necessary (i.e., if you're unable to find a nine-pin length in the GPS module bag). 
 
-2. One 20-pin length, male header:  Cut four (x4) 2-pin lengths from this row; these are also needed for the Arduino FIO. (OPTIONAL: Cut one (1x) 4-pin length for mounting an audio out jack, which will be attached on the back side of the main board).
+2. One 20-pin length, male header:  Cut four (x4) two-pin lengths from this row. You'll also need these for the Arduino FIO. (OPTIONAL: Cut one (1x) four-pin length for mounting an audio out jack, which will be attached on the back side of the main board).
 
-3. One 10-pin length, angled, male header: Cut a 6-pin length, which will be attached to the Arduino Fio for connecting to an external cable for loading ﬁrmware, etc.. From the remainder cut a 3-pin length which will be attached to the backside of the board as part of the “triple connector.”
+3. One 10-pin length, angled, male header: Cut a six-pin length, which will attach to the Arduino Fio and connect to an external cable for loading ﬁrmware. Cut a three-pin length from the remainder. You'll attach this to the back side of the board, as part of the [triple connector](#triple-connector).
 
-4. One 8-pin length male header: One should be included in the OLED bag, and an extra with the other parts.  Use as-is for mounting the OLED.
+4. One eight-pin length male header: You'll find one of these in the OLED bag, and an extra with the other parts.  This header does not need to be cut; you'll use this as-is to mount the OLED.
 
-5. One 8-pin length, female header: also used for mounting the OLED display. (It should already be the right length, no need to cut it)
+5. One eight-pin length, female header: This header also does not need to be cut; use this in conjunction with the male header above to mount the OLED.
 
-6. One 3-pin length, female header: Use as-is for connecting the iRover cable to the triple connector (see Step 02)
+6. One three-pin length, female header: Use as-is for connecting the iRover cable to the [triple connector](#triple-connector)
 
 The male headers have long pins on one side and short pins on the other. In most cases they can go either way, but we advise orienting them so the short pins will go in the holes on the main board and the long ones project above, to be soldered to the breakouts. To visualize the fit of the parts, study the relevant photos and diagrams and the parts, and do a few dry test fits each way to see. The breakout boards can usually be used as placement aids for the headers. Also, we advise soldering the pins at each end ﬁrst, and then checking to make sure the header is perpendicular and properly aligned before soldering the rest.
 
