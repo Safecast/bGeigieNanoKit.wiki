@@ -284,29 +284,31 @@ NOTE:  The GPS unit comes with an optional metal battery clip. We recommend sett
 
 OpenLog writes the data to a micro-SD card. 
 
-1. A 6-pin length of male header goes into the 6 holes at the top of the "OPEN LOG" spot on the main board; the long pins should be facing up with the OpenLog breakout held flat against the foam tape on the board.
-2. Foam tape needs to be put on the main board beneath the OpenLog. This helps secure it, and prevents the microSD card from accidentally being inserted into the space between the logger and the main board. Also very importantly, it will insulate the metal face of the OpenLog from the pins of the three-pin angled connector attached to the bottom of the mainboard, and prevent it from shorting! 
-3.Once the OpenLog is secured with foam tape, solder the 6 pins of the header to the OpenLog from above (the other four holes remain unused).
- (The micro-SD card is inserted into the microSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.)
-
+1. Place a six-pin length of male header into the six holes at the top of the "OPEN LOG" spot on the main board.  The long pins should face up with the OpenLog breakout held flat against the foam tape on the board.
+2. Put foam tape on the main board, beneath the OpenLog. The tape will help secure it, and prevent the micro-SD card from accidentally being inserted into the space between the logger and the main board. Most importantly, it will insulate the metal face of the OpenLog from the pins of the three-pin angled connector attached to the bottom of the main board, and prevent it from shorting. 
+3. Once you've secured the OpenLog with foam tape, solder the six pins of the header to the OpenLog from above (the other four holes remain unused).
+4. Insert the micro-SD card into the micro-SD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_headers_top.jpg]]
-caption: Three exposed pins need to be insulated from the OpenLog.
 
+Caption: Three exposed pins must be insulated from the OpenLog.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/openlog_tape.jpg]]
-caption: It will probably take 2 or 3 layers of foam tape to cover the exposed pins and secure the OpenLog. 
+
+Caption: It may take two to three layers of foam tape to cover the exposed pins and secure the OpenLog. 
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_placement.jpg]]
-caption: Placement of OpenLog, in relation to GPS breakout.
+
+Caption: Placement of the OpenLog, in relation to the GPS breakout.
 
 ***
 ***
 
-#### OLED display 
+#### OLED Display 
 
-(Organic Light-Emitting Diode display) There's more than one way to do this, but this is the method that has worked best for us: 
+OLED stands for Organic Light-Emitting Diode. 
+
 1. Solder the 8-pin female header to the holes on the main board at the top of the "LCD" spot (the leftmost one is marked DATA). 
 2. Insert the long pins of an 8-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
 3. Solder the 8-pin male header to the OLED board from the top. The display will be easily removable.  
