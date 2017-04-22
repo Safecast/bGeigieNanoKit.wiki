@@ -148,7 +148,7 @@ Double-check for correct placement against the diagram before you solder. If in 
     2. Toggle Switch
         The toggle switch alternates between [bGeigie and xGeigie modes](https://github.com/Safecast/bGeigieNanoKit/wiki/Operations-Manual#switching-between-modes). The label on the transparent top panel says "bq/m^2 uS/h", "log cpm".
 
-2a. Place the toggle switch above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with two pins. 
+        2a. Place the toggle switch above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with two pins. 
 2b. Solder them all in place. 
 
     3. Shift Switch (S1) 
