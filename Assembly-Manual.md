@@ -16,7 +16,7 @@
             1. [Headers and Breakouts: Back](#headers-and-breakouts-back-side)
             2. [Headers and Breakouts: Front](#headers-and-breakouts-front-side)
 4. [iRover](#irover)
-    1. [Triple Connector](#triple-connector)
+    1. [Triple-Connector](#triple-connector)
 7. [Battery](#battery)
 8. [Pancake Sensor](#pancake-sensor)
 9. [Plates and Screws](#plates-and-screws)
@@ -198,92 +198,96 @@ Cut the long headers in the kit to length as follows:
 
 2. One 20-pin length, male header:  Cut four (x4) two-pin lengths from this row. You'll also need these for the Arduino FIO. (OPTIONAL: Cut one (1x) four-pin length for mounting an audio out jack, which will be attached on the back side of the main board).
 
-3. One 10-pin length, angled, male header: Cut a six-pin length, which will attach to the Arduino Fio and connect to an external cable for loading ﬁrmware. Cut a three-pin length from the remainder. You'll attach this to the back side of the board, as part of the [triple connector](#triple-connector).
+3. One 10-pin length, angled, male header: Cut a six-pin length, which will attach to the Arduino Fio and connect to an external cable for loading ﬁrmware. Cut a three-pin length from the remainder. You'll attach this to the back side of the board, as part of the [triple-connector](#triple-connector).
 
 4. One eight-pin length male header: You'll find one of these in the OLED bag, and an extra with the other parts.  This header does not need to be cut; you'll use this as-is to mount the OLED.
 
 5. One eight-pin length, female header: This header also does not need to be cut; use this in conjunction with the male header above to mount the OLED.
 
-6. One three-pin length, female header: Use as-is for connecting the iRover cable to the [triple connector](#triple-connector)
+6. One three-pin length, female header: Use as-is for connecting the iRover cable to the [triple-connector](#triple-connector)
 
-The male headers have long pins on one side and short pins on the other. In most cases they can go either way, but we advise orienting them so the short pins will go in the holes on the main board and the long ones project above, to be soldered to the breakouts. To visualize the fit of the parts, study the relevant photos and diagrams and the parts, and do a few dry test fits each way to see. The breakout boards can usually be used as placement aids for the headers. Also, we advise soldering the pins at each end ﬁrst, and then checking to make sure the header is perpendicular and properly aligned before soldering the rest.
+The male headers have long pins on one side and short pins on the other. While they can usually be inserted either way, we advise orienting them so the short pins go in the holes on the main board and the long ones project above. This will allow you to solder the longer pins to the breakouts. To visualize the fit of the parts, study the relevant photos and diagrams, then do a few test fits. The breakout boards can usually be used as placement aids for the headers. We also advise soldering the pins at each end ﬁrst, then checking the header for proper alignment before soldering the remaining pins.
 
-**NOTE:** It's possible to either solder the headers to the main board ﬁrst, and then to each of the breakouts, or attach them to the breakouts ﬁrst and then to the main board. We've found it easier to attach them to the main board ﬁrst, and these instructions describe that method. Installation order is not critical, but because of the heights and placement of the breakouts, we recommend following the sequence weʼve laid out. 
-
+**NOTE:** It's possible to either solder the headers to the main board ﬁrst, and then to each of the breakouts, or attach them to the breakouts ﬁrst and then to the main board. We've found it easier to attach them to the main board ﬁrst. While the order of installation isn't critical, we recommend following the sequence weʼve laid out, due to the heights and placement of the breakouts. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page12.jpg]] 
-
 
 ***
 ***
 ##### Headers and Breakouts: Back Side 
-Although most of the headers and breakouts attach to the front of the main board, you'll attach one component to the back side (in addition to the audio out jack, if you're using one). Itʼs easier to do these ﬁrst. 
+Although most of the headers and breakouts attach to the front of the main board, you'll attach the iRover connector ("triple-connector") to the back side (in addition to the audio out jack, if you're using one). The iRover connector connects three wire leads from the iRover sensor controller and HV (high voltage) supply board to the main board.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_10_Image_0001.jpg]]
-**iRover connector, a.k.a. “triple connector”**
-(This connector is for connecting three wire leads from the iRover sensor controller and HV (high voltage) supply board to the main board)
 
-1. Solder a 3-pin angled header to the bottom of the board, in the position labeled “JP1.” You must insert the 3-pin connector from the underside of the main board, in the spot marked "JP1," and solder it from the upper side of the board. Note this iRover connector must be attached before attaching the OpenLog, which fits right on the other side of the main board!! 
+Caption: iRover connector, a.k.a. “triple-connector”
+
+1. Solder a three-pin angled header to the bottom of the board, in the position labeled “JP1.” You must insert the three-pin connector from the underside of the main board, in the spot marked "JP1," and solder it from the upper side of the board. Note that this iRover connector must be attached before attaching the OpenLog, which fits right on the other side of the main board.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_10_Image_0002.jpg]]
 
 **OPTIONAL: Audio Out Jack **
-(This is for connecting an audio cable to an iPhone or another device.)
-1. Solder a 4-pin male header to the holes marked “audio out.” This means inserting the header from the backside and soldering the short pins from the front face. 
-2. Attach a thin piece of double-sided foam tape to the black plastic jack housing, and use it to hold the jack in place on the board. Double-check the orientation to make sure itʼs the same as in the photo!
+
+The audio out jack connects an audio cable to an iPhone or another device.
+
+1. Solder a four-pin male header to the holes marked “audio out.” You'll need to insert the header from the back side and solder the short pins from the front face. 
+2. Attach a thin piece of double-sided foam tape to the black plastic jack housing, and use it to hold the jack in place on the board. Double-check the orientation to make sure it matches the image shown in the photo.
 3. Solder the four header pins to the audio jack. 
-4. The audio connector might bump against a few of the OLED breakout pins on the rear of the main board; it's probably best to snip those pins off or file them down. 
+4. The audio connector might bump against a few of the OLED breakout pins on the rear of the main board; we recommend snipping those pins off or filing them down. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page13.jpg]]
 ***
 ***
  
 ##### Headers and Breakouts: Front Side
+
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_12_Image_0002.jpg]]
-(Location of the Fio on PCB)
+
+Caption: Location of the Fio on the PCB
 
 1. Arduino Fio 
 
-    The Arduino Fio is a microcontroller board based on the Atmel AVR ATmega328P microcontroller. This is the programmable brain of the Nano. (Fio is the name of this version of Arduino board. FIO also stands for Funnel Input/Output. For background, see the [[Fio home page|http://arduino.cc/en/Main/ArduinoBoardFio]] on the [[arduino.cc website|http://arduino.cc/]]; also see the [[Sparkfun page|https://www.sparkfun.com/products/10116]] and [[wikipedia table of Arduinos|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].) 
+The [Arduino Fio](http://arduino.cc/en/Main/ArduinoBoardFio) is a microcontroller board based on the Atmel AVR ATmega328P microcontroller. This is the "programmable brain" of the Nano.  
  
-    NOTE: It has a small switch on the bottom side which should be turned OFF before soldering! 
+NOTE: The Arduino Fio has a small switch on the bottom side which you should turn OFF before soldering! 
  
-2. There are four pairs of holes in the main board labeled CHG, BATT, SW, and DTR-CTS. Each gets a 2pin male header. Make sure you install these before you solder the Fio to the board (One of the most common problems we've seen is people forgetting to install these.) 
-3. A 14-pin length of male header goes on the left side of the Fio outline on the main board. 
-4. An 8-pin length of male header goes on the upper right side of the Fio outline. 
-You can use the Fio itself as an alignment guide to position the headers on the board properly. Soldering the end pins ﬁrst makes it easier to be sure everything is properly aligned. 
-5. A 6-pin length of angled male header goes on the Fio itself, in the row of holes beginning with GNDBLK and ending with DTR GRN. It is inserted from the top and soldered from the bottom (see photo). This is used to connect the Fio to a computer for programming. 
-6. You can go ahead and solder the header pins to the top of the Fio now, or wait until all the headers are in place to solder the breakouts. 
-7. Ensure you seat the Fio far enough down the header pins to allow enough clearance for the future bluetooth module to be installed and the enclosure lid to still be closed. The FTDI pins may also be difficult to use if attention is not paid to this positioning. 
+2. There are four pairs of holes in the main board labeled CHG, BATT, SW, and DTR-CTS. Place a two-pin male header in each of these holes. Be sure to install these before you solder the Fio to the board (it's common to forget to install these.) 
+3. Place a 14-pin length of male header on the left side of the Fio outline on the main board. 
+4. Place an eight-pin length of male header on the upper right side of the Fio outline. 
+You can use the Fio itself as an alignment guide to position the headers on the board properly. 
+5. Place a six-pin length of angled male header on the Fio itself, in the row of holes that begins with GNDBLK and ends with DTR GRN. Insert it from the top (you'll solder it from the bottom later; see photo). This header will be used to connect the Fio to a computer for programming. 
+6. Solder the header pins to the top of the Fio, or wait until all the headers are in place to solder the breakouts. 
+7. Make sure you seat the Fio far enough down the header pins to allow enough clearance so that the enclosure lid still closes after you install the Bluetooth module later on. The FTDI pins may also be difficult to use if this positioning is off. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_12_Image_0001.jpg]]
 
-Proper location of the angled male header on the Fio -- note it is inserted from the top!
+Caption: Proper location of the angled male header on the Fio. Note that it's inserted from the top!
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/fio_placement.jpg]]
 
-Using the Fio as an alignment guide for the headers.
+Caption: Using the Fio as an alignment guide for the headers.
 
 #### GPS 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/gps_placement.jpg]]
 
-Caption: Placement of GPS 
+Caption: Placement of the GPS 
 
-(Global Positioning System receiver, which makes it possible to precisely locate where a reading was taken.) 
-1. A 9-pin length of male header (included in the GPS module bag) goes into the holes at the top of the "GPS" spot on the main board.
-2. It's helpful to attach the GPS board with two 5mm stainless steel standoffs (long hex nuts), using two stainless steel screws and two nuts, to help keep the header properly positioned while soldering it.
-3. Leaving the standoffs in place, solder the 9 pins to the top of the GPS breakout. 
+The Global Positioning System (GPS) receiver records latitude and longitude coordinates to precisely locate where a reading was taken. 
 
-NOTE:  The GPS unit comes with a metal battery clip. It's not needed, and in fact can cause problems if it's installed, so it's best to ignore it.
+1. Place a nine-pin length of male header (which is included in the GPS module bag) into the holes at the top of the "GPS" spot on the main board.
+2. It's helpful to attach the GPS board with two 5mm stainless steel standoffs (long hex nuts) using two stainless steel screws and two nuts. These will help keep the header properly positioned while you solder it.
+3. Leaving the standoffs in place, solder the nine pins to the top of the GPS breakout. 
 
-#### Open Log
+NOTE:  The GPS unit comes with an optional metal battery clip. We recommend setting it aside, rather than installing it, as it can cause problems with the device.
 
-    (This writes the data to a micro-SD card) 
+#### OpenLog
+
+OpenLog writes the data to a micro-SD card. 
+
 1. A 6-pin length of male header goes into the 6 holes at the top of the "OPEN LOG" spot on the main board; the long pins should be facing up with the OpenLog breakout held flat against the foam tape on the board.
-2. Foam tape needs to be put on the main board beneath the OpenLog. This helps secure it, and prevents the microSD card from accidentally being inserted into the space between the logger and the main board. Also very importantly, it will insulate the metal face of the OpenLog from the pins of the 3-pin angled connector attached to the bottom of the mainboard, and prevent it from shorting! 
-3.Once the OpenLog is secured with foam tape, solder the 6 pins of the header to the OpenLog from above (the other 4-holes remain unused).
- (The microSD card is inserted into the microSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.)
+2. Foam tape needs to be put on the main board beneath the OpenLog. This helps secure it, and prevents the microSD card from accidentally being inserted into the space between the logger and the main board. Also very importantly, it will insulate the metal face of the OpenLog from the pins of the three-pin angled connector attached to the bottom of the mainboard, and prevent it from shorting! 
+3.Once the OpenLog is secured with foam tape, solder the 6 pins of the header to the OpenLog from above (the other four holes remain unused).
+ (The micro-SD card is inserted into the microSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.)
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_headers_top.jpg]]
@@ -302,7 +306,7 @@ caption: Placement of OpenLog, in relation to GPS breakout.
 
 #### OLED display 
 
-    (Organic Light-Emitting Diode display) There's more than one way to do this, but this is the method that has worked best for us: 
+(Organic Light-Emitting Diode display) There's more than one way to do this, but this is the method that has worked best for us: 
 1. Solder the 8-pin female header to the holes on the main board at the top of the "LCD" spot (the leftmost one is marked DATA). 
 2. Insert the long pins of an 8-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
 3. Solder the 8-pin male header to the OLED board from the top. The display will be easily removable.  
@@ -331,9 +335,9 @@ Now is a good time to do a test power-up. See **“TEST RUN and DIAGNOSTICS”**
 ## iRover
 The iRover is the controller board and HV (high voltage) supply for the pancake sensor. 
 
-### Triple Connector
+### Triple-Connector
 
-The triple connector connects three wire leads from the iRover to the main board. 
+The triple-connector connects three wire leads from the iRover to the main board. 
 
 1. Cut three wires to about 8 cm length, and strip both ends to leave about 5mm exposed. Tin the ends with solder to make the next steps easier. A “third hand” will deﬁnitely make these steps easier! 
 
@@ -343,11 +347,11 @@ The triple connector connects three wire leads from the iRover to the main board
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_headers.jpg]]
 
-3. Cut a 3-pin length of female header (there should be a 6-pin female header available for this at this point). Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.
+3. Cut a three-pin length of female header (there should be a 6-pin female header available for this at this point). Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/attaching_iRover.jpg]]
 
-4. The 3-pin female header will be a socket for connecting the wires to the triple-connector attached to the backside of the main board earlier (labeled “JP1”). When you connect it, make sure the wire colors are oriented correctly. Itʼs designed to be easily detachable, so you can connect it now, or wait until the following step. 
+4. The three-pin female header will be a socket for connecting the wires to the triple-connector attached to the backside of the main board earlier (labeled “JP1”). When you connect it, make sure the wire colors are oriented correctly. Itʼs designed to be easily detachable, so you can connect it now, or wait until the following step. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/three_plates.jpg]]
 caption: Left to right: Rear plate,  Middle plate,  Front plate 
@@ -388,7 +392,7 @@ This step is a little tricky. We recommend doing a dry run ﬁrst before actuall
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/battery_location.jpg]]
 
-1. Place the partly assembled Nano face down, i.e. with the back side of the main board facing up. Orient it as shown so the triple connector is at the bottom. 
+1. Place the partly assembled Nano face down, i.e. with the back side of the main board facing up. Orient it as shown so the triple-connector is at the bottom. 
 2.Cut the thin protective plastic sheet to an appropriate size, and lay it on top of the main board to prevent the battery from accidentally getting punctured.
 3. Place a couple of strips of the double-sided foam tape on the battery as shown in the photo. Stick one side of the tape to the battery, but DO NOT peel the other side of the tape yet. Lay the battery on the main board with the wires extending to the left. 
 
@@ -401,7 +405,7 @@ This step is a little tricky. We recommend doing a dry run ﬁrst before actuall
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_wire_feedthrough.jpg]] 
 
-6. Thread the wires for the triple connector through the slot in the middle plate. Itʼs easier if you give the wires a couple of twists ﬁrst. Connect the 3-pin female header/socket to the triple connector on the back of the main board, as described in the “triple connector” step on p. 16: make sure itʼs oriented so the red wire connects to the positive pin, the black to the negative, and the green in the middle. 
+6. Thread the wires for the triple-connector through the slot in the middle plate. Itʼs easier if you give the wires a couple of twists ﬁrst. Connect the 3-pin female header/socket to the triple-connector on the back of the main board, as described in the “triple-connector” step on p. 16: make sure itʼs oriented so the red wire connects to the positive pin, the black to the negative, and the green in the middle. 
 7. Thread the battery cable down so it will be easy to connect to the battery port on the Fio. But DO NOT connect the battery yet! (The Nano power switch is down, off.)
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_plate_install.jpg]]
@@ -559,7 +563,7 @@ This completes the basic test. The following steps describe additional tests.
 
 #### Counter Function 
 
-To test the counter function with the sensor disconnected, use a knife blade or other small piece of metal to make a brief connection between the plus and middle pins on the triple connector. The blue COUNT LED should light, the speaker should click softly, and the display will show counts each time the pins are touched. 
+To test the counter function with the sensor disconnected, use a knife blade or other small piece of metal to make a brief connection between the plus and middle pins on the triple-connector. The blue COUNT LED should light, the speaker should click softly, and the display will show counts each time the pins are touched. 
 
 If the blue LED does not blink, it was probably installed with the polarity reversed. Another possibility is that the polarity of the diode (D1) is wrong. Check those, and if necessary remove and solder them again. 
  
