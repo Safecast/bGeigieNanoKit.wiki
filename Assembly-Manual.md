@@ -219,7 +219,7 @@ Although most of the headers and breakouts attach to the front of the main board
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_10_Image_0001.jpg]]
 
-Caption: iRover connector, a.k.a. “triple-connector”
+Caption: iRover connector, a.k.a. “triple-connector.”
 
 1. Solder a three-pin angled header to the bottom of the board, in the position labeled “JP1.” You must insert the three-pin connector from the underside of the main board, in the spot marked "JP1," and solder it from the upper side of the board. Note that this iRover connector must be attached before attaching the OpenLog, which fits right on the other side of the main board.
 
@@ -297,7 +297,6 @@ Caption: Three exposed pins must be insulated from the OpenLog.
 
 Caption: It may take two to three layers of foam tape to cover the exposed pins and secure the OpenLog. 
 
-
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_placement.jpg]]
 
 Caption: Placement of the OpenLog, in relation to the GPS breakout.
@@ -309,110 +308,116 @@ Caption: Placement of the OpenLog, in relation to the GPS breakout.
 
 OLED stands for Organic Light-Emitting Diode. 
 
-1. Solder the 8-pin female header to the holes on the main board at the top of the "LCD" spot (the leftmost one is marked DATA). 
-2. Insert the long pins of an 8-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
-3. Solder the 8-pin male header to the OLED board from the top. The display will be easily removable.  
+1. Solder the eight-pin female header to the holes on the main board at the top of the "LCD" spot (the leftmost one is marked DATA). 
+2. Insert the long pins of an eight-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
+3. Solder the eight-pin male header to the OLED board from the top. The display will be easily removable.  
   
-NOTE: If your kit came with a Monochrome 0.96" 128x64 OLED graphic display then please read the following: This display functions identically to the other one. However the spacing of the mounting holes is different. For this reason you should skip the step in the build instructions related to installing the M2x10 metal standoffs on the PCB near the display. If you put these standoffs on the display will not fit. Without them it works fine and they are not needed for normal function, it simply won’t be bolted to the PCB  
+NOTE: If your kit came with a Monochrome 0.96" 128x64 OLED graphic display, the spacing of the mounting holes will be different. For this reason, you should skip the step in the build instructions related to installing the M2x10 metal standoffs on the PCB near the display. Putting these standoffs on the display will cause it not to fit. While the display won’t be bolted to the PCB, it will function normally without them.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/lcd_header_placement.jpg]]
-caption: Placement of headers and standoffs for OLED 
+
+Caption: The placement of the headers and standoffs for the OLED. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/lcd_placement_back.jpg]]
-caption: Placement of OLED using nuts. 
+
+Caption: The placement of the OLED, using nuts. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/lcd_placement_top.jpg]]
-caption: Note nuts used as spacers under OLED. 
 
+Caption: Note that the nuts are used as spacers under the OLED. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/fully_assembled_top.jpg]]
 
-Completed main board, front view (OLED display removed to show components beneath it) 
+Caption: The completed main board, front view (with the OLED display removed to show the components beneath it). 
 
 
-Now is a good time to do a test power-up. See **“TEST RUN and DIAGNOSTICS”** section 
+You may want to do a [test power-up]((#test-run-and-diagnostics)) at this stage. 
 
 ***
 ***
 ## iRover
+
 The iRover is the controller board and HV (high voltage) supply for the pancake sensor. 
 
 ### Triple-Connector
 
 The triple-connector connects three wire leads from the iRover to the main board. 
 
-1. Cut three wires to about 8 cm length, and strip both ends to leave about 5mm exposed. Tin the ends with solder to make the next steps easier. A “third hand” will deﬁnitely make these steps easier! 
+1. Cut three wires to about 8cm length, and strip both ends to leave about 5mm exposed. Tin the ends with solder to make the next steps easier. (Asking for help from a “third hand” will make these steps easier.) 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_wiring.jpg]]
 
-2. Solder all three wires to the gold thin gold posts on the iRover. The wires may be different colors than shown in the photo; the important thing is to keep track of which one is connected to the positive post, which to the negative, and which to the middle. Make sure theyʼre attached in the conﬁguration shown in the picture. Itʼs easier if you bend the exposed end of the wire into a “U” shape and hook it around the post. 
+2. Solder all three wires to the thin gold posts on the iRover. The colors of the wires may be different than the ones shown in the photo; the important thing is to keep track of which one is connected to the positive post, which to the negative, and which to the middle. Make sure theyʼre attached in the conﬁguration shown in the picture. Bending the exposed end of the wire into a “U” shape and hooking it around the post will make the process easier. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_headers.jpg]]
 
-3. Cut a three-pin length of female header (there should be a 6-pin female header available for this at this point). Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.
+3. Cut a three-pin length of female header from a six-pin female header. Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/attaching_iRover.jpg]]
 
-4. The three-pin female header will be a socket for connecting the wires to the triple-connector attached to the backside of the main board earlier (labeled “JP1”). When you connect it, make sure the wire colors are oriented correctly. Itʼs designed to be easily detachable, so you can connect it now, or wait until the following step. 
+4. The three-pin female header will serve as a socket for connecting the wires to the triple-connector you attached to the back side of the main board earlier (labeled “JP1”). When you connect it, be sure to orient the wire colors correctly. 
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/three_plates.jpg]]
-caption: Left to right: Rear plate,  Middle plate,  Front plate 
-
-Both the battery and the iRover get attached to the middle acrylic plate (the one with an etched outline of the pancake sensor on it). You can do this in any order, but weʼll continue with mounting the iRover ﬁrst. 
-
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_positioning.jpg]]
-caption: Standoffs for iRover attached to middle plate 
-
-5. Remove the paper backing from the middle plate and orient it as shown in the photo. 
+5. Remove the paper backing from the middle acrylic plate and orient it as shown in the photo. 
 6. Attach two 5mm stainless steel standoffs to the two small holes near the bottom of the plate (not the corner holes!). Attach them with stainless steel screws inserted from the back of the plate. 
 
+[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/three_plates.jpg]]
+Caption: Left to right: Rear plate, middle plate, front plate.  
+
+[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_positioning.jpg]]
+Caption: The standoffs for the iRover attach to the middle acrylic plate.
+
+7. Position the iRover board on the standoffs and attach it with two nuts. Make sure the side of the iRover that has the label is facing up, and the thick red wire with the black connector is to the left. 
+
+* We find it works best to attach the stainless-steel standoffs to the middle plate by inserting the screw post through the plate and attaching a nut from the rear.  The iRover itself can be connected to the posts using the screws afterward.  This makes it easier to adjust its position slightly if desired. [Note that the current photo shows it differently, with the nuts on top.]
+
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_attachment.jpg]]
-caption: iRover installed in proper orientation. 
+Caption: A view of the iRover, as installed in the proper orientation. 
 
-7. Position the iRover board on the standoffs, and attach it with two nuts. Make sure the side of the iRover that has the label is facing up, and the thick red wire with the black connector is to the left. 
-* We find it works best to attach the stainless-steel standoffs to the middle plate by inserting the screwpost through the plate and attaching a nut from the rear.  The iRover itself can be connected to the posts using the screws afterward.  This makes it easier to adjust its position slightly if desired. [Note the current photo shows it differently, with the nuts on top, but we will update this photo soon.]
-
-8. Attach the front plate (the one with the SAFECAST logo, which covers the front side of the main board). Use plastic screws through the four holes in the corner to attach it to the black plastic standoffs. Use pliers to tighten all the standoffs. 
+8. Attach the front plate (the one with the SAFECAST logo, which covers the front side of the main board). Insert plastic screws through the four holes in the corner to attach it to the black plastic standoffs. Use pliers to tighten all of the standoffs. 
 ***
 ***
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/battery-compo01.jpg]]
 Caption: Most kits currently ship with the 1200 mAh battery shown in "A."  Older kits used a larger 2000 mAh battery shown in "B."
 
 ## Battery
-The battery is a Lithium Polymer (Li-Po, Li-Poly). Older kits shipped with a 2000mAh version (labeled "B" in the photo above), newer kits use a smaller 1200mAh one (labeled "A" in the photo). 
 
-Attention: the battery is encased in a mylar membrane. If punctured, the battery can be hazardous. Handle carefully!  
+The battery is lithium polymer (Li-Po, Li-Poly). Older kits shipped with a 2000mAh version (labeled "B" in the photo above), while newer kits use a smaller 1200mAh battery (labeled "A" in the photo). 
 
-The battery's red and black wires may be reinforced with electrical insulation tape to prevent them from falling off or being pulled out. (Some say DIY reattaching a loose wire to the battery is possible, but first see the cautions and potential hazards in the [product datasheet](https://www.sparkfun.com/products/8483). Charging the new battery full with the first use is recommended. The percentage of battery charge appears on the start screen, and a graphic indicator displays at the bottom right during use. (In addition, the PCB has a white 'reflective' pad that shows its charge, thus allowing you to check without having to turn on the unit.) 
+**Attention: the battery is encased in a mylar membrane. If punctured, the battery can be hazardous. Handle with care!** 
 
-The 2000mAh battery gives over 40 hours of continuous use and is rated for over 300 recharging cycles. Recharging is via a cable between the miniUSB port on the bottom of the Fio to a USB on a computer or a correctly rated miniUSB recharger (such as [https://www.sparkfun.com/products/10401](https://www.sparkfun.com/products/10401)).  
+The battery's red and black wires may be reinforced with electrical insulation tape to prevent them from falling off or being pulled out. 
 
-Caution: NEVER charge the Nano while the unit is ON. The Nano Power switch MUST be turned OFF before charging to avoid permanent damage to the charge circuit. (Do not connect a miniUSB cable from a power-ON USB source without first turning Power OFF on the Nano.) Replace a broken battery with the same rating. If larger batteries are used the Nano charge circuit may overheat. 
+1. Charge the new battery completely. 
 
-This step is a little tricky. We recommend doing a dry run ﬁrst before actually attaching the battery with foam tape. 
+    The percentage of battery charge appears on the start screen, and a graphic indicator displays at the bottom right during use. The PCB also has a white 'reflective' pad that displays its charge, which allows you to check the charge without turning the unit on. 
+
+    The 2000mAh battery gives over 40 hours of continuous use and is rated for over 300 recharging cycles. Recharging occurs through a cable that connects the mini-USB port on the bottom of the Fio and a USB on a computer (or a correctly rated mini-USB recharger).
+
+    Caution: NEVER charge the Nano while the unit is ON. The Nano Power switch MUST be turned OFF before charging to avoid permanent damage to the charge circuit. (Do not connect a mini-USB cable from a powered-on USB source without first turning the power OFF on the Nano.) Replace a broken battery with one that has the same rating. If larger batteries are used, the Nano charge circuit may overheat. 
+
+2.  Attach the battery with foam tape. (We recommend doing a dry run of these steps before completing them.) 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/battery_location.jpg]]
 
-1. Place the partly assembled Nano face down, i.e. with the back side of the main board facing up. Orient it as shown so the triple-connector is at the bottom. 
-2.Cut the thin protective plastic sheet to an appropriate size, and lay it on top of the main board to prevent the battery from accidentally getting punctured.
-3. Place a couple of strips of the double-sided foam tape on the battery as shown in the photo. Stick one side of the tape to the battery, but DO NOT peel the other side of the tape yet. Lay the battery on the main board with the wires extending to the left. 
+1. Place the partly-assembled Nano face-down (with the back side of the main board facing up). Orient it as shown, so that the triple-connector is at the bottom. 
+2. Cut the thin, protective plastic sheet to an appropriate size, and lay it on top of the main board to prevent the battery from accidental puncture.
+3. Place a few strips of the double-sided foam tape on the battery, as shown in the photo. Stick one side of the tape to the battery, but DO NOT peel the other side of the tape yet. Lay the battery on the main board, with the wires extending to the left. 
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_placement_over_battery.jpg]]
 
 4. Test-ﬁt the middle plate, using the black plastic corner standoffs for positioning. The iRover should be facing up. Make note of the position of the battery. 
-5. When youʼre sure the battery will be located properly, remove the middle plate, peel the foam tape, and carefully put the middle plate back in place sticking it to the battery. Make sure the thin plastic protective sheet is between the battery and the circuit board. Push on the plate gently to get the tape to stick. Remove the taped together plate and battery from over the circuit board and press them together firmly to make the tape connection secure. 
+5. When youʼre sure the battery will be positioned properly, remove the middle plate, peel the foam tape, and carefully put the middle plate back in place, sticking it to the battery. Make sure the thin, plastic protective sheet is between the battery and the circuit board. Push on the plate gently to get the tape to stick. Remove the plate and battery (which should be taped together) from over the circuit board, and press them together firmly to make the tape connection secure. 
 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_wire_feedthrough.jpg]] 
 
-6. Thread the wires for the triple-connector through the slot in the middle plate. Itʼs easier if you give the wires a couple of twists ﬁrst. Connect the 3-pin female header/socket to the triple-connector on the back of the main board, as described in the “triple-connector” step on p. 16: make sure itʼs oriented so the red wire connects to the positive pin, the black to the negative, and the green in the middle. 
-7. Thread the battery cable down so it will be easy to connect to the battery port on the Fio. But DO NOT connect the battery yet! (The Nano power switch is down, off.)
+6. Thread the wires for the triple-connector through the slot in the middle plate. Giving the wires a couple of twists ﬁrst will make this easier. Connect the three-pin female header/socket to the triple-connector on the back of the main board. Make sure to orient it so that the red wire connects to the positive pin, the black to the negative, and the green is in the middle. 
+7. Thread the battery cable down so it will be easy to connect it to the battery port on the Fio. But DO NOT connect the battery yet! (The Nano power switch is down, or off.)
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_plate_install.jpg]]
 
-8. Attach the remaining black plastic standoffs to the corners of the middle plate, and tighten them. 
+8. Attach the remaining black plastic standoffs to the corners of the middle plate and tighten them. 
 9. Position the rear plate on the standoffs, but donʼt attach it yet. It will be used to help position the pancake sensor in the following step.
 
 ***
@@ -421,55 +426,62 @@ This step is a little tricky. We recommend doing a dry run ﬁrst before actuall
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor_box.jpg]]
 
-The pancake sensor is very delicate. Keep it in the box until you're ready to install it. Take care to protect sensor membrane during the assembly process! Store it face down on a smooth surface or in the box between steps.
+The pancake sensor is very delicate. Keep it in the box until you're ready to install it. Take care to protect the sensor membrane during the assembly process! Store it face-down on a smooth surface or in the box between steps.
 
-Once it's been connected to the battery it also presents a slight electric shock risk (about 500 volts!), so be very careful about touching it, particularly at the iRover connection where the bare wire is soldered. And take care not to let the bare wire touch the silver metal connector. 
+Once you've connected the pancake sensor to the battery, it will also present a slight electric shock risk. Be very careful about touching it, particularly at the iRover connection where the bare wire is soldered. Also be careful not to let the bare wire touch the silver metal connector. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor.jpg]]
-This is how the sensor should look. 
+
+Caption: this is how the sensor should look. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/broken_sensor.jpg]]
-Wrecked sensor. The parts inside sure looks cool though! (Thatʼs the anode...) 
+
+Caption: A wrecked sensor. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor_placement.jpg]]
 
-* The sensor will also be attached to the middle place with double-sided foam tape. While the etched outline on the plate itself may be enough to help you position it accurately, we recommend that you do a test ﬁt using the opening in the rear plate as a guide. Attach a couple of pieces of foam tape either to the middle plate or to the bottom of the sensor, and drop the sensor into place. When youʼre sure you can do it accurately, peel the tape and drop it in place for real. Then remove the rear plate for the following steps. 
+* The sensor will also be attached to the middle place with double-sided foam tape. While the etched outline on the plate itself may be enough to help you position it accurately, we recommend that you do a test ﬁt using the opening in the rear plate as a guide. 
 
-It's a good idea to cover the exposed silver metal of the sensor post with shrink tubing, electrical tape, or something else that can act as an insulator, to help guard against electrical shock and shorts. [Photo to be added]
+1. Attach a couple of pieces of foam tape, either to the middle plate or to the bottom of the sensor, and drop the sensor into place. 
+2. When youʼre sure you can do it accurately, peel the tape and drop it in place. 
+3. Remove the rear plate in preparation for the next steps. 
+
+It's a good idea to cover the exposed silver metal of the sensor post with shrink tubing, electrical tape, or something else that can act as an insulator to help guard against electrical shock and shorts. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/attaching_sensor_to_iRover.jpg]]
 
 The sensor gets two connections to the iRover: the anode connection, which is the thick red wire with black connector, and the cathode connection, which is a thin, uninsulated silver wire. Unroll this carefully!
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/soldering_sensor_ground.jpg]]
-1. Carefully bend the silver wire around the thick post that comes out of the sensor, making sure it doesnʼt touch the bare metal surface. 
-2. Depending on the version included, the iRover may have one of three kinds of attachment points for the cathode: a small wire loop, a small hole, or a metal bump. The photo shows the cathode wire soldered to a bump-type connector. If your iRover has a hole-type anode connection, it's better to try to insert the wire through it from the bottom.  If it's pushed in from the top it might accidentally puncture the battery.
-2. Push the black connector onto the metal post. It should have a tight friction ﬁt. 
+
+1. Carefully bend the silver wire around the thick post that protrudes from the sensor, making sure that it doesnʼt touch the bare metal surface. 
+2. Depending on the version, the iRover may have one of three kinds of attachment points for the cathode: a small wire loop, a small hole, or a metal bump. The photo shows the cathode wire soldered to a bump-type connector. If your iRover has a hole-type anode connection, it's better to try to insert the wire through it from the bottom.  If it's pushed in from the top, it may accidentally puncture the battery.
+3. Push the black connector onto the metal post. It should have a tight friction ﬁt. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_plate_install.jpg]]
 
-3. Attach the rear plate, using four black plastic standoffs and nuts. 
+3. Attach the rear plate using four black plastic standoffs and nuts. 
 
-#### Sensor cover:  
+#### Sensor Cover:  
+
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg]]
 
-The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. If necessary, you can easily remove it later by using nail polish remover. 
+The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. If necessary, you can easily remove it later with nail polish remover. 
 
-Use clear nail polish or "nail top coat," without glitter or other anything like that in it. Only a thin coat is needed. You should apply it to the edge of the mesh because it's easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Let it dry for about 5 minutes. 
-
-NOTE:  Early versions of the bGeigie Nano included a clear plastic cover for the pancake sensor. These are no longer used.
+1. Apply a thin coat of clear nail polish or "nail top coat" to the edge of the mesh, which is easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Allow it to dry for about five minutes. 
 
 ***
 ***
 
 ## Plates and Screws
 
-1. Check all the plates, standoffs, screws, and nuts now to make sure everything is where it should be. It all disassembles fairly easily if you need to change something. 
+1. Check all of the plates, standoffs, screws, and nuts to make sure they're in the proper locations. You can disassemble the components fairly easily, if necessary. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/stackimage01.jpg]]
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/spacers_and_screws.jpg]]
-caption: The front plate should have clear plastic screws. 
+
+Caption: The front plate should have clear plastic screws. 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/spacers_and_nut.jpg]]
 
