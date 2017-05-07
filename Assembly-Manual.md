@@ -165,18 +165,6 @@ Double-check for correct placement against the diagram before you solder. If in 
 
     4a. Place the push button switch in the "Fn" spot (optional).  
 
-    5. Audio
-    While there are two audio items, you'll only install the Piezo buzzer in this step. 
-
-    5a. Place the Piezo buzzer in the large circular spot in the upper left quadrant of the main board. This component has two leads, and can go in any orientation.
-
-    * LATER and OPTIONAL (no longer included): Audio jack: This is actually for sending click data to an external device, such as an iPhone. If you have obtained one yourself, itʼs best to wait until the next step, *“Headers and Breakouts”* for this. 
-(This part can currently be ordered from Sparkfun as part # 11570 : TRRS 3.5mm Jack Breakout)
-https://www.sparkfun.com/products/11570
-
-***
-***
-
 After you've installed all of the small components, the main board should look like this: 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_07_Image_0001.jpg]]
