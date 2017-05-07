@@ -140,7 +140,7 @@ Double-check for correct placement against the diagram before you solder. If in 
     There are four switches. Some are labeled on the top panel, the PCB board, or on the component itself. (The labels will be more legible once you've built the Nano, the case is open, and the power is off.) 
 
     1. Dual DIP Switch (SW1) 
-        The dual DIP switch dims the alarm indicators (#1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”). 
+        The dual DIP switch dims the alarm indicators (i.e., turns the lights and sounds on or off; #1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”). 
 
         1a. Place the switch in the "SW1" spot. It has four pins. Position the switch with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The switch must be oriented correctly in order for it to work.
         2a. Solder the switch in place.
