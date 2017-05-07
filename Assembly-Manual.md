@@ -152,7 +152,7 @@ Double-check for correct placement against the diagram before you solder. If in 
 2b. Solder them all in place. 
 
     3. Shift Switch (S1) 
-        The shift switch   [Function: "0 power 1"] .
+        This is the power switch. 0 = "off," and 1 = "on."
 
         3a. Nip off the two pins on the aluminum case. 
         3b. Place the shift switch in spot "S1." The three leads go in the three center holes in the board; the two outer holes are unused. (You could try ﬁling the aluminum case pins down enough to ﬁt in these holes, but it's secure enough attached by just the three leads.)
