@@ -213,9 +213,8 @@ Hardware factors that may affect output include:
 **Common Issues**
 
 1. Wrong cable - A "null modem" cable that swaps wires internally may cause problems. The cable should be straight/passthrough.
-2. Cable not wired correctly - Either pin-wise or the short resistor the iPhone needs.
-3. Input voltage too high - Interferes with the audio route and the audio engine's watchdog timer.
-4. Mic-ground in the cable not shorted correctly - The app will report an audio route change to "Headphones" on the console. The audio route required for a line input cable is "Headset."
+2. Input voltage too high - Interferes with the audio route and the audio engine's watchdog timer.
+3. Mic-ground in the cable not shorted correctly - The app will report an audio route change to "Headphones" on the console. The audio route required for a line input cable is "Headset."
 
 >>Nick Dolezal is working hard on the new version of the Safecast app (which will allow on demand refreshing of the map data) decided to whip up these alternate visualizations of the Safecast data. These maps show the frequency of samples taken – NOT READINGS OF THOSE SAMPLES – just showing how often a specific place has been measured. In this example, a location (like Fukushima) that has been measured repeatedly would show hot. Thought this was a really interesting look at the work Safecast has done over the last 2+ years
 
