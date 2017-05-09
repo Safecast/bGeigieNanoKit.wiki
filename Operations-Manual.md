@@ -89,9 +89,16 @@ Use surface mode to detect surface contamination. Removing the Nano from its cas
 
 While in uSv/Bq mode, the display also shows the peak dose rate (in uSv/h), total accumulated dose (in uSv), and CPM. 
 
+The mode switch sets the bGeigie Nano into "Log Mode" (switch down "log cpm"). In Log Mode, the largest area of the display ("the big numbers") shows the count rate in CPM, and data will be written to the SD card.  In "Survey Mode" (switch up "Bq/m2 uSv/h"), the main part of the display will show the dose rate in microsieverts per hour.
+
 - To measure the uSv dose rate accurately, put the Nano in the case, hold it 1m above the ground, tilt it around 45 degrees, and then wait for approximately one minute for a stable reading.
 
 - To measure bQ accurately, take the Nano out of the case, keep it within 5cm to 1cm from the surface, and wait approximately one minute for a stable reading. Then, read the value on the second line in Bq/m2. The Nano will emit a speaker sound to aid in finding hotspots.
+
+- The dose rate is based on the assumptions that the Nano is in its case; it is about 1 meter (3ft) away from any object or surface; any gamma rays are of moderate energy (600~700KeV); and the unit has met the previous conditions for at least one minute.
+
+- Also in Survey Mode, the second line on the display ("the small numbers") will rotate through several other values. One of those will be Bq/m2. That is only a locally displayed interpretation of the data, and requires very different conditions to be correct: the Nano is _out_ of its case and held 1cm (~half inch) from a surface contaminated with radio cesium. This usage probably only works in Fukushima and Chernobyl.
+
 
 ### Limitations  
 
@@ -102,7 +109,7 @@ When averaging readings from two different Nanos, you should only compare long-t
 ### Alarm
 - A speaker "clicks" and a small blue LED “Count” blinks with each pulse from the Geiger tube. It can be dimmed by setting DIP switch #1 to "Off."
 - A small Red LED “Log/Alarm” flickers on pulse, and remains lit on alarm. It will only glow if the GPS is locked, the SD card is present, the battery has more than 10% charge left, the unit has been on for one minute, and the Geiger tube is providing a pulse. It can be dimmed by setting DIP switch #2 to "Off."
-- The Piezo buzzer has a known bug in which it gets quieter over time. We are investigating changing the drive frequency of the buzzer, which may help make the buzzer louder in general.
+- The Piezo buzzer may not loud enough for all users. There are solder pads available on the Nano main board for an optional audio-out connector that can be used to connect an amplifier or sound recorder to get louder clicks, if desired.
 
 
 ### Data Log
