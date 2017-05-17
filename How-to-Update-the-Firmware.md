@@ -1,7 +1,8 @@
 # Table of Contents
 
 1. [Introduction](#introduction)
-2. [Loading the Nano Firmware](#loading-the-nano-firmware)
+2. [Prerequisites](#prerequisites)
+3. [Loading the Nano Firmware](#loading-the-nano-firmware)
     1. [Mac OS X](#mac-os-x)
         1. [Build the Firmware From Scratch](#build-the-firmware-from-scratch)
         2. [Use a Prebuilt Image](#use-a-prebuilt-image)
@@ -9,26 +10,34 @@
     2. [Linux](#linux)
     3. [MS Windows 7](#ms-windows-7)
     4. [Next Steps](#next-steps)
-3. [Updating the Text Files on the SD Card](#updating-the-text-files-on-the-sd-card)
+4. [Updating the Text Files on the SD Card](#updating-the-text-files-on-the-sd-card)
     1. [Editing the Safecast Text File to Set Up the Wifi Connection](#editing-the-safecast-text-file-to-set-up-the-wifi-connection)
     2. [Other Files on the Micro-SD Card](#other-files-on-the-micro-sd-card)
-4. [About the Safecast API](#about-the-safecast-api)
+5. [About the Safecast API](#about-the-safecast-api)
 
 ## Introduction
 
-Firmware is software that’s embedded in a device or piece of hardware. Before using your device, you will need to load Nano firmware upgrades and fixes. You'll also need to configure the text files that come on your SD card.
+Firmware is software that’s embedded in a device or piece of hardware. Before using your device, you will need to load Nano firmware (with latest upgrades and fixes). You'll also need to configure the device by using the text files stored the SD card.
 
-**bGeigie Nano firmware loading (installation) requires:**
+NOTE: The Nano power switch **MUST be turned OFF** before connecting (the Fio board powers from the FTDI cable)!
+
+NOTE: If you have a BLEBee or other wireless module, it **MUST be removed** before reprogramming, since it shares TX/RX signals!
+
+## Prerequisites
+
+bGeigie Nano firmware loading (installation/re-flashing) requires:
+
 - An **FTDI breakout board 3.3V** (a small accessory tool), such as: 
-   - [[FTDI Friend + extras - v1.0|https://www.adafruit.com/products/284]] 
+   - [[FTDI Friend + extras - v1.0|https://www.adafruit.com/products/284]] and short-length miniUSB cable (standard type A-to-miniB)
    - [[GearMo USB to 3.3v TTL Header like FTDI TTL-232R-3V3 with Windows 10 Support|https://www.amazon.com/GearMo%C2%AE-3-3v-Header-like-TTL-232R-3V3/dp/B004LBXO2A]]
-- A short-length **USB-to-miniUSB cable**
-- The Nano power switch to be turned **OFF** before connecting (powers up from the FTDI breakout connection to computer's USB)
 - **FTDI and AVR drivers** and the current version of the **Nano firmware**, which is the .hex file in the [[bGeigieNanoKit repository|https://github.com/Safecast/bGeigieNanoKit]]. The Mac uploader app automatically retrieves all software, and the MS-Win XLoader includes AVR.
+
 
 ## Loading the Nano Firmware
 
 ### Mac OS X
+
+There are three alternative ways, please choose one that works for you.
 
 #### Build the Firmware From Scratch
 
@@ -40,10 +49,7 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
          export ARDUINODIR=$HOME/arduino-1.0.4/
          export BOARD=fio
 
-5. Restart a new Terminal window
-
-**Build and Upload the bGeigieNano Software**
-
+5. Start a new Terminal window
 6. Download the [latest software](https://github.com/Safecast/bGeigieNanoKit/archive/master.zip)
 7. Build and upload the software:
 
@@ -51,25 +57,22 @@ Firmware is software that’s embedded in a device or piece of hardware. Before 
          make
          make upload
 
-*To learn how to compile source code, see [Lady Ada's AVR Tutorial](http://www.ladyada.net/learn/avr/setup-mac.html).*
+NOTE: To learn how to compile source code in general, see [Lady Ada's AVR Tutorial](http://www.ladyada.net/learn/avr/setup-mac.html).
 
 #### Use a Prebuilt Image
 
 1. Install the [latest FTDI serial driver](http://www.ftdichip.com/Drivers/VCP/MacOSX/FTDIUSBSerialDriver_v2_2_17.dmg)
 2. Install [CrossPack for AVR Development](http://www.obdev.at/products/crosspack/index.html) (which contains AVRDUDE command and AVR cross-compiler)
-3. Upload the bGeigieNano Software
+3. Upload the Nano firmware (type the commands in a Terminal window):
+**NOTE:** If you have more than one FTDI board, or some other USB gadgets, please disconnect anything but the FTDI/Nano.
 
-    a. To find which USB device the Arduino is connected on, type the following in Terminal:
-
-         ls /dev/tty.usbserial*
-
-    b. To download the latest firmware for Arduino Fio, type:
+    a. Download the latest firmware in HEX format (to be written on the Fio board):
 
          wget https://github.com/Safecast/bGeigieNanoKit/raw/master/bGeigieNano.hex
 
-    c. To upload the firmware to the Arduino Fio, type:
+    b. Upload the firmware:
 
-         /usr/local/bin/avrdude -DV -p atmega328p -P /dev/tty.usbserial-A700eYeV -c arduino -b 57600 -U flash:w:bGeigieNano.hex:i
+         /usr/local/bin/avrdude -DV -p atmega328p -P /dev/tty.usb* -c arduino -b 57600 -U flash:w:bGeigieNano.hex:i
 
 
 #### Use the Uploader App
@@ -90,7 +93,14 @@ Download the Uploader app from the [bGeigie repository on GitHub](https://github
 
 ----
 ### Linux
-*Although Linux users may not need a guide to load Nano firmware, ftdichip.com has [[ftdi driver installation guides|http://www.ftdichip.com/Support/Documents/InstallGuides.htm]], including for [[Linux|http://www.ftdichip.com/Support/Documents/AppNotes/AN_220_FTDI_Drivers_Installation_Guide_for_Linux%20.pdf]].*
+
+Most probably your distribution includes the FTDI kernel drivers, check your kernel log:
+1. In a terminal, change/login as root and issue `dmesg -c` command
+2. Connect the FTDI cable
+3. Repeat step 1. If you see any messages about FTDI you are probably fine.
+4. If there are no new messages or you see errors, consult your distribution help/manual or have a look at the [[ftdi driver installation guides|http://www.ftdichip.com/Support/Documents/InstallGuides.htm]], including for [[Linux|http://www.ftdichip.com/Support/Documents/AppNotes/AN_220_FTDI_Drivers_Installation_Guide_for_Linux%20.pdf]].
+
+To flash the firmware, consult [Use a Prebuilt Image](#use-a-prebuilt-image) for Mac OS X. 
 
 ---- 
 ### MS Windows 7
@@ -104,13 +114,15 @@ Notes:
 
 - Leave the Nano power switch OFF when connecting the USB to the PC.
 
+- Make sure you have disconnected any additional modules (such as BLEBee) before programming.
+
 - If you have the kind of FTDI cable that places the LED at the USB end, you will see a light flashing when there's power, and also during uploads. 
 
 - Restart after the drivers load automatically on Windows 7 Pro after first connecting the FTDI cable and the Nano.  You may not need the drivers from the mini-CD that came with cable.
 
 - The [hex file](https://github.com/Safecast/bGeigieNanoKit/blob/master/bGeigieNano.hex) contains the firmware. The Xloader uses a copy of that file on your drive. Click the RAW button to see the text in the file only. With Notebook or a plain ASCII text editor, copy all of the text into a new text file on your drive, and give it the file extension “.hex”.  It's best to save the hex file in the same XLoader folder.
 
-- The Arduino Fio uses ATmega328, according to this [[Arduino list|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].
+- The Arduino Fio uses ATmega328 microcontroller: [[Arduino list|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].
 
 - If you need more help, try reviewing [[Arduino's guides and help documentation|http://arduino.cc/]]. 
 
