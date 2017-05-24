@@ -629,4 +629,4 @@ Schematics are available in Eagle format in the [[Safecast GitHub repository|htt
 
 P.S. - How long did your build take? Click on the photo for Peter Blakely's time-lapse video, ["bGeigie Nano assembly in 2 min"](http://vimeo.com/62926075). 
 
-On some of the V1.1r4a boards (February 2017) a route is missing from the blue LED to R7. Please use the "leg" from R7 to connect to the LED. See
+On some of the V1.1r4a boards (February 2017) a route is missing from the blue LED to R7. Please use the "leg" from R7 to connect to the LED. See [https://github.com/Safecast/bGeigieNanoKit/blob/master/hardware/bGeigieNanoKit/S2660001.JPG](https://github.com/Safecast/bGeigieNanoKit/blob/master/hardware/bGeigieNanoKit/S2660001.JPG) 
