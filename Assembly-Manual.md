@@ -319,7 +319,7 @@ Caption: Note that the nuts are used as spacers under the OLED.
 Caption: The completed main board, front view (with the OLED display removed to show the components beneath it). 
 
 
-You may want to do a [test power-up]((#test-run-and-diagnostics)) at this stage. 
+You may want to do a [test power-up](#test-run-and-diagnostics) at this stage. 
 
 ***
 ***
