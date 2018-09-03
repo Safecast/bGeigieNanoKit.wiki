@@ -17,27 +17,30 @@ F4. [Sort and Check Parts](#sort-and-check-parts)
         1.1.1. [Resistors](#resistors)
         1.1.2. [Other small components] (#other-small-components)
         1.1.3  [iRover Connector (aka Triple Connector)] (#irover-connector)
-1.2 Daughter boards
+1.2 Daughter boards (#daughter-boards)
 		1.2.1 [Open Log] (#open-log)
 		1.2.2 [Arduino FIO](#arduino-fio)
 		1.2.3 [GPS module](#gps-module)
 		1.2.4 [Display module](#display-module)
+1.3 [Power On Test](#power-on-test)
+	
+1.4 [Front Plate](#front-plate)
+
+1.5 [Battery](#battery)
+
+2 [MIDDLE PLATE]
+	2.1 [iRover](#irover)
+
+	2.2 [Sensor](#sensor)
+
+	2.3 [Function Test](#function-test)
+
+	2.4 [Bottom Plate](#bottom-plate)
 
 
-[Headers and Breakouts](#headers-and-breakouts)
-            1. [Headers and Breakouts: Back](#headers-and-breakouts-back-side)
-            2. [Headers and Breakouts: Front](#headers-and-breakouts-front-side)
-4. [iRover](#irover)
-    1. [Triple-Connector](#triple-connector)
-7. [Battery](#battery)
-8. [Pancake Sensor](#pancake-sensor)
-9. [Plates and Screws](#plates-and-screws)
-10. [Pelican Case](#pelican-case)
-11. [Test Run and Diagnostics](#test-run-and-diagnostics)
-    1. [Counter Function](#counter-function)
-    2. [SD Card](#sd-card)
-    3. [GPS Lock](#gps-lock)
-    4. [Battery](#battery)
+
+3. [Pelican Case](#pelican-case)
+
 12. [Mounting](#mounting)
 13. [Notes](#notes)
 
