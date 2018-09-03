@@ -1,18 +1,30 @@
-##  bGeigie Nano Kit Assembly Instructions, Version 6b (revised April 2017)
+##  bGeigie Nano Assembly Manual v.7.0 (revised August 2018)
+For main board version 1.1r5a
+# THIS PAGE IS CURRENTLY BEING UPDATED AND EDITED
 
-![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side.jpg)
+![](https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/064-NanoUpright1000px.jpg)
 
 # Table of Contents
+F: FRONT MATERIAL (#front-material)
+F1. [Introduction](#introduction)  
+F2. [Changes since last version] (#changes-since-last-version)
+F2. [Before You Start](#before-you-start)
+    F3.1. [Warnings](#warnings)
+    F3.2. [Tools You'll Need](#tools-youll-need)  
+F4. [Sort and Check Parts](#sort-and-check-parts)  
+1. [Main Board (PCB)](#main-board-pcb)
+    1.1. [Small Components](#small-components)
+        1.1.1. [Resistors](#resistors)
+        1.1.2. [Other small components] (#other-small-components)
+        1.1.3  [iRover Connector (aka Triple Connector)] (#irover-connector)
+1.2 Daughter boards
+		1.2.1 [Open Log] (#open-log)
+		1.2.2 [Arduino FIO](#arduino-fio)
+		1.2.3 [GPS module](#gps-module)
+		1.2.4 [Display module](#display-module)
 
-1. [Introduction](#introduction)  
-2. [Before You Start](#before-you-start)
-    1. [Warnings](#warnings)
-    2. [Tools You'll Need](#tools-youll-need)  
-    3. [Sort and Check Parts](#sort-and-check-parts)  
-3. [Main Board (PCB)](#main-board-pcb)
-    1. [Small Components](#small-components)
-        1. [Resistors](#resistors)
-        2. [Headers and Breakouts](#headers-and-breakouts)
+
+[Headers and Breakouts](#headers-and-breakouts)
             1. [Headers and Breakouts: Back](#headers-and-breakouts-back-side)
             2. [Headers and Breakouts: Front](#headers-and-breakouts-front-side)
 4. [iRover](#irover)
