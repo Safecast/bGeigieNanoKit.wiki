@@ -6,29 +6,36 @@ For main board version 1.1r5a
 
 # Table of Contents
 F: FRONT MATERIAL (#front-material)
+
 F1. [Introduction](#introduction)  
+
 F2. [Changes since last version] (#changes-since-last-version)
-F2. [Before You Start](#before-you-start)
+
+F3. [Before You Start](#before-you-start)
     F3.1. [Warnings](#warnings)
     F3.2. [Tools You'll Need](#tools-youll-need)  
+
 F4. [Sort and Check Parts](#sort-and-check-parts)  
+
 1. [Main Board (PCB)](#main-board-pcb)
     1.1. [Small Components](#small-components)
         1.1.1. [Resistors](#resistors)
         1.1.2. [Other small components] (#other-small-components)
         1.1.3  [iRover Connector (aka Triple Connector)] (#irover-connector)
-1.2 Daughter boards (#daughter-boards)
+
+    1.2 Daughter boards (#daughter-boards)
 		1.2.1 [Open Log] (#open-log)
 		1.2.2 [Arduino FIO](#arduino-fio)
 		1.2.3 [GPS module](#gps-module)
 		1.2.4 [Display module](#display-module)
-1.3 [Power On Test](#power-on-test)
+    1.3 [Power On Test](#power-on-test)
 	
-1.4 [Front Plate](#front-plate)
+    1.4 [Front Plate](#front-plate)
 
-1.5 [Battery](#battery)
+    1.5 [Battery](#battery)
 
 2 [MIDDLE PLATE]
+
 	2.1 [iRover](#irover)
 
 	2.2 [Sensor](#sensor)
@@ -45,16 +52,25 @@ F4. [Sort and Check Parts](#sort-and-check-parts)
 13. [Notes](#notes)
 
 
-## Introduction
+## F1 Introduction
 
-This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](http://blog.safecast.org/bgeigie-nano/). We're happy to be able to deliver this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by Safecast volunteers. 
+This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](http://blog.safecast.org/bgeigie-nano/). We're happy to be able to provide this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by hundreds Safecast volunteers and has revolutionized citizen-science-based radiation surveys. 
 
 The kit is an excellent tool for DIY learning. Assembly can take as little as 3-4 hours, depending on your level of skill and experience with electronics. Beginners should allot approximately eight hours.  
+
+For Nano Support: catch-all landing page [[http://nano.safecast.org/]]; these community-edited [[nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]]; the links on the home page of Safecast website http://blog.safecast.org/;  the [[Safecast Devices Discussions and Support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. Contact info@safecast.org. 
 
 You can purchase a bGeigie nano kit at [kithub.cc](https://shop.kithub.cc/products/safecast-bgeigie-nano).
 
 -----
+## F2 Changes since last version
+This version of the manual reflects changes appropriate for Nano main board version 1.1r5a. The version number of the board is printed on the reverse side. 
 
+![]
+(https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/000-MainBoardReverse1000px.jpg)
+Caption: Main Board (PCB) reverse side with board version number highlighted.
+
+Overall, the assembly process is very similar previous versions, but the order of some assembly steps has been changed based on experience teaching the build. In addition, attention is called to components which may be slightly different than those in the original bGeigie nano kit.
 
 ![](https://raw.github.com/safecast/bGeigieNanoKit/0fe74739db57eaff2645784c28dcb78e88a4b2f0/nano%20manual%20named%20pics/Pieter_frustrated.jpg)
 
