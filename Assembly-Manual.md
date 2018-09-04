@@ -51,6 +51,8 @@ F4. [Sort and Check Parts](#sort-and-check-parts)
 12. [Mounting](#mounting)
 13. [Notes](#notes)
 
+----- 
+### F: FRONT MATERIAL
 
 ## F1 Introduction
 
@@ -66,8 +68,8 @@ You can purchase a bGeigie nano kit at [kithub.cc](https://shop.kithub.cc/produc
 ## F2 Changes since last version
 This version of the manual reflects changes appropriate for Nano main board version 1.1r5a. The version number of the board is printed on the reverse side. 
 
-![]
-(https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/000-MainBoardReverse1000px.jpg)
+![](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/000-MainBoardReverse1000px.jpg)
+
 Caption: Main Board (PCB) reverse side with board version number highlighted.
 
 Overall, the assembly process is very similar previous versions, but the order of some assembly steps has been changed based on experience teaching the build. In addition, attention is called to components which may be slightly different than those in the original bGeigie nano kit.
@@ -78,452 +80,608 @@ Overall, the assembly process is very similar previous versions, but the order o
 ## Before You Start: 
 Note that the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured. Should this occur, it will damage the tube irreparably. We recommend that you leave the pancake sensor in the box until you're ready to attach it. 
 
+IMPORTANT: Some bGeigie Nano kits are provided with a protective mesh screen already attached. Check the sensor in your kit now before you begin building. If the protective mesh screen has not yet been attached, please complete section 2.2.1 Sensor Screen Attachment below before continuing.
+
 As with any project, take the time to prepare by gathering the necessary tools, clearing space, reading the manual, and turning off distractions before you start. 
 
-### WARNINGS: 
+## F3.1. Warnings 
 - The temperature of the soldering iron should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). 
 - Smoke from solder is dangerous for your health, so work in a well-ventilated area. 
 - Wear safety glasses when cutting off leads. 
 - Do not puncture the Li-Po battery. 
 - Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
  
-### Tools You'll Need 
+## Tools You'll Need 
 * Soldering iron or gun
 * Solder (60/40)
 * Screwdriver (small Phillips-head/plus)
 * Needle-nosed pliers
 * Nippers (for cutting component leads)
-* Double-sided foam tape 
-* Clear acrylic nail polish (aka "nail top coat," without glitter)
-* 3.3V FTDI cable (e.g. TTL-232R-3V3)
+
+The following may be necessary in addition:
+*Clear acrylic nail polish (aka "nail top coat," without glitter) — To use as adhesive for attaching the protective screen to the sensor if necessary (see step  2.2.1 Sensor Screen)
 
 ___
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/assembly.jpg]]
 
-### Sort and Check Parts 
+## F4 Sort and Check Parts 
 
 The parts come in several smaller bags. 
 
-1. Identify, count, and check the parts against the "kitting parts list," which should be included in the kit package. 
-2. You can also check them against the three placement diagrams in this manual, relevant photos, and the [[Parts List wiki page|https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List]].  
-3. If parts are missing or damaged, please contact us at [info@safecast.org](mailto:info@safecast.org).
+— Identify, count, and check the parts against the Parts List wiki page.[ https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List] 
+— You can also check them against the placement diagrams in this manual and relevant photos.
+— If parts are missing or damaged, please contact us at info@safecast.org.[link]
+— Carefully open the sensor box and check to see if the protective screen is attached. If not, go to 2.2.1 Sensor Screen.
 
 ***
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_03_Image_0002.jpg]]
 
-## Main Board (PCB)
+### 1 Main Board (PCB)
 Nearly all of the components attach to the main board (PCB). Consult the Large Parts, Small Parts, and Back Parts placement diagrams below for help with placing parts.
 
 While we suggest starting with the components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all of the components first and then solder them, while others prefer to place and solder one component at a time.
 
-1. Because dirt and oils can inhibit the solder bonds, we recommend wiping both sides of the PCB with isopropyl alcohol first, using a lint-free cloth. Handle the PCB by the edges whenever possible, and avoid touching the surfaces of the board with your fingers.
-
-2. Start by attaching four black plastic standoffs to the main board. Insert them into the holes in the corners. 
-3. At each corner, insert a 10mm standoff from the upper face of the board. 
-4. Attach the corresponding 8mm standoff to each 10mm standoff from the bottom.
+Start by attaching four black plastic standoffs to the main board. Insert them into the holes in the corners. 
+1. At each corner, insert a 10mm standoff from the upper face of the board. 
+2. Attach the corresponding 8mm standoff to each 10mm standoff from the bottom.
 
 ***
 ***
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]]
 
-### Small Components 
-All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out.
+## 1.1 Small Components 
+All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out. All leads must be close trimmed so that they project less than 1mm from the surface of the main board.
 
-#### Resistors
+[image  <IMG_2193 003-BentLeads.JPG>]
+Caption: Component leads bent for ease of soldering
 
-The kit contains 11 resistors (of six types), as listed in the Small Parts Placement Guide.  
+[image < IMG_2195 004 nipped leads>  add highlight]
+Caption: Component leads properly nipped to less than 1mm height. 
+
+####POLARITY NOTE: 
+What is polarity and why should you care? Several types of electronic components are designed to work with the current ﬂowing in one direction only, while others can work either way. Putting a component that has polarity in the wrong way will usually just prevent the device from working properly, but in some circumstances it could fry a few things as well. So make sure your components are oriented correctly! 
+
+#### 1.1.1 Resistors
+
+TThe kit contains 11 resistors (of six values, numbered R1-R10, R12), as listed in the Small Parts Placement Guide. Resistors have no polarity so either side can go in either orientation.
 
 Pay close attention to the color ID stripes as listed on the placement guide. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe).
 
-Double-check for correct placement against the diagram before you solder. If in doubt, measure the resistors with an ohm meter. Ask for help if you need it. 
+Double-check for correct placement against the diagram before you solder. If in doubt, the resistors can be measured with an ohm meter. Ask for help if you need it.
+
+[Image: <IMG_2199 008-PCB-ResistorsIn.JPG>]
+Caption: Main Board (PCB) with all resistors installed
+
+## 1.1.2 Other small components
+[image: <006-SmallComponents01.jpg>]
+Caption: Small components: diode, capacitors, LEDs, transistor
+1.1.2a Diode (D1)
+The diode has polarity, so be careful to orient it correctly. The black stripe on one end of the small orange glass part should align with the small white stripe on the component's outline on the board.
+
+## 1.1.2b Capacitors (C1- C3)
+While the capacitors in the photo are blue, the ones in your kit may be another color. They have two leads. These capacitors have no polarity and can be inserted in either orientation. Avoid bending the leads too far outward, which can split the capacitors in two.
+
+## 1.1.2c LEDs ("COUNT"; "LOG/ALARM")
+There are two LEDs, one blue (for "COUNT") and one red (for "LOG/ALARM"). The "case" or “bulb” of  LEDs may be colored or may be clear. As of this writing most Nano kits are supplied with clear LEDs, with the red one marked in red with a marker pen. You can also try powering the LEDs up with a 3V battery to check.
+
+[Image: <IMG_2218 010-LED-RedBlue.jpg>]
+Caption: The LED on the right is red, the one on the left is blue. The LEDs included in your kit may be slightly different so check them before installing.
+
+LEDs have polarity and must be oriented the proper way. One lead is longer than the other. This longer lead is the positive (+) lead, which goes in the hole marked "+" on the board. The side of the plastic case that's ﬂattened is the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake.
+
+— Place the blue LED in the "COUNT" spot 
+— Place the red LED in the "LOG/ALARM" spot
+
+[Image: <IMG_2223 011-LEDsInstalled.JPG>  add highlight]
+Caption: LEDs properly installed
+
+## 1.1.2d Transistor (T1)
+
+Place the transistor in the "T1" spot. It has three leads, which may need to be spread slightly in order to  ﬁt. Mount the transistor so that its shape matches the corresponding “D” shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram.
+
+[image: <IMG_2258 013-TransistorInstalled.jpg>  add highlight]
+Caption: Proper orientation for the transistor
+
+## 1.1.3 Switches
+
+[005-SmallComponents02b.jpg]
+
+There are four switches.
+
+## 1.1.3a Dual DIP Switch (SW1) 
+The dual DIP switch dims the alarm indicators (i.e., turns the lights and sounds on or off; #1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”). [edit this?]
+
+— Place the switch in the "SW1" spot. It has four pins. Position the switch with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The switch must be oriented correctly in order for it to work. 
+— Solder the switch in place.
+
+## 1.1.3b Toggle Switch (S3)
+The toggle switch alternates between bGeigie and xGeigie modes. The mode is indicated on the transparent top plate, with positions for "bq/m^2 uS/h" and "log cpm".
+
+— Place the toggle switch above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with two pins. 
+— Solder them all in place.
+
+## 1.1.3c Power Switch (S1) 
+This is the power switch. 0 = "off," and 1 = "on."
+
+— Place the power switch in spot "S1." The three leads go in the three center holes in the board, the thick mounting pins go in the outer holes.
+— Solder them all in place.
+
+## 1.1.3d Push Button Switch (Fn)
+The function of the push button switch is user assignable, optional, and not currently implemented. If you would like, you can write code to give it a custom function.
+
+NOTE: The push button switch provided with your kit may be one of several different types. Some have four leads, others have two. Switches that have four legs can easily fit in a vertical orientation (switch facing up). With switches that have two long leads, it's helpful to bend the switch over for clearance, inserted into the two holes away from the board edge. Those that have two short leads also should be inserted into the two holes away from the board edge. 
+
+[image: <IMG_2204 007-PushSwitches.jpg>]
+Caption: Your kit may include one of these three types of push button switches, or another type.
+
+[image: <IMG_2211 009-2pinPushSwitch.JPG>  add highlight] 
+Caption: Proper orientation of a two-pin push button switch
+
+— Place the push button switch in the "Fn" spot and solder in place.
+
+## 1.1.4 Piezo Buzzer
+The buzzer goes in the large circular spot in the upper left quadrant of the main board, and has two leads. It can go in any orientation. There are extra holes in the board to accommodate buzzers of different sizes. The buzzer should fit flat.
+— Insert the leads of the buzzer in the appropriately sized holes and solder in place.
+
+[image: <IMG_2248 012-BuzzerHoles.jpg>  Add highlight]
+	Caption: Mounting holes for piezo buzzer.
+		
+[image: <IMG_2241 014-BuzzerHolder.jpg>]
+Caption: The piezo buzzer may be attached to a cardboard holder. It’s easiest to just snip it off close to the cardboard.
+
+## 1.1.5 iRover Connector 
+
+The iRover connector is installed on the rear side of the main board. It connects a three-wire lead from the iRover (the sensor controller and high voltage supply board) to the main board. The kit comes with a 10-pin length, angled male header; cut a 3-pin length from this to use as the iRover connector (more info about the headers that are provided can be found in section 1.2 Daughter Boards below).
+[add photo of cutting 3pin length]
+
+Temporarily attach the plug of the three-wire lead to a 3-pin angled header. This will help maintain the proper angle of the header and make it easier to handle. The three-pin angled header must be inserted from the rear side of the main board in the position labeled with a diagram and “+p-” and can be soldered from either side of the board. It might be easier to solder it in place on the rear side first, before flipping the board over, for ease of handling. Note that the iRover connector must be attached before attaching the OpenLog, which fits near it on the front side of the main board.
+
+[image: < IMG_2190 015-TripleConnectorHoles.jpg>]
+Caption: The iRover Connector is installed on the back of the board in the position indicated by this diagram.
+
+[image: <IMG_2280 016-TripleConnectorWithLead.jpg>]
+Caption: The three-wire lead temporarily attached to a 3-pin angled header for ease of positioning.
+
+[image: <IMG_2282 017 TripleConnectorInPlace.jpg>]
+Caption: The iRover Connector in place.
+
+[image: <IMG_2284 018-TripleConnectorSolder01.jpg>]
+Caption: Solder joints for the iRover Connector for ease of handling
+
+[image: <IMG_2288 019-TripleConnectorSolder02.jpg>]
+Caption: Proper solder joints for the iRover Connector.
 
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_1.jpg]]
+After you've installed all of the small components, the top of the main board should look like this:
 
+[image: <IMG_2290 020-SmallComponentsIn.jpg>]  
+Caption:  Front side view of Main Board (PCB) with all small components installed.
 
-1. Diode (D1)
-    
-    Be careful to orient this resistor correctly, in accordance with its polarity. The black stripe on one end of the small orange glass part should align with the small white stripe on the component's outline on the board. 
+***
+***
 
-2. Capacitors (C1- C3)
-    
-    While the capacitors in the photo are blue, the ones in your kit may be another color. They have two leads. These capacitors have no polarity and can be inserted either way. Avoid bending the leads too far outward, which can split the capacitors in two. 
+#### 1.2 Daughter Boards
 
-3. LEDs ("COUNT"; "LOG/ALARM")
-    
-    There are two LEDs, one blue (for "COUNT") and one red (for "LOG/ALARM"). In the photo, the "case" or "package" of the blue LED is blue, while the one for the red LED is clear. However, both may be clear in your kit, with the color indicated by marker pen. You can also try powering the LEDs up with a 3V battery to check.
+## Overview:
+[image: daughter board/header placement guide] 
+Caption: Placement guide for daughter boards and headers.
 
-    LEDs have polarity and must be oriented the proper way. One lead is longer than the other. The longer lead is the positive (+) lead. It goes in the hole marked "+" on the board. The side of the plastic case that's ﬂattened is the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake. 
+The bGeigie Nano uses several daughter boards (sometimes called “breakouts” or “shields”), including  the OpenLog memory unit, the Arduino FIO processor, the GPS module, and the OLED display. These are attached to the main board with headers, which are long black plastic components with metal pins or legs. Headers are provided in three types (male straight, male angled, and female straight) and several lengths. Most of them need to be cut to the needed length. In many cases they can be easily snapped to the right length, but in some cases a cutting tool such as a knife or nippers may be needed. 
 
-    3a. Place the blue LED in the "COUNT" spot
-    3b. Place the red LED in the "LOG/ALARM" spot
+Although it is not crucial that the daughter boards be installed in the sequence we describe here, we have found that our method, which begins with those which stand closest to the main board and ends with those highest from it, makes it a bit easier to handle at each stage. The headers for the daughter boards are all mounted from the front side of the main board. They have a “long pin” side and a “short pin” side, and in most cases this orientation is very important. In our method, the long pins of the headers always go into the holes in the board and the short ones project above and are soldered to the breakouts. Please pay close attention to the instructions for each component. To visualize the fit of the parts, study the relevant photos and diagrams and the parts. We have designed the bGeigie Nano and its assembly method so that in most cases the daughter board itself acts as a placement aid. We've found it easier to assemble each daughter board and its headers to the main board first and then solder them. 
 
-4. Transistor (T1)
-    
-    Place the transistor in the "T1" spot. It has three leads, which you may need to spread slightly in order to make them ﬁt. Mount the transistor so that its shape matches the corresponding shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram. 
+It’s easy to mistakenly cut headers to the wrong length, so be careful when cutting them. While it’s possible to cut them all beforehand, we’ve found that it’s less confusing if they’re cut as needed. 
+
+The following headers should be found in the kit: [CHECK!!]
+
+* One 40-pin (or “leg”) length, straight, male header. 
+
+* One 19-pin length, male header. 
+
+* One 10-pin length, angled, male header.
+
+* One 8-pin length, female header: Used uncut for mounting the OLED display.
+++++++++		
+
+## 1.2.1 OpenLog
+
+(This writes the data to a micro-SD card) 
+
+* Foam tape is used between the OpenLog and the main board to help secure it and to prevent the microSD card from accidentally being inserted into the space between the logger and the main board. Cut a 5mm x 8mm piece of foam tape and attach it to the metal housing on the underside of the OpenLog.
+
+* Insert a 6-pin length of male header into the 6 holes at the top of the "OPEN LOG" spot on the main board, long pins facing down. Do not solder it yet.
+
+* Peel the backing from the foam tape, align the OpenLog carefully with the header pins, and press it into position. 
+
+* Solder the 6 pins of the header to the OpenLog from above and to the main board from the rear.
+
+[Image: <IMG_2295 021-OpenLogSpot.jpg>
+Caption: OpenLog location
+
+[Image: <IMG_2298 022-OpenLog.jpg>
+Caption: OpenLog component
+
+[Image: <IMG_2307 023-OpenLogTape.jpg>
+Caption: Underside of open log with foam tape attached to metal housing.
+
+[Image: <IMG_2313 024-OpenLogHeaderIn.jpg>
+Caption: 6-pin header inserted long-pins down into main board.
+
+[Image: < IMG_2318 025-OpenLogSoldered.jpg>
+Caption: Header soldered to OpenLog.
+++++++++		
+
+## 1.2.2 Arduino FIO
+
+The Arduino Fio is a microcontroller board based on the Atmel AVR ATmega328P microcontroller. This is the programmable brain of the Nano. (Fio is the name of this version of Arduino board. FIO also stands for Funnel Input/Output. For background, see the [[Fio home page|http://arduino.cc/en/Main/ArduinoBoardFio]] on the [[arduino.cc website|http://arduino.cc/]]; also see the [[Sparkfun page|https://www.sparkfun.com/products/10116]] and [[wikipedia table of Arduinos|http://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems]].) 
+
+[Image: < IMG_2334 026-FIOwAngledHeader.jpg>
+Caption: The Arduino FIO module showing the 7-pin angled header. 
  
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_2.jpg]]
+NOTE: The FIO has a small switch on the underside which should be turned OFF before installing it! 
 
-5. Switches
-    
-    There are four switches. Some are labeled on the top panel, the PCB board, or on the component itself. (The labels will be more legible once you've built the Nano, the case is open, and the power is off.) 
+*  A 6-pin length of angled male header goes on the Fio itself, in the row of holes beginning with GNDBLK and ending with DTR GRN. It is inserted from the top in the orientation shown (short pins go into the FIO board) and soldered on the bottom (see photo). This is used to connect the Fio to a computer for programming, such as firmware updates, when necessary. 
 
-    1. Dual DIP Switch (SW1) 
-        The dual DIP switch dims the alarm indicators (i.e., turns the lights and sounds on or off; #1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”). 
+[Image: <IMG_2333 027-FIOwAngledHeaderIn.jpg>
+Caption: The Arduino FIO module with the 7-pin angled header in place.
 
-        1a. Place the switch in the "SW1" spot. It has four pins. Position the switch with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The switch must be oriented correctly in order for it to work.
-        2a. Solder the switch in place.
+NOTE: For the straight headers, it is easiest to place them all without soldering, and then use the FIO itself as an alignment guide to ensue proper positioning. 
 
-    2. Toggle Switch
-        The toggle switch alternates between [bGeigie and xGeigie modes](https://github.com/Safecast/bGeigieNanoKit/wiki/Operations-Manual#switching-between-modes). The label on the transparent top panel says "bq/m^2 uS/h", "log cpm".
+*  A 14-pin length of male header goes on the left side of the Fio outline on the main board, long pins down. 
+*  An 8-pin length of male header goes on the upper right side of the Fio outline, in holes A0 through A7, long pins down. 
 
-        2a. Place the toggle switch above the rectangular outline between transistor "T1" and the blue "COUNT" LED. It has three leads, and a mounting clip with two pins. 
-2b. Solder them all in place. 
 
-    3. Shift Switch (S1) 
-        This is the power switch. 0 = "off," and 1 = "on."
+* There are four pairs of holes in the main board labeled CHG, BATT, SW, and DTR-CTS. Each gets a 2pin male header, long pins down. It’s easy to forget these, so make sure you install them before you solder the Fio to the board. 
 
-        3a. Nip off the two pins on the aluminum case. 
-        3b. Place the shift switch in spot "S1." The three leads go in the three center holes in the board; the two outer holes are unused. (You could try ﬁling the aluminum case pins down enough to ﬁt in these holes, but it's secure enough attached by just the three leads.)
-        3c. Solder the three leads in place.
+[Image: < IMG_2340 028-FIOheadersIn.jpg>      add highlights  ]
+Caption: 14-pin, 8-pin, and 2-pin headers in place
 
-    4. Push Button Switch
-    The function of the push button switch is user assignable, optional, and not currently implemented.  If you would like, you can write code to give it a custom function.
+* Carefully place the FIO onto the headers, aligning the pins into the holes as you go. All of the pins need to be soldered on both the bottom of the main board and to the FIO. It’s a bit tricky to turn the assembly over before both sides are soldered and the FIO firmly held in place. We recommend soldering a pair of pins on the FIO side first — the BAT+ and D13 pins — then carefully turning it over and soldering the corresponding pins on the rear side of the main board. A tool handle or other small object can be used to prop the FIO in place while a pair of pins are soldered on the underside of the main board. Once a pair of pins have been soldered on each side, the alignment can be checked and adjusted as necessary. 
 
-    NOTE: With switches that have two leads, it's helpful to bend the switch over for clearance, but switches that have four legs can easily fit in a vertical orientation (switch facing up).
+[Image: <IMG_2342 029-FIOunsoldered.jpg>   add highlights   ]
+Caption: Fio in place, showing location of BAT+ and D13 pins to be soldered first
 
-    4a. Place the push button switch in the "Fn" spot (optional).  
+* Solder the remaining header pins on both sides. 
 
-After you've installed all of the small components, the main board should look like this: 
+[Image: <IMG_2349 030-FIO soldered.jpg>       ]
+Caption: FIO soldered to the header pins.
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_07_Image_0001.jpg]]
-***
-***
+* IMPORTANT: Carefully trim all of the header pins on the underside of the main board to avoid puncturing the battery! 
+++++++++		
 
-#### Headers and Breakouts: 
+## 1.2.3 GPS module
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_3.jpg]]
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/wiki_small_components_4.jpg]]
+(Global Positioning System receiver, which makes it possible to precisely locate where a reading was taken) 
 
-Breakouts sometimes are called “daughter boards” or “shields.”  They include The OLED display, the Arduino Fio, the GPS module, and the OpenLog memory unit. Each of these breakouts should come in its own small bag or package.  The "headers" are long black components with pins or legs. They come in several types and lengths, several of which you will need to cut to the proper size. The headers are used to attach the breakouts to the board. The headers in the kit include everything you need for all of the breakouts. A nine-pin male header for the GPS module should be in the GPS module bag, and an eight-pin length male header should be included in the OLED bag. 
+The GPS module is also mounted mechanically using hardware before soldering it in place, to ensure proper positioning.
 
-Be careful when cutting the long headers to length. Refer to the Large Parts Placement Guide guide and the relevant photos in this Manual. We recommend using wire cutters, but it's also possible to cut them by scoring them with a knife and snapping them off. 
+[Image: <IMG_2352 031- GPSspot.jpg> ]
+Caption: GPS module location. Note the two holes for the mounting hardware.
 
-Cut the long headers in the kit to length as follows:
+* The GPS unit comes with a metal battery clip. It's not needed, and in fact can cause problems if it's installed, so it should be discarded.
 
-1. One 40-pin (or “leg”) length, straight, male header: Cut this into four pieces to mount the Arduino Fio (14-pin and eight-pin), the OpenLog memory unit (six-pin), and the GPS (nine-pin) if necessary (i.e., if you're unable to find a nine-pin length in the GPS module bag). 
+[Image: <IMG_2355 032-GPSwClip.jpg> ]
+Caption: GPS module showing the unused battery clip which may be discarded.
 
-2. One 20-pin length, male header:  Cut four (x4) two-pin lengths from this row. You'll also need these for the Arduino FIO. (OPTIONAL: Cut one (1x) four-pin length for mounting an audio out jack, which will be attached on the back side of the main board).
+* Two 5mm-long metal standoffs (like long hex nuts) are mounted to the front face of the main board using stainless steel screws inserted from the opposite side. These will help keep the module and the header properly positioned while soldering them.
 
-3. One 10-pin length, angled, male header: Cut a six-pin length, which will attach to the Arduino Fio and connect to an external cable for loading ﬁrmware. Cut a three-pin length from the remainder. You'll attach this to the back side of the board, as part of the [triple-connector](#triple-connector).
+* A 9-pin length of male header goes into the holes at the top of the "GPS" spot on the main board. In this case the long pins should face upward.
 
-4. One eight-pin length male header: You'll find one of these in the OLED bag, and an extra with the other parts.  This header does not need to be cut; you'll use this as-is to mount the OLED.
+[Image: <IMG_2361 033-GPSstandoffsHeader.jpg>  add highlights]
+Caption: 5mm metal standoffs for mounting the GPS module and 9-pin header in place (note long pins facing upward).
 
-5. One eight-pin length, female header: This header also does not need to be cut; use this in conjunction with the male header above to mount the OLED.
+* Align the GPS module to the header pins and attach it to the standoffs using two stainless steel screws inserted from the top. It should be held firmly in a horizontal position, parallel to the main board.
 
-6. One three-pin length, female header: Use as-is for connecting the iRover cable to the [triple-connector](#triple-connector)
+[Image: <IMG_2365 035-GPSinstalled.jpg>]
+Caption: The GPS module screwed in place.
 
-The male headers have long pins on one side and short pins on the other. While they can usually be inserted either way, we advise orienting them so the short pins go in the holes on the main board and the long ones project above. This will allow you to solder the longer pins to the breakouts. To visualize the fit of the parts, study the relevant photos and diagrams, then do a few test fits. The breakout boards can usually be used as placement aids for the headers. We also advise soldering the pins at each end ﬁrst, then checking the header for proper alignment before soldering the remaining pins.
+[Image: <IMG_2368 034-GPSside.jpg>
+Caption: The GPS module should be parallel to the main board as shown here.
 
-**NOTE:** It's possible to either solder the headers to the main board ﬁrst, and then to each of the breakouts, or attach them to the breakouts ﬁrst and then to the main board. We've found it easier to attach them to the main board ﬁrst. While the order of installation isn't critical, we recommend following the sequence weʼve laid out, due to the heights and placement of the breakouts. 
+* Solder the 9 header pins to both the top of the GPS module and to the rear side of the main board. 
+++++++++		
+		
+## 1.2.4 Display module (OLED)
+			
+(Organic Light-Emitting Diode display) There's more than one way to do this, and some variation in hardware provided. This is our currently preferred method. The module is mechanically attached to the main board in the correct position using hardware before any soldering is done: 
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page12.jpg]] 
+[Image: < IMG_2354  036-OLEDspot.jpg>  add highlights]
+Caption: The OLED display module location. Note the two holes for the mounting hardware.
 
-***
-***
-##### Headers and Breakouts: Back Side 
-Although most of the headers and breakouts attach to the front of the main board, you'll attach the iRover connector ("triple-connector") to the back side (in addition to the audio out jack, if you're using one). The iRover connector connects three wire leads from the iRover sensor controller and HV (high voltage) supply board to the main board.
+* Attach two 10mm-long metal standoffs at the OLED mounting locations on the main board, using stainless steel screws inserted from the opposite side. The standoffs in your kit may be slightly different from those pictured. 
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_10_Image_0001.jpg]]
+[Image: < 037
+Caption: 10mm metal standoffs in place.
 
-Caption: iRover connector, a.k.a. “triple-connector.”
+* Insert the long pins of an 8-pin male header into the 8-pin female header. Then insert the female header pins into the main board. Do not solder yet.
 
-1. Solder a three-pin angled header to the bottom of the board, in the position labeled “JP1.” You must insert the three-pin connector from the underside of the main board, in the spot marked "JP1," and solder it from the upper side of the board. Note that this iRover connector must be attached before attaching the OpenLog, which fits right on the other side of the main board.
+[Image: 038 NEED PHOTO]
+Caption: 8-pin male header and 8-pin female header assembled and in place.
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_10_Image_0002.jpg]]
+* Align the display module with the protruding header pins and the standoffs, and screw in place using two stainless steel screws. Do not tighten the screws yet.
 
-**OPTIONAL: Audio Out Jack **
+* Solder the female header pins to the the main board from the rear side, and the male header pins to the display module from the top. The display will be easily removable. 
 
-The audio out jack connects an audio cable to an iPhone or another device.
+[Image: <IMG_2404 039-OLEDscrews.jpg> ]
 
-1. Solder a four-pin male header to the holes marked “audio out.” You'll need to insert the header from the back side and solder the short pins from the front face. 
-2. Attach a thin piece of double-sided foam tape to the black plastic jack housing, and use it to hold the jack in place on the board. Double-check the orientation to make sure it matches the image shown in the photo.
-3. Solder the four header pins to the audio jack. 
-4. The audio connector might bump against a few of the OLED breakout pins on the rear of the main board; we recommend snipping those pins off or filing them down. 
+The display should be functional at this point, but because there are slight high differences between the headers and the standoffs we prefer to improve the fit as follows. This is optional, and involves removing the black plastic portion of the 8-pin male header attached to the OLED display module.
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page13.jpg]]
-***
-***
+* Remove the display and turn it over. The 8-pin male header should have been soldered to the display at this point and remain attached. Using needle-nosed pliers, nippers, or a similar tool carefully pry the black plastic piece away from the display until it is free.
+
+[Image: < IMG_2384 040-RemoveDisplayHeader.jpg>
+Caption: Removing the black plastic portion of the 8-pin male header attached to the OLED display module.
+
+* Reattach the display module using screws as before.
+
+[Image: <IMG_2397 038-DisplayHeaderMod.jpg>]
+Caption: When the black plastic portion of the male header is removed, the assembly will look like this. Note: In this photo the mounting screws have not yet been replaced.
+
+
+++++++++
+## 1.3 Power On Test
+
+!! IMPORTANT: Make sure you're running the most recent firmware. You can download it at:
+https://github.com/Safecast/bGeigieNanoKit
+
+Once you've ﬁnished assembling the main board, including the daughter boards, it's a good idea to do a power on test. This involves temporarily connecting the battery and turning the unit on. We recommend doing this because it's much easier to ﬁx problems that might be due to misplaced or poorly connected components before the unit is fully assembled. The same test sequence can be used for diagnostics after the entire nano is assembled. 
+
+1. Before connecting the battery: 
+* There is a small ON/OFF switch on the underside of the FIO. Make sure that it is in the OFF position. If you didn't remember to do this  before attaching the FIO, it's accessible (barely!) on the assembled unit. If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function. 
  
-##### Headers and Breakouts: Front Side
+[Image: < 042
+Caption: The tiny on-off switch on the underside of the FIO is just barely accessible once the FIO has been soldered in place  [NEED PHOTO] 
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_12_Image_0002.jpg]]
+* Remove the SD card if it has been inserted  
+* Set the switches on the main board:  
+	A. DIP switch: both in ON position  
+	B. Toggle switch: Can be in either position, but we suggest moving it to the down position (log/cpm)  
+	C. Power switch: in OFF position  
 
-Caption: Location of the Fio on the PCB
+* Plug the battery connector to the FIO. 
 
-1. Arduino Fio 
+* Turn the power switch to ON 
 
-The [Arduino Fio](http://arduino.cc/en/Main/ArduinoBoardFio) is a microcontroller board based on the Atmel AVR ATmega328P microcontroller. This is the "programmable brain" of the Nano.  
+What appears on the display may change with upgrades to the ﬁrmware. With ﬁrmware version XXXX, in a moment, the display should show: 
+
+D. The splash screen, with the word SAFECAST.  
+
+E. The welcome screen:  Unit version number  Unit ID number  Battery charge level  Mode indicator  Alarm setting  Customizable text string (useful for putting a name)  
+
+F. The main screen  
+
+G. With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected),  the main screen should display [photo]:  Left column:  0 CPM  0 uSv/hr  NO SD CARD (when the SD card is installed, this should display Date/time).  Right column:  battery charge indicator  No GPS (probably, though in certain conditions it may lock quickly and show the number of GPS satellites it's  receiving signals from)  ---m (height)  XXhXXm (elapsed time) 
  
-NOTE: The Arduino Fio has a small switch on the bottom side which you should turn OFF before soldering! 
- 
-2. There are four pairs of holes in the main board labeled CHG, BATT, SW, and DTR-CTS. Place a two-pin male header in each of these holes. Be sure to install these before you solder the Fio to the board (it's common to forget to install these.) 
-3. Place a 14-pin length of male header on the left side of the Fio outline on the main board. 
-4. Place an eight-pin length of male header on the upper right side of the Fio outline. 
-You can use the Fio itself as an alignment guide to position the headers on the board properly. 
-5. Place a six-pin length of angled male header on the Fio itself, in the row of holes that begins with GNDBLK and ends with DTR GRN. Insert it from the top (you'll solder it from the bottom later; see photo). This header will be used to connect the Fio to a computer for programming. 
-6. Solder the header pins to the top of the Fio, or wait until all the headers are in place to solder the breakouts. 
-7. Make sure you seat the Fio far enough down the header pins to allow enough clearance so that the enclosure lid still closes after you install the Bluetooth module later on. The FTDI pins may also be difficult to use if this positioning is off. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_12_Image_0001.jpg]]
-
-Caption: Proper location of the angled male header on the Fio. Note that it's inserted from the top!
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/fio_placement.jpg]]
-
-Caption: Using the Fio as an alignment guide for the headers.
-
-#### GPS 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/gps_placement.jpg]]
-
-Caption: Placement of the GPS 
-
-The Global Positioning System (GPS) receiver records latitude and longitude coordinates to precisely locate where a reading was taken. 
-
-1. Place a nine-pin length of male header (which is included in the GPS module bag) into the holes at the top of the "GPS" spot on the main board.
-2. It's helpful to attach the GPS board with two 5mm stainless steel standoffs (long hex nuts) using two stainless steel screws and two nuts. These will help keep the header properly positioned while you solder it.
-3. Leaving the standoffs in place, solder the nine pins to the top of the GPS breakout. 
-
-NOTE:  The GPS unit comes with an optional metal battery clip. We recommend setting it aside, rather than installing it, as it can cause problems with the device.
-
-#### OpenLog
-
-OpenLog writes the data to a micro-SD card. 
-
-1. Place a six-pin length of male header into the six holes at the top of the "OPEN LOG" spot on the main board.  The long pins should face up with the OpenLog breakout held flat against the foam tape on the board.
-2. Put foam tape on the main board, beneath the OpenLog. The tape will help secure it, and prevent the micro-SD card from accidentally being inserted into the space between the logger and the main board. Most importantly, it will insulate the metal face of the OpenLog from the pins of the three-pin angled connector attached to the bottom of the main board, and prevent it from shorting. 
-3. Once you've secured the OpenLog with foam tape, solder the six pins of the header to the OpenLog from above (the other four holes remain unused).
-4. Insert the micro-SD card into the micro-SD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_headers_top.jpg]]
-
-Caption: Three exposed pins must be insulated from the OpenLog.
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/openlog_tape.jpg]]
-
-Caption: It may take two to three layers of foam tape to cover the exposed pins and secure the OpenLog. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_placement.jpg]]
-
-Caption: Placement of the OpenLog, in relation to the GPS breakout.
-
-***
-***
-
-#### OLED Display 
-
-OLED stands for Organic Light-Emitting Diode. 
-
-1. Solder the eight-pin female header to the holes on the main board at the top of the "LCD" spot (the leftmost one is marked DATA). 
-2. Insert the long pins of an eight-pin male header (included with the OLED module) into the female header, and attach the OLED board to the main board using two 10mm stainless steel standoffs, screws, and nuts. Screw a nut to each standoff ﬁrst before placing the display on top of them which brings the OLED to its proper height. Care is needed in attaching the remaining two nuts as not many threads of the standoff will protrude above the OLED then. 
-3. Solder the eight-pin male header to the OLED board from the top. The display will be easily removable.  
+H. With the toggle switch in the up position (Bqm2/uSv/h), the display should show:  Only one column:  0uSv/hr  0CPM 0Bq/m2, alternating with Mx=0 (max reading since reset) Ds=0 (cumulative dose since reset)  NO SD CARD, etc, as above  
   
-NOTE: If your kit came with a Monochrome 0.96" 128x64 OLED graphic display, the spacing of the mounting holes will be different. For this reason, you should skip the step in the build instructions related to installing the M2x10 metal standoffs on the PCB near the display. Putting these standoffs on the display will cause it not to fit. While the display won’t be bolted to the PCB, it will function normally without them.
+I. Several LEDs should illuminate:  
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/lcd_header_placement.jpg]]
+J. the red power light should be glowing visibly glow beneath the upper end of the Fio;  
 
-Caption: The placement of the headers and standoffs for the OLED. 
+K. A small red LED on the GPS breakout should blink;  
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/lcd_placement_back.jpg]]
+L. A small blue LED on the OpenLog light should blink 
 
-Caption: The placement of the OLED, using nuts. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/lcd_placement_top.jpg]]
-
-Caption: Note that the nuts are used as spacers under the OLED. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/fully_assembled_top.jpg]]
-
-Caption: The completed main board, front view (with the OLED display removed to show the components beneath it). 
+This completes the basic test. The following steps describe additional tests: 
 
 
-You may want to do a [test power-up](#test-run-and-diagnostics) at this stage. 
+[Image: < IMG_2410 041-PowerOnSuccess.jpg>]
+Caption: Successful power-on test.  The battery is attached and the main screen is being displayed.
+
+
++++++++++++++
+	
+## 1.4 Front Plate
+
+There are three laser-cut acrylic plates: front, middle, and rear. Now is a good time to attach the front plate, to make it easier to handle the unit during the remaining steps. The front plate has the Safecast logo, the unit number, and cutouts for the display, GPS, and FIO. Remove the brown paper backing from the plate and attach it to the black plastic standoffs using four clear acrylic screws. 
+
+[Image: < IMG_2415 042-FrontPlate.jpg>
+Caption: Front plate attached using four clear acrylic screws 
+
++++++++++++++
+
+## 1.5 Battery
+
+The bGeigie Nano uses a 3.7V Lithium Polymer (Li-Po, Li-Poly) battery. The one included with your kit will probably have either a 1200 or 2000mAh rating. Attention: The battery is encased in a thin mylar membrane. If this is punctured, the battery can be hazardous, and fire can possibly result. Handle it carefully! To guard against this hazard a plastic protective sheet is provided, and foam tape is used to provide a protective buffer space between the battery and the other components.
+
+Charging the new battery full with the first use is recommended. The percentage of battery charge appears in the startup screen and a graphic indicator is displayed in the bottom right during use.The 1200mAh battery will give 24-30 hours of use on a full charge, while the 2000mAh type will give over 40 hours. Recharging is via a cable between the miniUSB port on bottom of the Fio to a USB on a computer or a correctly rated miniUSB recharger (such as https://www.sparkfun.com/products/10401).   (Do not connect a miniUSB cable from a power-ON USB source without first turning Power OFF on the Nano.) Replace a broken or worn-out battery with one with the same voltage rating. If higher-voltage batteries are used the Nano charge circuit may overheat. 
+
+[Image: < IMG_2422 043-Battery.jpg>]
+Caption: Battery. This one is 1200mAh, Your kit may contain a slightly different type.
+
+This step uses double-sided foam tape which is a bit hard to remove if something goes wrong. It’s best to do a dry run before actually attaching the battery with the foam tape! There is more than one way to attach the battery, but this is our currently preferred method. There is no soldering in this step.
+
+
+* First tape layer: Cut four pieces of foam tape about 2cm in length, and attach them to the corners of the battery.
+
+* Protective plastic sheet:  In the photo, the protective sheet is pink, but the one in your kit may be clear or another color. Cut it so that it extends about 5mm beyond the battery on all sides. Peel the paper backing from the tape and carefully attach the plastic sheet to the battery.
+
+* Second tape layer: Attach four more pieces of foam tape, about 2cm long, at the corners like before.
+
+[Image: <IMG_2431 045-BatteryTapePlastic01.jpg>]
+Caption: Steps for attaching foam tape and the plastic battery protector. 
+Left: First layer of tape. Four pieces attached at the corners of the battery. 
+Center: The plastic battery protector sheet trimmed so it’s larger than the battery by about 5mm on all sides, then attached to the first layer of tape.
+Right: Second layer of tape, again four pieces attached at the corners.
+
+* Attaching the battery to the main board: The battery will align with the large white Safecast logo on the rear side of the main board. The battery lead should extend from the bottom, towards the side with the connectors. Peel the paper backing from the tape, carefully position the batter, and press it into place.
+
+[Image: <IMG_2448 046-BatteryToPCB.jpg>
+Caption: Left: The battery should be positioned above the Large white Safecast logo on the rear of the main board. The battery lead should extend from the bottom.
+Right: Battery in correct position
+
+* When properly installed, there should be about 3mm of space between the battery and the main board, wit the plastic sandwiched in-between. 
+
+[Image: <IMG_2455 047-BatterySide.jpg>  add highlight]
+Caption: Side view showing the proper space between the main board and the battery, with the plastic protector in-between. This will help ensure that the battery will not be punctured by any remaining sharp leads etc protruding from the rear of the main board.
+
+* The battery lead will be more easily routed to its connector if it is carefully bent in a u-turn fashion.
+
+[Image: < IMG_2420 044- BatteryLeadBend.jpg>]
+Caption: The battery lead bend.
+
+* It will be easier to route the battery lead to the connector and avoid it sticking out if it’s given a single-loop twist. Leave the battery disconnected for now, however, to avoid problems during the next assembly steps.
+
+[Image: <IMG_2458 048-BatteryLeadTwist.jpg>
+Caption: The battery lead with fit more easily if the lead is given a single-loop twist like this.
+
+
++++++++
+## 2 MIDDLE PLATE
+	
+Overview: Two important components, the iRover power supply and the sensor, are mounted to the middle acrylic plate. As with the other steps, orientation and alignment are crucial. There are only four solder joints to be made, however. 
+
+## 2.1 iRover
+
+(The iRover is the controller board and HV (high voltage) supply for the pancake sensor) 
+The iRover is attached to the middle plate using 5mm-long metal standoffs and screws. Before this can be done, however, the three-wire lead (used as a placement guide for the iRover connector in step 1.1.5) mist be soldered to the iRover. Most iRovers currently supplied have three small holes for this connection. Others, however, may have three small pins or metal bumps. We will show the procedure for iRovers with three holes. If the type included in your kit is different, everything other than the solder connections themselves will be the same.
+
+* The “front” of the iRover has a thick red wire sticking out of it. The 3-wire lead will be attached from the opposite (rear) side. Locate the three holes on the rear side.
+
+[Image: <   049 >  add highlights]
+Caption: Rear view of iRover, showing three holes for connecting the three-wire lead. The iRover in your kit may be slightly different
+
+*  Split the ends of the three wires slightly and strip them to leave about 5mm exposed. (The colors of the 3-wire connector included in your kit may be different, but red wire will always be positive). Tin the ends of the wires to make inserting them easier. Insert the stripped ends of the three-wire lead into the holes in the iRover, paying careful attention to the orientation shown in the photo. The red wire should go nearest the closest edge. Solder the wires in place from the opposite side. 
+  
+[Image: <IMG_2462 050-iRover3wiresIn.jpg>]
+Caption: Placement of the stripped ends of the three-wire lead into the holes in the iRover. The red wire should go nearest the closest edge.
+	
+[Image: <IMG_2468 051-iRover3wireLeadAttached.jpg>]
+Caption: The iRover with the 3-wire lead attached.
+
+* Remove the paper backing from the middle plate and orient it as shown in the photo, paying attention to the sensor placement outline. Attach two 5mm stainless steel standoffs to the two small holes near the bottom of the plate (not the corner holes!). Attach them with stainless steel screws inserted from the back of the plate. 
+
+[Image: <IMG_2470 052-MiddlePlateStandoffs.jpg> add highlight and outline]
+Caption: The middle plate with two 5mm-long metal standoffs attached using screws from the bottom side. Pay careful attention to the orientation relative to the sensor placement outline.
+
+* Position the iRover board on the standoffs, and attach it with two stainless steel screws inserted from the top. Make sure the side of the iRover with the 3-wire lead is on the bottom, and the thick red wire with the black connector on the top face is roughly centerline with the plate.
+
+[Image: <IMG_2475 053-MiddlePlateIroverIn.jpg> ]
+Caption: When attaching the iRover to the middle plate, the 3-wire lead must be routed through the notch as shown.
+
+* Place the middle plate over the black plastic corner standoffs, and slide the 3-wire lead onto the iRover connector on the main board. The red wire must be closest to the edge of the main board as shown in the photo. The clearance is a little tight so you may need to use needle-nose pliers or a similar tool.
+
+[Image: < IMG_2527 055-3wireConnector.jpg> add highlights]
+Caption: The 3-wire lead must be connected with the red wire closest to the edge as shown
+
+* Push the middle plate onto the black plastic corner standoffs, and attach the four remaining ones. They should be finger-tight.
+
+[Image: <IMG_2477 054-MiddlePlateiRoverTop.jpg>]
+Caption: The middle plate with the iRover correctly mounted, and the plate attached to the black plastic standoffs.
+
+++++++
+## 2.2 Sensor
+	
+The pancake GM (Geiger-Müller) sensor is very delicate. Take care to protect the sensor membrane during the assembly process! Most bGeigie Nano kits are provided with a protective mesh screen already attached. If the one in your kit has not yet been attached, please complete section 2.2.1 Sensor Screen Attachment below before continuing.
+
+
+[Image: <   055 >] NEED PHOTO
+Caption: GM pancake sensor with protective mesh screen attached.
+
+Once the sensor has been connected to the battery it also presents an electric shock risk (about 500 volts! Yow!), so be very careful about touching it. Especially the iRover connection where the bare wire is soldered. Also take care not to let the bare wire touch the silver metal connector. The included shrink tubing is to help prevent that.
+
+*A thin uninsulated silver cathode wire is initially coiled against the sensor case. Gently uncoil this and wrap it under the anode post and up out of the way. Making sure it doesnʼt touch the bare metal surface. See photo 057.
+
+* The sensor is attached to the middle place with double-sided foam tape. The etched outline on the plate may be enough to help you position it accurately, but we recommend you do a test ﬁt using the opening in the rear plate as a guide, as once attached it’s very difficult to re-do. Attach a couple of pieces of foam tape to the bottom of the sensor as shown in the photo, and before peeling the backing tape off, practice dropping the sensor into place. When youʼre sure you can do it accurately, peel the tape, drop it in place, and carefully push it down to ensure a secure bond. Then remove the rear plate for the following steps. 
+
+[Image: <IMG_2481 056-SensorTape.jpg>]
+Caption: Foam tape attached to rear of sensor for mounting.
+
+[Image: <IMG_2482 057-SensorInstall.jpg>]
+Caption: Sensor installation. Note the rear plate temporarily installed to use as a placement guide. The silver cathode wire is carefully wrapped out of the way. It’s best to perform a few dry runs before peeling the backing from the foam tape.
+
+* The sensor gets two connections to the iRover: the anode connection, which is the thick red wire with black connector, and the cathode connection, which is the thin, uninsulated silver wire. 
+
+* Most iRovers have a small hole for connecting the cathode wire, but infrequently some will have a small wire loop or a metal bump. The photo shows the cathode wire placed into a hole-type connector. It will need to be trimmed to length (but not too short) and soldered into place. Needle-nose pliers may be helpful for threading the wire into the hole.
+
+[Image: <IMG_2492 058-CathodeWireIn.jpg>  add highlight]
+Caption: Placement of the cathode wire into the small hole in the iRover
+	
+* Slip the short length of shrink tubing onto the thick anode wire. The black anode connector is simply pushed onto the metal post, and should have a tight friction ﬁt. Slide the shrink tubing towards the sensor so tat it covers the exposed metal on the anode post.
+
+[Image: <IMG_2495 059-AnodeIn.jpg>]
+Caption: Cathode wire soldered in place, and anode wire connected with shrink tubing slid into place.
+
+[Image: <IMG_2500 060-SensorComplete.jpg>]
+Caption: Sensor installed.
+
+[Image: <IMG_2504 061-ShrinkTubing.jpg>]
+Caption: The tubing can be shrunk using a heat gun or a lighter. Either way care is necessary not to damage the components.¥ and to prevent burns.
+
+
+++++++
+## 2.2.1 Sensor Screen Attachment
+![]
+(https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg) [Rename photo]
+
+The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. It can also easily be removed later if needed by using nail polish remover. 
+
+Use clear nail polish or "nail top coat," without glitter or other anything like that in it. Only a thin coat is needed. You should apply it to the edge of the mesh because it's easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Let it dry for about 5 minutes. 
+
+## 2.3 Function Test
+
+	
+## 2.4 Bottom Plate
+
+* Now is a good time to attach the rear plate, using 4 black plastic standoffs and nuts. 
+
+[Image: <IMG_2509 062-BottomPlate.jpg>]
+Caption: The bottom acrylic plate in place. It is fastened using four acrylic nuts.
+
+*Check all the plates, standoffs, screws, and nuts now to make sure everything is where it should be. It all disassembles fairly easily if you need to change something. 
+
+[Image: < 063-StackImage01.jpg>]
+Caption: Side view showing the proper stacking of plates and standoffs.
+
+[Image: <IMG_2528 064-NanoUpright.jpg>]
+Caption: Completed Nano, right-side up
+
+[Image: <IMG_2530 065-NanoUpsidedown.jpg>]
+Caption: Completed Nano, upside down
+
+[Image: <IMG_2517 066-NanoTop.jpg>]
+Caption: Completed Nano, top view
+
+[Image: <IMG_2518 067-NanoBottom.jpg>]
+Caption: Completed Nano, bottom view
+
+[Image: <IMG_2521 068-NanoRight.jpg>]
+Caption: Completed Nano, right side
+
+[Image: <IMG_2523 069-NanoLeft.jpg>]
+Caption: Completed Nano, left side
+
+[Image: <IMG_2525 070-NanoFrontEnd.jpg>]
+Caption: Completed Nano, front end
+
+[Image: <IMG_2526 071-NanoBackEnd.jpg>]
+Caption: Completed Nano, back end
+
 
 ***
 ***
-## iRover
 
-The iRover is the controller board and HV (high voltage) supply for the pancake sensor. 
+## 3 PELICAN CASE
 
-### Triple-Connector
+The Pelican case is a standard Pelican Micro Case 1010 model. (The sticker with the manufacturer's logo can be peeled- and cleaned-off.) 
 
-The triple-connector connects three wire leads from the iRover to the main board. 
+[Image: <IMG_2515 072-CaseLabel01.jpg>]
+Caption: Using tape to remove label adhesive
 
-1. Cut three wires to about 8cm length, and strip both ends to leave about 5mm exposed. Tin the ends with solder to make the next steps easier. (Asking for help from a “third hand” will make these steps easier.) 
+The case has a removable rubber liner (black, yellow, blue or red). A hole must be cut in this removable rubber liner to ﬁt the pancake sensor. There is more than one way to do this: 
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_wiring.jpg]]
+* Itʼs easiest to use the opening in the rear plate as a hole-cutting template. Push it snugly into the rubber liner, and trace the circular opening with a pen, pencil, or thin marker. Remove the liner from the case before cutting the hole in the rubber liner.
 
-2. Solder all three wires to the thin gold posts on the iRover. The colors of the wires may be different than the ones shown in the photo; the important thing is to keep track of which one is connected to the positive post, which to the negative, and which to the middle. Make sure theyʼre attached in the conﬁguration shown in the picture. Bending the exposed end of the wire into a “U” shape and hooking it around the post will make the process easier. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_headers.jpg]]
-
-3. Cut a three-pin length of female header from a six-pin female header. Solder the other ends of the three wires to the header pins. Make sure the colors match the way you've attached them to the iRover.
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/attaching_iRover.jpg]]
-
-4. The three-pin female header will serve as a socket for connecting the wires to the triple-connector you attached to the back side of the main board earlier (labeled “JP1”). When you connect it, be sure to orient the wire colors correctly. 
-
-5. Remove the paper backing from the middle acrylic plate and orient it as shown in the photo. 
-6. Attach two 5mm stainless steel standoffs to the two small holes near the bottom of the plate (not the corner holes!). Attach them with stainless steel screws inserted from the back of the plate. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/three_plates.jpg]]
-Caption: Left to right: Rear plate, middle plate, front plate.  
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_positioning.jpg]]
-Caption: The standoffs for the iRover attach to the middle acrylic plate.
-
-7. Position the iRover board on the standoffs and attach it with two nuts. Make sure the side of the iRover that has the label is facing up, and the thick red wire with the black connector is to the left. 
-
-* We find it works best to attach the stainless-steel standoffs to the middle plate by inserting the screw post through the plate and attaching a nut from the rear.  The iRover itself can be connected to the posts using the screws afterward.  This makes it easier to adjust its position slightly if desired. [Note that the current photo shows it differently, with the nuts on top.]
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_attachment.jpg]]
-Caption: A view of the iRover, as installed in the proper orientation. 
-
-8. Attach the front plate (the one with the SAFECAST logo, which covers the front side of the main board). Insert plastic screws through the four holes in the corner to attach it to the black plastic standoffs. Use pliers to tighten all of the standoffs. 
-***
-***
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/battery-compo01.jpg]]
-Caption: Most kits currently ship with the 1200 mAh battery shown in "A."  Older kits used a larger 2000 mAh battery shown in "B."
-
-## Battery
-
-The battery is lithium polymer (Li-Po, Li-Poly). Older kits shipped with a 2000mAh version (labeled "B" in the photo above), while newer kits use a smaller 1200mAh battery (labeled "A" in the photo). 
-
-**Attention: the battery is encased in a mylar membrane. If punctured, the battery can be hazardous. Handle with care!** 
-
-The battery's red and black wires may be reinforced with electrical insulation tape to prevent them from falling off or being pulled out. 
-
-1. Charge the new battery completely. 
-
-    The percentage of battery charge appears on the start screen, and a graphic indicator displays at the bottom right during use. The PCB also has a white 'reflective' pad that displays its charge, which allows you to check the charge without turning the unit on. 
-
-    The 2000mAh battery gives over 40 hours of continuous use and is rated for over 300 recharging cycles. Recharging occurs through a cable that connects the mini-USB port on the bottom of the Fio and a USB on a computer (or a correctly rated mini-USB recharger).
-
-    Caution: NEVER charge the Nano while the unit is ON. The Nano Power switch MUST be turned OFF before charging to avoid permanent damage to the charge circuit. (Do not connect a mini-USB cable from a powered-on USB source without first turning the power OFF on the Nano.) Replace a broken battery with one that has the same rating. If larger batteries are used, the Nano charge circuit may overheat. 
-
-2.  Attach the battery with foam tape. (We recommend doing a dry run of these steps before completing them.) 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/battery_location.jpg]]
-
-1. Place the partly-assembled Nano face-down (with the back side of the main board facing up). Orient it as shown, so that the triple-connector is at the bottom. 
-2. Cut the thin, protective plastic sheet to an appropriate size, and lay it on top of the main board to prevent the battery from accidental puncture.
-3. Place a few strips of the double-sided foam tape on the battery, as shown in the photo. Stick one side of the tape to the battery, but DO NOT peel the other side of the tape yet. Lay the battery on the main board, with the wires extending to the left. 
-
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_placement_over_battery.jpg]]
-
-4. Test-ﬁt the middle plate, using the black plastic corner standoffs for positioning. The iRover should be facing up. Make note of the position of the battery. 
-5. When youʼre sure the battery will be positioned properly, remove the middle plate, peel the foam tape, and carefully put the middle plate back in place, sticking it to the battery. Make sure the thin, plastic protective sheet is between the battery and the circuit board. Push on the plate gently to get the tape to stick. Remove the plate and battery (which should be taped together) from over the circuit board, and press them together firmly to make the tape connection secure. 
-
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/iRover_wire_feedthrough.jpg]] 
-
-6. Thread the wires for the triple-connector through the slot in the middle plate. Giving the wires a couple of twists ﬁrst will make this easier. Connect the three-pin female header/socket to the triple-connector on the back of the main board. Make sure to orient it so that the red wire connects to the positive pin, the black to the negative, and the green is in the middle. 
-7. Thread the battery cable down so it will be easy to connect it to the battery port on the Fio. But DO NOT connect the battery yet! (The Nano power switch is down, or off.)
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_plate_install.jpg]]
-
-8. Attach the remaining black plastic standoffs to the corners of the middle plate and tighten them. 
-9. Position the rear plate on the standoffs, but donʼt attach it yet. It will be used to help position the pancake sensor in the following step.
-
-***
-***
-## Pancake Sensor
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor_box.jpg]]
-
-The pancake sensor is very delicate. Keep it in the box until you're ready to install it. Take care to protect the sensor membrane during the assembly process! Store it face-down on a smooth surface or in the box between steps.
-
-Once you've connected the pancake sensor to the battery, it will also present a slight electric shock risk. Be very careful about touching it, particularly at the iRover connection where the bare wire is soldered. Also be careful not to let the bare wire touch the silver metal connector. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor.jpg]]
-
-Caption: this is how the sensor should look. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/broken_sensor.jpg]]
-
-Caption: A wrecked sensor. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/sensor_placement.jpg]]
-
-* The sensor will also be attached to the middle place with double-sided foam tape. While the etched outline on the plate itself may be enough to help you position it accurately, we recommend that you do a test ﬁt using the opening in the rear plate as a guide. 
-
-1. Attach a couple of pieces of foam tape, either to the middle plate or to the bottom of the sensor, and drop the sensor into place. 
-2. When youʼre sure you can do it accurately, peel the tape and drop it in place. 
-3. Remove the rear plate in preparation for the next steps. 
-
-It's a good idea to cover the exposed silver metal of the sensor post with shrink tubing, electrical tape, or something else that can act as an insulator to help guard against electrical shock and shorts. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/attaching_sensor_to_iRover.jpg]]
-
-The sensor gets two connections to the iRover: the anode connection, which is the thick red wire with black connector, and the cathode connection, which is a thin, uninsulated silver wire. Unroll this carefully!
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/soldering_sensor_ground.jpg]]
-
-1. Carefully bend the silver wire around the thick post that protrudes from the sensor, making sure that it doesnʼt touch the bare metal surface. 
-2. Depending on the version, the iRover may have one of three kinds of attachment points for the cathode: a small wire loop, a small hole, or a metal bump. The photo shows the cathode wire soldered to a bump-type connector. If your iRover has a hole-type anode connection, it's better to try to insert the wire through it from the bottom.  If it's pushed in from the top, it may accidentally puncture the battery.
-3. Push the black connector onto the metal post. It should have a tight friction ﬁt. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/back_plate_install.jpg]]
-
-3. Attach the rear plate using four black plastic standoffs and nuts. 
-
-#### Sensor Cover:  
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg]]
-
-The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. If necessary, you can easily remove it later with nail polish remover. 
-
-1. Apply a thin coat of clear nail polish or "nail top coat" to the edge of the mesh, which is easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Allow it to dry for about five minutes. 
-
-***
-***
-
-## Plates and Screws
-
-1. Check all of the plates, standoffs, screws, and nuts to make sure they're in the proper locations. You can disassemble the components fairly easily, if necessary. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/stackimage01.jpg]]
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/spacers_and_screws.jpg]]
-
-Caption: The front plate should have clear plastic screws. 
-
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/spacers_and_nut.jpg]]
-
-Caption: The rear plate should have clear plastic nuts. 
-***
-***
-
-## Pelican Case
-
-The Pelican case is a standard Pelican Micro Case 1010 model. The manufacturer's logo label can be peeled off. Do not use acetone/solvents to remove the sticker glue, as it will react with the box and destroy it. The case has a removable rubber liner, which may be black, yellow, blue, or red. 
-
-1. Cut a hole in this removable rubber liner to ﬁt the pancake sensor, as follows: 
-
+* Use an X-acto, Olfa, or similar knife to cut the liner hole. 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/cutting_liner.jpg]]
+  [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg]]
+Caption: Cutting a hole in the Pelican case liner
 
-    1a. Use the opening in the rear plate as a hole-cutting template. Push it snugly into the rubber liner, and trace the circular opening with a pen, pencil, or thin marker. Remove the liner from the case before cutting the hole in the rubber liner.
+Joe's Can Cutter Hack
 
-2. Use an X-ACTO, Olfa, or similar knife to cut the liner hole.
-
-    As an alternative, you can use the following can cutter hack:
-
-    [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg]]
-
+![]
+(https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg) 
     Safecast community member Joe devised this hack to simplify cutting neat holes for the sensor in the rubber lining of the Pelican case. This method takes advantage of the fact that the sensor is almost exactly the same diameter as a standard aluminum drink can. To use this approach: 
 
         * Remove the top face of the can, using a sturdy knife or another method (Joe uses a razor saw).
@@ -543,10 +701,10 @@ The Pelican case is a standard Pelican Micro Case 1010 model. The manufacturer's
 Here are a few additional options: 
 
 - Strap(s) are also provided to make it easier to mount the Nano on a car or other vehicle.
+(See [[#10 “Mounting tips” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)
 
-- An [optional beta window](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List#accessories-and-options) can be made if desired.
-
-- An Apple audio cord is provided for iGeigie mode updates to online databases. 
+In this conﬁguration, the bGeigie Nano is fully operational for most types of data gathering.
+++++
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/closed_front.jpg]]
 
@@ -556,48 +714,7 @@ Here are a few additional options:
 
 ***
 ***
-
-## Test Run and Diagnostics
-
-!! IMPORTANT: Make sure you're running the [most recent firmware](https://github.com/Safecast/bGeigieNanoKit). 
-
-If you've just ﬁnished assembling the main board, including the breakouts, it's a good idea to do a test power-up. We recommend this because it's much easier to ﬁx problems that might be due to misplaced or poorly-connected components before the unit is fully assembled. The same sequence can be used for diagnostics after the entire Nano is assembled. 
-
-Before connecting the battery: 
-
-1. There is a small ON/OFF switch on the underside of the Fio. Make sure that it is in the OFF position. If you didn't do this before attaching the Fio, it's accessible on the assembled unit (though harder to reach).  If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function. 
  
-    1a. Remove the SD card if you've previously inserted it.  
-    2a. Set the switches on the main board:  
-        i. DIP switch - both should be in the ON position  
-        ii. Toggle switch - While this can be in either position, we suggest moving it to the down position (log/cpm)  
-        iii. Slider switch (power) - OFF position  
-
-2. Plug the battery connector to the Fio. 
-3. Turn the power switch to ON. 
-
-What appears on the display may change with upgrades to the ﬁrmware. In general, the display should show: 
-
-    * The splash screen, with the word SAFECAST  
-    * The welcome screen:  
-        - Unit version number  
-        - Unit ID number  
-        - Battery charge level  
-        - Mode indicator  
-        - Alarm setting  
-        - Customizable text string (useful for putting a name)  
-    * The main screen  
-        - With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected), the main screen should display:  
-            - Left column: 0 CPM  0 uSv/hr  NO SD CARD (when the SD card is installed, this should display Date/time)  
-            - Right column: Battery charge indicator  No GPS (probably, though in certain conditions it may lock quickly and show the number of GPS satellites it's receiving signals from)  ---m (height)  XXhXXm (elapsed time) 
-        - With the toggle switch in the up position (Bqm2/uSv/h), the display should show:  
-            - Only one column:  0uSv/hr  0CPM 0Bq/m2, alternating with Mx=0 (max reading since reset) Ds=0 (cumulative dose since reset)  NO SD CARD, etc, as above  
-    * Several LEDs should illuminate:  
-        * The red power light should be glowing visibly glow beneath the upper end of the Fio  
-        * A small red LED on the GPS breakout should blink
-        * A small blue LED on the OpenLog light should blink 
-
-This completes the basic test. The following steps describe additional tests. 
 
 ***
 ***
