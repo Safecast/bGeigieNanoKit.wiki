@@ -1,3 +1,4 @@
+<a name="top"></a>
 ##  bGeigie Nano Assembly Manual v.7.0 (revised August 2018)
 For main board version 1.1r5a
 # THIS PAGE IS CURRENTLY BEING UPDATED AND EDITED
@@ -109,7 +110,8 @@ ___
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/assembly.jpg]]
 
-## F4 Sort and Check Parts  <a name="sort-and-check-parts"></a>
+<a name="sort-and-check-parts"></a>
+## F4 Sort and Check Parts  
 
 The parts come in several smaller bags. 
 
@@ -170,7 +172,7 @@ Caption: Main Board (PCB) with all resistors installed
 Caption: Small components: diode, capacitors, LEDs, transistor
 
 
-1.1.2a Diode (D1)
+### 1.1.2a Diode (D1)
 The diode has polarity, so be careful to orient it correctly. The black stripe on one end of the small orange glass part should align with the small white stripe on the component's outline on the board.
 
 ### 1.1.2b Capacitors (C1- C3)
@@ -278,6 +280,8 @@ After you've installed all of the small components, the top of the main board sh
 [image: <IMG_2290 020-SmallComponentsIn.jpg>]  
 Caption:  Front side view of Main Board (PCB) with all small components installed.
 
+
+<a href="#top">Back to top of page</a>
 ***
 
 <a name="daughter-boards"></a>
@@ -303,7 +307,7 @@ The following headers should be found in the kit: [CHECK!!]
 * One 10-pin length, angled, male header.
 
 * One 8-pin length, female header: Used uncut for mounting the OLED display.
-++++++++		
+		
 
 <a name="open-log"></a>
 ### 1.2.1 OpenLog 
@@ -331,8 +335,8 @@ Caption: Underside of open log with foam tape attached to metal housing.
 Caption: 6-pin header inserted long-pins down into main board.
 
 [Image: < IMG_2318 025-OpenLogSoldered.jpg>
-Caption: Header soldered to OpenLog.
-++++++++		
+Caption: Header soldered to OpenLog.		
+
 
 <a name="arduino-fio"></a>
 ### 1.2.2 Arduino FIO 
@@ -371,7 +375,7 @@ Caption: Fio in place, showing location of BAT+ and D13 pins to be soldered firs
 Caption: FIO soldered to the header pins.
 
 * IMPORTANT: Carefully trim all of the header pins on the underside of the main board to avoid puncturing the battery! 
-++++++++		
+		
 
 <a name="gps-module"></a>
 ### 1.2.3 GPS module 
@@ -404,7 +408,7 @@ Caption: The GPS module screwed in place.
 Caption: The GPS module should be parallel to the main board as shown here.
 
 * Solder the 9 header pins to both the top of the GPS module and to the rear side of the main board. 
-++++++++		
+
 
 <a name="display-module"></a>
 ### 1.2.4 Display module (OLED) 
@@ -443,6 +447,7 @@ Caption: Removing the black plastic portion of the 8-pin male header attached to
 ![IMG_2397 038-DisplayHeaderMod](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/038-DisplayHeaderMod1000pxAnnotated.jpg)  
 Caption: When the black plastic portion of the male header is removed, the assembly will look like this. Note: In this photo the mounting screws have not yet been replaced.
 
+<a href="#top">Back to top of page</a>
 ***
 
 <a name="power-on-test"></a>
@@ -494,7 +499,7 @@ This completes the basic test. The following steps describe additional tests:
 ![IMG_2410 041-PowerOnSuccess](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/041-PowerOnSuccess1000px.jpg)  
 Caption: Successful power-on test.  The battery is attached and the main screen is being displayed.
 
-
+<a href="#top">Back to top of page</a>
 ***
 
 <a name="front-plate"></a>
@@ -505,6 +510,7 @@ There are three laser-cut acrylic plates: front, middle, and rear. Now is a good
 ![IMG_2415 042-FrontPlate](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/042-FrontPlate1000px.jpg)  
 Caption: Front plate attached using four clear acrylic screws 
 
+<a href="#top">Back to top of page</a>
 ***
 
 <a name="battery"></a>
@@ -553,6 +559,7 @@ Caption: The battery lead bend.
 ![IMG_2458 048-BatteryLeadTwist](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/048-BatteryLeadTwist1000px.jpg)  
 Caption: The battery lead with fit more easily if the lead is given a single-loop twist like this.
 
+<a href="#top">Back to top of page</a>
 ***
 ***
 
@@ -561,6 +568,7 @@ Caption: The battery lead with fit more easily if the lead is given a single-loo
 	
 Overview: Two important components, the iRover power supply and the sensor, are mounted to the middle acrylic plate. As with the other steps, orientation and alignment are crucial. There are only four solder joints to be made, however. 
 
+<a href="#top">Back to top of page</a>
 ***
 
 <a name="irover"></a>
@@ -602,6 +610,7 @@ Caption: The 3-wire lead must be connected with the red wire closest to the edge
 ![IMG_2477 054-MiddlePlateiRoverTop](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/054-MiddlePlateiRoverTop1000px.jpg)  
 Caption: The middle plate with the iRover correctly mounted, and the plate attached to the black plastic standoffs.
 
+<a href="#top">Back to top of page</a>
 ***
 
 <a name="sensor"></a>
@@ -698,6 +707,7 @@ Caption: Completed Nano, front end
 ![IMG_2526 071-NanoBackEnd](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/071-NanoBackEnd1000px.jpg)  
 Caption: Completed Nano, back end
 
+<a href="#top">Back to top of page</a>
 ***
 ***
 
@@ -744,7 +754,7 @@ Here are a few additional options:
 (See [[#10 “Mounting tips” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)
 
 In this conﬁguration, the bGeigie Nano is fully operational for most types of data gathering.
-++++
+
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/closed_front.jpg]]
 
@@ -752,6 +762,7 @@ In this conﬁguration, the bGeigie Nano is fully operational for most types of 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side2.jpg]]
 
+<a href="#top">Back to top of page</a>
 ***
 ***
  
@@ -816,3 +827,5 @@ Schematics are available in Eagle format in the [[Safecast GitHub repository|htt
 ***CONGRATULATIONS!*** Report your build in the Devices discussion group. Help in Safecast efforts. Make good, safe use of this new tool. Enjoy!
 
 P.S. - How long did your build take? Click on the photo for Peter Blakely's time-lapse video, ["bGeigie Nano assembly in 2 min"](http://vimeo.com/62926075). 
+
+<a href="#top">Back to top of page</a>
