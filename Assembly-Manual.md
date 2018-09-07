@@ -76,7 +76,7 @@ You can purchase a bGeigie nano kit at [kithub.cc](https://shop.kithub.cc/produc
 ## F2 Changes since last version 
 This version of the manual reflects changes appropriate for Nano main board version 1.1r5a. The version number of the board is printed on the reverse side. 
 
-![](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/000-MainBoardReverse1000px.jpg)
+![](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/000-MainBoardReverseAnnotated1000px%5Bnew%5D.jpg)
 
 Caption: Main Board (PCB) reverse side with board version number highlighted.
 
@@ -129,7 +129,7 @@ The parts come in several smaller bags.
 
 <a name="main-board-pcb"></a>
 # 1 Main Board (PCB) 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/overviewpics/bGeigie Nano manual v5.3big_Page_03_Image_0002.jpg]]
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/001-MainBoardFront1000px%5Bnew%5D.jpg]]
   
 Nearly all of the components attach to the main board (PCB). Consult the Large Parts, Small Parts, and Back Parts placement diagrams below for help with placing parts.
 
@@ -144,7 +144,7 @@ Start by attaching four black plastic standoffs to the main board. Insert them i
 <a name="small-components"></a>
 ## 1.1 Small Components 
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]]
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/1.1r5x_smallcomponentsV01.jpg]]
 All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out. All leads must be closely trimmed so that they project less than 1mm from the surface of the main board.
 
 ![IMG_2193 003-BentLeads](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/003-BentLeads%20copy1000px.jpg)  
@@ -293,8 +293,8 @@ Caption:  Front side view of Main Board (PCB) with all small components installe
 
 ### Overview:
 
-[image: daughter board/header placement guide] 
-Caption: Placement guide for daughter boards and headers.
+[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/v1.0r3_placement%20guide%20large%20parts.jpg]  
+Caption: Placement guide for daughter boards and headers (Board version may be an earlier version but the component placement remains the same).
 
 The bGeigie Nano uses several daughter boards (sometimes called “breakouts” or “shields”), including  the OpenLog memory unit, the Arduino FIO processor, the GPS module, and the OLED display. These are attached to the main board with headers, which are long black plastic components with metal pins or legs. Headers are provided in three types (male straight, male angled, and female straight) and several lengths. Most of them need to be cut to the needed length. In many cases they can be easily snapped to the right length, but in some cases a cutting tool such as a knife or nippers may be needed. 
 
@@ -370,7 +370,7 @@ Caption: 14-pin, 8-pin, and 2-pin headers in place
 
 * Carefully place the FIO onto the headers, aligning the pins into the holes as you go. All of the pins need to be soldered on both the bottom of the main board and to the FIO. It’s a bit tricky to turn the assembly over before both sides are soldered and the FIO firmly held in place. We recommend soldering a pair of pins on the FIO side first — the BAT+ and D13 pins — then carefully turning it over and soldering the corresponding pins on the rear side of the main board. A tool handle or other small object can be used to prop the FIO in place while a pair of pins are soldered on the underside of the main board. Once a pair of pins have been soldered on each side, the alignment can be checked and adjusted as necessary. 
 
-![IMG_2342 029-FIOunsoldered, Highlights](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/029-FIOunsoldered1000px.jpg)  
+![IMG_2342 029-FIOunsoldered, Highlights](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/029-FIOunsolderedAnnotated1000px%5Bnew%5D.jpg)  
 Caption: Fio in place, showing location of BAT+ and D13 pins to be soldered first
 
 * Solder the remaining header pins on both sides. 
@@ -448,7 +448,7 @@ Caption: Removing the black plastic portion of the 8-pin male header attached to
 
 * Reattach the display module using screws as before.
 
-![IMG_2397 038-DisplayHeaderMod](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/038-DisplayHeaderMod1000pxAnnotated.jpg)  
+_[Image to be added]_  
 Caption: When the black plastic portion of the male header is removed, the assembly will look like this. Note: In this photo the mounting screws have not yet been replaced.
 
 <a href="#top">Back to top of page</a>
@@ -466,7 +466,7 @@ Once you've ﬁnished assembling the main board, including the daughter boards, 
 * There is a small ON/OFF switch on the underside of the FIO. Make sure that it is in the OFF position. If you didn't remember to do this  before attaching the FIO, it's accessible (barely!) on the assembled unit. If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function. 
  
 ![Image 42](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/042-FrontPlate1000px.jpg)  
-Caption: The tiny on-off switch on the underside of the FIO is just barely accessible once the FIO has been soldered in place  [NEED PHOTO] 
+Caption: The tiny on-off switch on the underside of the FIO is just barely accessible once the FIO has been soldered in place
 
 * Remove the SD card if it has been inserted  
 * Set the switches on the main board:  
@@ -509,6 +509,9 @@ Caption: Successful power-on test.  The battery is attached and the main screen 
 <a name="front-plate"></a>
 ## 1.4 Front Plate 
 
+![Image 37](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/077%20three_plates1000pxAnnotated%5Bnew%5D.jpg)  
+Caption: Front, back, and middle plates. Remove paper backing before installing.  
+
 There are three laser-cut acrylic plates: front, middle, and rear. Now is a good time to attach the front plate, to make it easier to handle the unit during the remaining steps. The front plate has the Safecast logo, the unit number, and cutouts for the display, GPS, and FIO. Remove the brown paper backing from the plate and attach it to the black plastic standoffs using four clear acrylic screws. 
 
 ![IMG_2415 042-FrontPlate](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/042-FrontPlate1000px.jpg)  
@@ -519,6 +522,9 @@ Caption: Front plate attached using four clear acrylic screws
 
 <a name="battery"></a>
 ## 1.5 Battery 
+
+![Image 73](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/073%20battery-compo011000px%5Bnew%5D.jpg)  
+Caption: Size comparison of 1200mAh (A, top) and 2000mAh (B, bottom) batteries.  
 
 The bGeigie Nano uses a 3.7V Lithium Polymer (Li-Po, Li-Poly) battery. The one included with your kit will probably have either a 1200 or 2000mAh rating. Attention: The battery is encased in a thin mylar membrane. If this is punctured, the battery can be hazardous, and fire can possibly result. Handle it carefully! To guard against this hazard a plastic protective sheet is provided, and foam tape is used to provide a protective buffer space between the battery and the other components.
 
@@ -601,7 +607,7 @@ Caption: The middle plate with two 5mm-long metal standoffs attached using screw
 
 * Position the iRover board on the standoffs, and attach it with two stainless steel screws inserted from the top. Make sure the side of the iRover with the 3-wire lead is on the bottom, and the thick red wire with the black connector on the top face is roughly centerline with the plate.
 
-![IMG_2475 053-MiddlePlateIroverIn](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/053-MiddlePlateIroverIn1000px.jpg)  
+![IMG_2475 053-MiddlePlateIroverIn](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/053-MiddlePlateIroverIn1000pxAnnotated%5Bnew%5D.jpg)  
 Caption: When attaching the iRover to the middle plate, the 3-wire lead must be routed through the notch as shown.
 
 * Place the middle plate over the black plastic corner standoffs, and slide the 3-wire lead onto the iRover connector on the main board. The red wire must be closest to the edge of the main board as shown in the photo. The clearance is a little tight so you may need to use needle-nose pliers or a similar tool.
@@ -700,14 +706,6 @@ Caption: Completed Nano, bottom view
 ![IMG_2521 068-NanoRight](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/068-NanoRight1000px.jpg)  
 Caption: Completed Nano, right side
 
-![IMG_2523 069-NanoLeft](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/069-NanoLeft1000px.jpg)  
-Caption: Completed Nano, left side
-
-![IMG_2525 070-NanoFrontEnd](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/070-NanoFrontEnd1000px.jpg)  
-Caption: Completed Nano, front end
-
-![IMG_2526 071-NanoBackEnd](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/071-NanoBackEnd1000px.jpg)  
-Caption: Completed Nano, back end
 
 <a href="#top">Back to top of page</a>
 ***
@@ -758,7 +756,7 @@ Here are a few additional options:
 In this conﬁguration, the bGeigie Nano is fully operational for most types of data gathering.
 
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/closed_front.jpg]]
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/01-%20Nano%2001b-800px%5Bnew%5D.jpg]]
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_bottom.jpg]]
 
