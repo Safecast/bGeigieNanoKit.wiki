@@ -1,7 +1,6 @@
 <a name="top"></a>
 ##  bGeigie Nano Assembly Manual v.7.0 (revised August 2018)
 For main board version 1.1r5a
-# THIS PAGE IS CURRENTLY BEING UPDATED AND EDITED
 
 ![](https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/064-NanoUpright1000px.jpg)
 
@@ -43,13 +42,18 @@ F: [FRONT MATERIAL](#front-material)
 
 &nbsp;    
 3.&nbsp;[Pelican Case](#pelican-case)  
-..  
-..  
-..  
-..  
-??.&nbsp;[Mounting](#mounting)  
 &nbsp;  
-??.&nbsp;[Notes](#notes)  
+
+4.&nbsp;[Additional Tests](#additional-tests)  
+>4.1. [Counter Function](#counter-function)  
+>4.2. [SD Card](#sd-card)  
+>4.3. [GPS Lock](#gps-lock)  
+>4.4. [Battery](#battery)  
+
+&nbsp;  
+5.&nbsp;[Mounting](#mounting)  
+&nbsp;  
+6.&nbsp;[Notes](#notes)  
 
 ----- 
 
@@ -59,9 +63,9 @@ F: [FRONT MATERIAL](#front-material)
 <a name="introduction"></a>
 ## F1 Introduction
 
-This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](http://blog.safecast.org/bgeigie-nano/). We're happy to be able to provide this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by hundreds Safecast volunteers and has revolutionized citizen-science-based radiation surveys. 
+This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](http://blog.safecast.org/bgeigie-nano/). We're happy to be able to provide this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by hundreds of Safecast volunteers and has revolutionized citizen-science-based radiation surveys. 
 
-The kit is an excellent tool for DIY learning. Assembly can take as little as 3-4 hours, depending on your level of skill and experience with electronics. Beginners should allot approximately eight hours.  
+The kit is an excellent tool for DIY learning. Assembly can take as little as 3-4 hours, depending on your level of skill and experience with electronics. Beginners should allow approximately eight hours.  
 
 For Nano Support: catch-all landing page [[http://nano.safecast.org/]]; these community-edited [[nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]]; the links on the home page of Safecast website http://blog.safecast.org/;  the [[Safecast Devices Discussions and Support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. Contact info@safecast.org. 
 
@@ -103,7 +107,7 @@ As with any project, take the time to prepare by gathering the necessary tools, 
 * Needle-nosed pliers
 * Nippers (for cutting component leads)
 
-The following may be necessary in addition:
+The following may be necessary for addition:
 *Clear acrylic nail polish (aka "nail top coat," without glitter) — To use as adhesive for attaching the protective screen to the sensor if necessary (see step  2.2.1 Sensor Screen)
 
 ___
@@ -141,7 +145,7 @@ Start by attaching four black plastic standoffs to the main board. Insert them i
 ## 1.1 Small Components 
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]]
-All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out. All leads must be close trimmed so that they project less than 1mm from the surface of the main board.
+All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out. All leads must be closely trimmed so that they project less than 1mm from the surface of the main board.
 
 ![IMG_2193 003-BentLeads](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/003-BentLeads%20copy1000px.jpg)  
 Caption: Component leads bent for ease of soldering
@@ -156,7 +160,7 @@ What is polarity and why should you care? Several types of electronic components
 <a name="resistors"></a>
 ### 1.1.1 Resistors 
 
-TThe kit contains 11 resistors (of six values, numbered R1-R10, R12), as listed in the Small Parts Placement Guide. Resistors have no polarity so either side can go in either orientation.
+The kit contains 11 resistors (of six values, numbered R1-R10, R12), as listed in the Small Parts Placement Guide. Resistors have no polarity so either side can go in either orientation.
 
 Pay close attention to the color ID stripes as listed on the placement guide. (Be especially careful not to confuse the 4.7k resistor, which has a red stripe, with the 47k one, which has an orange stripe).
 
@@ -179,7 +183,7 @@ The diode has polarity, so be careful to orient it correctly. The black stripe o
 While the capacitors in the photo are blue, the ones in your kit may be another color. They have two leads. These capacitors have no polarity and can be inserted in either orientation. Avoid bending the leads too far outward, which can split the capacitors in two.
 
 ### 1.1.2c LEDs ("COUNT"; "LOG/ALARM")
-There are two LEDs, one blue (for "COUNT") and one red (for "LOG/ALARM"). The "case" or “bulb” of  LEDs may be colored or may be clear. As of this writing most Nano kits are supplied with clear LEDs, with the red one marked in red with a marker pen. You can also try powering the LEDs up with a 3V battery to check.
+There are two LEDs, one blue (for "COUNT") and one red (for "LOG/ALARM"). The "case" or “bulb” of  LEDs may be colored or may be clear. As of this writing, most Nano kits are supplied with clear LEDs, with the red one marked in red with a marker pen. You can also try powering the LEDs up with a 3V battery to check.
 
 ![IMG_2218 010-LED-RedBlue](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/010-LED-RedBlue1000pxAnnotated.jpg)  
 Caption: The LED on the right is red, the one on the left is blue. The LEDs included in your kit may be slightly different so check them before installing.
@@ -196,7 +200,7 @@ Caption: LEDs properly installed
 
 ### 1.1.2d Transistor (T1)
 
-Place the transistor in the "T1" spot. It has three leads, which may need to be spread slightly in order to  ﬁt. Mount the transistor so that its shape matches the corresponding “D” shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram.
+Place the transistor in the "T1" spot. It has three leads, which may need to be spread slightly in order to ﬁt. Mount the transistor so that its shape matches the corresponding “D” shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram.
 
 ![IMG_2258 013-TransistorInstalled.](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/013-TransistorInstalled1000pxAnnotated.jpg)  
 Caption: Proper orientation for the transistor
@@ -212,7 +216,7 @@ There are four switches.
 ### 1.1.3a Dual DIP Switch (SW1) 
 The dual DIP switch dims the alarm indicators (i.e., turns the lights and sounds on or off; #1: Speaker "clicks" and small Blue LED “Count” blinks; #2: small Red LED “Log/Alarm”). [edit this?]
 
-— Place the switch in the "SW1" spot. It has four pins. Position the switch with the side labeled "ON" toward the top of board, aligned under the "SW1" label on the board. The switch must be oriented correctly in order for it to work. 
+— Place the switch in the "SW1" spot. It has four pins. Position the switch with the side labeled "ON" toward the top of the board, aligned under the "SW1" label on the board. The switch must be oriented correctly in order for it to work. 
 — Solder the switch in place.
 
 ### 1.1.3b Toggle Switch (S3)
@@ -353,7 +357,7 @@ NOTE: The FIO has a small switch on the underside which should be turned OFF bef
 ![IMG_2333 027-FIOwAngledHeaderIn](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/027-FIOwAngledHeaderIn1000pxAnnotated.jpg)  
 Caption: The Arduino FIO module with the 7-pin angled header in place.
 
-NOTE: For the straight headers, it is easiest to place them all without soldering, and then use the FIO itself as an alignment guide to ensue proper positioning. 
+NOTE: For the straight headers, it is easiest to place them all without soldering, and then use the FIO itself as an alignment guide to ensure proper positioning. 
 
 *  A 14-pin length of male header goes on the left side of the Fio outline on the main board, long pins down. 
 *  An 8-pin length of male header goes on the upper right side of the Fio outline, in holes A0 through A7, long pins down. 
@@ -387,7 +391,7 @@ The GPS module is also mounted mechanically using hardware before soldering it i
 ![IMG_2352 031- GPSspot](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/031-%20GPSspot1000pxAnnotated.jpg)  
 Caption: GPS module location. Note the two holes for the mounting hardware.
 
-* The GPS unit comes with a metal battery clip. It's not needed, and in fact can cause problems if it's installed, so it should be discarded.
+* The GPS unit comes with a metal battery clip. It's not needed, and in fact, can cause problems if it's installed, so it should be discarded.
 
 ![IMG_2355 032-GPSwClip](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/032-GPSwClip1000px.jpg)  
 Caption: GPS module showing the unused battery clip which may be discarded.
@@ -518,7 +522,7 @@ Caption: Front plate attached using four clear acrylic screws
 
 The bGeigie Nano uses a 3.7V Lithium Polymer (Li-Po, Li-Poly) battery. The one included with your kit will probably have either a 1200 or 2000mAh rating. Attention: The battery is encased in a thin mylar membrane. If this is punctured, the battery can be hazardous, and fire can possibly result. Handle it carefully! To guard against this hazard a plastic protective sheet is provided, and foam tape is used to provide a protective buffer space between the battery and the other components.
 
-Charging the new battery full with the first use is recommended. The percentage of battery charge appears in the startup screen and a graphic indicator is displayed in the bottom right during use.The 1200mAh battery will give 24-30 hours of use on a full charge, while the 2000mAh type will give over 40 hours. Recharging is via a cable between the miniUSB port on bottom of the Fio to a USB on a computer or a correctly rated miniUSB recharger (such as https://www.sparkfun.com/products/10401).   (Do not connect a miniUSB cable from a power-ON USB source without first turning Power OFF on the Nano.) Replace a broken or worn-out battery with one with the same voltage rating. If higher-voltage batteries are used the Nano charge circuit may overheat. 
+Charging the new battery full with the first use is recommended. The percentage of battery charge appears in the startup screen and a graphic indicator is displayed in the bottom right during use. The 1200mAh battery will give 24-30 hours of use on a full charge, while the 2000mAh type will give over 40 hours. Recharging is via a cable between the miniUSB port on the bottom of the Fio to a USB on a computer or a correctly rated miniUSB recharger (such as https://www.sparkfun.com/products/10401).   (Do not connect a miniUSB cable from a power-ON USB source without first turning Power OFF on the Nano.) Replace a broken or worn-out battery with one with the same voltage rating. If higher-voltage batteries are used the Nano charge circuit may overheat. 
 
 ![IMG_2422 043-Battery](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/043-Battery1000px.jpg)  
 Caption: Battery. This one is 1200mAh, Your kit may contain a slightly different type.
@@ -538,7 +542,7 @@ Left: First layer of tape. Four pieces attached at the corners of the battery.
 Center: The plastic battery protector sheet trimmed so it’s larger than the battery by about 5mm on all sides, then attached to the first layer of tape.
 Right: Second layer of tape, again four pieces attached at the corners.
 
-* Attaching the battery to the main board: The battery will align with the large white Safecast logo on the rear side of the main board. The battery lead should extend from the bottom, towards the side with the connectors. Peel the paper backing from the tape, carefully position the batter, and press it into place.
+* Attaching the battery to the main board: The battery will align with the large white Safecast logo on the rear side of the main board. The battery lead should extend from the bottom, towards the side with the connectors. Peel the paper backing from the tape, carefully position the batter and press it into place.
 
 ![IMG_2448 046-BatteryToPCB](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/046-BatteryToPCB1000px.jpg)  
 Caption: Left: The battery should be positioned above the Large white Safecast logo on the rear of the main board. The battery lead should extend from the bottom.
@@ -646,8 +650,7 @@ Caption: Placement of the cathode wire into the small hole in the iRover
 ![IMG_2495 059-AnodeIn](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/059-AnodeIn1000pxAnnotated.jpg)  
 Caption: Cathode wire soldered in place, and anode wire connected with shrink tubing slid into place.
 
-![IMG_2500 060-SensorComplete]
-(https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/060-SensorComplete1000px.jpg)  
+![IMG_2500 060-SensorComplete](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/060-SensorComplete1000px.jpg)  
 Caption: Sensor installed.
 
 ![IMG_2504 061-ShrinkTubing](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/061-ShrinkTubing1000px.jpg)  
@@ -656,8 +659,7 @@ Caption: The tubing can be shrunk using a heat gun or a lighter. Either way care
 
 <a name="sensor-screen-attachment"></a>
 ### 2.2.1 Sensor Screen Attachment 
-![]
-(https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg) [Rename photo]
+![Rename photo](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg)
 
 The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. It can also easily be removed later if needed by using nail polish remover. 
 
@@ -765,34 +767,40 @@ In this conﬁguration, the bGeigie Nano is fully operational for most types of 
 <a href="#top">Back to top of page</a>
 ***
 ***
- 
 
-***
-***
- 
-### Additional Tests 
+<a name="additional-tests"></a>
+# 4 Additional Tests 
 
-#### Counter Function 
+<a name="counter-function"></a>
+## 4.1 Counter Function 
 
 To test the counter function with the sensor disconnected, use a knife blade or other small piece of metal to make a brief connection between the plus and middle pins on the triple-connector. The blue COUNT LED should light up, the speaker should click softly, and the display should show counts each time the pins are touched. 
 
 If the blue LED doesn't blink, it was probably installed with the polarity reversed. Another possibility is that the polarity of the diode (D1) is wrong. Remove and solder those components again if necessary. 
- 
-#### SD Card  
+
+<a name="sd-card"></a>
+## 4.2 SD Card  
 
 1. Because the SD card is only detected at startup, switch the power off ﬁrst.  
 2. Insert the SD card.
 3. When the unit powers up, a date/time reading should appear at the bottom of the left column (replacing NO SD CAD), but it will not be correct until the GPS has locked. 
 
-#### GPS Lock
+<a name="gps-lock"></a>
+## 4.3 GPS Lock
 
 Test the GPS lock by putting the unit near a window while it's powered on. After a few minutes, the "No GPS" indicator will change to indicate the number of satellites it has locked to (e.g., "4 [upcaret]"). A height reading should also appear (e.g., "3m"). Since firmware version 1.3.0, Nano initiates a GPS reset procedure when there's no SD card inserted at boot time. To test the GPS lock, make sure you've inserted the SD card first. See the bGeigie Nano [Operational Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/Operations-Manual) for more information.
 
-#### Battery
+<a name="battery"></a>
+## 4.4 Battery
 
 To test charging the battery, attach a mini-USB cable to the Fio, then to a computer or USB charger. A yellow charge light should glow visibly underneath the Fio. The light will go out when the battery is fully charged. 
 
-# Mounting
+<a href="#top">Back to top of page</a>
+***
+***
+
+<a name="mounting"></a>
+# 5 Mounting
 
 **Mobile Sensor** 
 
@@ -817,10 +825,12 @@ See the photos and YouTube video listed below to learn more about extra options 
 
 To mount the Nano in the snow, see [http://blog.safecast.org/2012/02/measuring-radiation-in-snow/](http://blog.safecast.org/2012/02/measuring-radiation-in-snow/) 
 
+<a href="#top">Back to top of page</a>  
 ***
 ***
 
-# Notes
+<a name="notes"></a>
+# 6 Notes
 
 Schematics are available in Eagle format in the [[Safecast GitHub repository|https://github.com/Safecast/bGeigieNanoKit/tree/master/hardware]].
 
