@@ -430,7 +430,7 @@ Caption: 10mm metal standoffs in place.
 * Insert the long pins of an 8-pin male header into the 8-pin female header. Then insert the female header pins into the main board. Do not solder yet.
 
 ![Image 38](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/038-DisplayHeaderMod1000pxAnnotated.jpg)  
-[Image: 038 NEED PHOTO]
+
 Caption: 8-pin male header and 8-pin female header assembled and in place.
 
 * Align the display module with the protruding header pins and the standoffs, and screw in place using two stainless steel screws. Do not tighten the screws yet.
@@ -448,7 +448,7 @@ Caption: Removing the black plastic portion of the 8-pin male header attached to
 
 * Reattach the display module using screws as before.
 
-_[Image to be added]_  
+[Image: 038 NEED PHOTO]
 Caption: When the black plastic portion of the male header is removed, the assembly will look like this. Note: In this photo the mounting screws have not yet been replaced.
 
 <a href="#top">Back to top of page</a>
@@ -758,9 +758,7 @@ In this conﬁguration, the bGeigie Nano is fully operational for most types of 
 
 [[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/01-%20Nano%2001b-800px%5Bnew%5D.jpg]]
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_bottom.jpg]]
 
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side2.jpg]]
 
 <a href="#top">Back to top of page</a>
 ***
