@@ -193,7 +193,7 @@ LEDs have polarity and must be oriented the proper way. One lead is longer than 
 
 — Place the blue LED in the "COUNT" spot 
 — Place the red LED in the "LOG/ALARM" spot
-
+  
 ![IMG_2223 011-LEDsInstalled](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/011-LEDsInstalled1000pxAnnotated.jpg)  
 Caption: LEDs properly installed
 
@@ -202,7 +202,7 @@ Caption: LEDs properly installed
 
 Place the transistor in the "T1" spot. It has three leads, which may need to be spread slightly in order to ﬁt. Mount the transistor so that its shape matches the corresponding “D” shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram.
 
-![IMG_2258 013-TransistorInstalled.](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/013-TransistorInstalled1000pxAnnotated.jpg)  
+![IMG_2258 013-TransistorInstalled.] (https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/013-TransistorInstalled1000pxAnnotated.jpg)  
 Caption: Proper orientation for the transistor
 
 <a name="switches"></a>
@@ -449,7 +449,7 @@ Caption: Removing the black plastic portion of the 8-pin male header attached to
 * Reattach the display module using screws as before.
 
 ![Image 38](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/038-DisplayHeaderMod1000pxAnnotated.jpg)  
-Caption: When the black plastic portion of the male header is removed, the assembly will look like this. Note: In this photo the mounting screws have not yet been replaced. (THIS PHOTO HAS BLACK PLASTIC PORTION)  
+Caption: When the black plastic portion of the male header is removed, the assembly will look like this. Note: In this photo the mounting screws have not yet been replaced.
 
 <a href="#top">Back to top of page</a>
 ***
@@ -629,8 +629,8 @@ Caption: The middle plate with the iRover correctly mounted, and the plate attac
 The pancake GM (Geiger-Müller) sensor is very delicate. Take care to protect the sensor membrane during the assembly process! Most bGeigie Nano kits are provided with a protective mesh screen already attached. If the one in your kit has not yet been attached, please complete section 2.2.1 Sensor Screen Attachment below before continuing.
 
 
-[Image: <   055 >] NEED PHOTO
-Caption: GM pancake sensor with protective mesh screen attached.
+[Image 055 PHOTO TO BE INSERTED]  
+Caption: GM pancake sensor with a protective mesh screen attached.
 
 Once the sensor has been connected to the battery it also presents an electric shock risk (about 500 volts! Yow!), so be very careful about touching it. Especially the iRover connection where the bare wire is soldered. Also take care not to let the bare wire touch the silver metal connector. The included shrink tubing is to help prevent that.
 
@@ -705,7 +705,15 @@ Caption: Completed Nano, bottom view
 
 ![IMG_2521 068-NanoRight](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/068-NanoRight1000px.jpg)  
 Caption: Completed Nano, right side
+  
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/070-NanoFrontEnd1000px%5Bnew%5D.jpg]]  
+Caption: Completed Nano, front end
 
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/071-NanoBackEnd1000px%5Bnew%5D.jpg]]   
+Caption: Completed Nano, back end  
+  
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/069-NanoLeft1000px%5Bnew%5D.jpg]]  
+Caption: Completed Nano, left side
 
 <a href="#top">Back to top of page</a>
 ***
@@ -758,14 +766,8 @@ In this conﬁguration, the bGeigie Nano is fully operational for most types of 
 
 [[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/01-%20Nano%2001b-800px%5Bnew%5D.jpg]]  
   
-[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/070-NanoFrontEnd1000px%5Bnew%5D.jpg]]  
-  
-[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/071-NanoBackEnd1000px%5Bnew%5D.jpg]]   
-  
-[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/069-NanoLeft1000px%5Bnew%5D.jpg]]  
-
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_bottom.jpg]]	
-
+  
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side2.jpg]]  
 
 <a href="#top">Back to top of page</a>
@@ -809,7 +811,7 @@ To test charging the battery, attach a mini-USB cable to the Fio, then to a comp
 **Mobile Sensor** 
 
 When the Nano is mobile, the log mode display also shows height (m), distance traversed (km), and duration of measurement (hh:mm). 
-
+  
 **Car** 
 
 To mount the Nano in a car, close the window on the straps. Tie the straps to an interior anchor or inside bar, or hang them over the window. Tie the strap to an anchor, rather than relying on the window lock.
