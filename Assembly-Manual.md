@@ -293,7 +293,7 @@ Caption:  Front side view of Main Board (PCB) with all small components installe
 
 ### Overview:
 
-[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/v1.0r3_placement%20guide%20large%20parts.jpg]  
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/v1.0r3_placement%20guide%20large%20parts.jpg]]  
 Caption: Placement guide for daughter boards and headers (Board version may be an earlier version but the component placement remains the same).
 
 The bGeigie Nano uses several daughter boards (sometimes called “breakouts” or “shields”), including  the OpenLog memory unit, the Arduino FIO processor, the GPS module, and the OLED display. These are attached to the main board with headers, which are long black plastic components with metal pins or legs. Headers are provided in three types (male straight, male angled, and female straight) and several lengths. Most of them need to be cut to the needed length. In many cases they can be easily snapped to the right length, but in some cases a cutting tool such as a knife or nippers may be needed. 
@@ -764,11 +764,7 @@ Here are a few additional options:
 In this conﬁguration, the bGeigie Nano is fully operational for most types of data gathering.
 
 
-[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/01-%20Nano%2001b-800px%5Bnew%5D.jpg]]  
-  
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_bottom.jpg]]	
-  
-[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/bGeigie_Nano_side2.jpg]]  
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/01-%20Nano%2001b-800px%5Bnew%5D.jpg]]   
 
 <a href="#top">Back to top of page</a>
 ***
