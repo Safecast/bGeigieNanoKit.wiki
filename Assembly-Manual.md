@@ -2,7 +2,9 @@
 ##  bGeigie Nano Assembly Manual v.7.0 (revised August 2018)
 For main board version 1.1r5a
 
-![](https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/064-NanoUpright1000px.jpg)
+<p align="center">
+<img width="90%" src="https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/064-NanoUpright1000px.jpg">
+</p>
 
 # Table of Contents
 F: [FRONT MATERIAL](#front-material)
@@ -78,7 +80,8 @@ This version of the manual reflects changes appropriate for Nano main board vers
 
 <p align="center">
 <img width="500" height="750" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/000-MainBoardReverseAnnotated1000px%5Bnew%5D.jpg">  
-  
+</p>  
+<p align="center">
 Caption: Main Board (PCB) reverse side with board version number highlighted.
 </p>
 
@@ -121,7 +124,7 @@ ___
 
 The parts come in several smaller bags. 
 
-— Identify, count, and check the parts against the Parts List wiki page.[ https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List] 
+— Identify, count, and check the parts against the Parts List wiki page at [https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List)
 — You can also check them against the placement diagrams in this manual and relevant photos.
 — If parts are missing or damaged, please contact us at info@safecast.org.[link]
 — Carefully open the sensor box and check to see if the protective screen is attached. If not, go to 2.2.1 Sensor Screen.
@@ -133,8 +136,8 @@ The parts come in several smaller bags.
 # 1 Main Board (PCB) 
 <p align="center">
 <img width="500" height="750" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/001-MainBoardFront1000px%5Bnew%5D.jpg">  
+</p>  
 
-</p>
 Nearly all of the components attach to the main board (PCB). Consult the Large Parts, Small Parts, and Back Parts placement diagrams below for help with placing parts.
 
 While we suggest starting with the components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all of the components first and then solder them, while others prefer to place and solder one component at a time.
@@ -149,17 +152,18 @@ Start by attaching four black plastic standoffs to the main board. Insert them i
 ## 1.1 Small Components 
 
 <p align="center">
-<img width="1500" height="650" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/1.1r5x_smallcomponentsV01.jpg">  
+<img width="1300" height="550" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/1.1r5x_smallcomponentsV01.jpg">  
 </p>
 
 All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out. All leads must be closely trimmed so that they project less than 1mm from the surface of the main board.
 <p float="left" align="center">
-  <img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/003-BentLeads%20copy1000px.jpg" width="475" />
-  <img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/004-NippedLeads1000pxAnnotated.jpg" width="475" /> 
+  <img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/003-BentLeads%20copy1000px.jpg" width="550" />
+  <img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/004-NippedLeads1000pxAnnotated.jpg" width="550" /> 
 </p>
- 
-Left: Component leads bent for ease of soldering  
-Right: Component leads properly nipped to less than 1mm height.
+
+<p align="center">
+<b>Top</b>: Component leads bent for ease of soldering; <b>Bottom</b>: Component leads properly nipped to less than 1mm height.
+</p>  
 
 
 ####POLARITY NOTE:
@@ -176,7 +180,8 @@ Double-check for correct placement against the diagram before you solder. If in 
 
 <p align="center">
 <img width="500" height="750" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/008-PCB-ResistorsIn1000px.jpg">  
-  
+</p>
+<p align="center">
 Caption: Main Board (PCB) with all resistors installed
 </p>
 
@@ -184,8 +189,9 @@ Caption: Main Board (PCB) with all resistors installed
 
 <p align="center">
 <img width="850" height="200" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/006-SmallComponents011000px.jpg">  
-  
-Caption: Small components: diode, capacitors, LEDs, transistor
+</p>
+<p align="center">
+Caption: Small components: diode, capacitors, LEDs, transistor  
 </p>
 
 ### 1.1.2a Diode (D1)
@@ -199,7 +205,8 @@ There are two LEDs, one blue (for "COUNT") and one red (for "LOG/ALARM"). The "c
 
 <p align="center">
 <img width="600" height="650" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/010-LED-RedBlue1000pxAnnotated.jpg">  
-  
+</p>
+<p align="center">
 Caption: The LED on the right is red, the one on the left is blue. The LEDs included in your kit may be slightly different so check them before installing.
 </p> 
 
@@ -207,22 +214,31 @@ LEDs have polarity and must be oriented the proper way. One lead is longer than 
 
 — Place the blue LED in the "COUNT" spot 
 — Place the red LED in the "LOG/ALARM" spot
-  
-![IMG_2223 011-LEDsInstalled](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/011-LEDsInstalled1000pxAnnotated.jpg)  
-Caption: LEDs properly installed
 
+<p align="center">
+<img width="65%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/011-LEDsInstalled1000pxAnnotated.jpg">
+</p>
+<p align="center">
+Caption: LEDs properly installed
+</p>
 
 ### 1.1.2d Transistor (T1)
 
 Place the transistor in the "T1" spot. It has three leads, which may need to be spread slightly in order to ﬁt. Mount the transistor so that its shape matches the corresponding “D” shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram.
 
-![IMG_2258 013-TransistorInstalled.](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/013-TransistorInstalled1000pxAnnotated.jpg)  
-Caption: Proper orientation for the transistor
+<p align="center">
+<img width="65%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/013-TransistorInstalled1000pxAnnotated.jpg">
+</p>
+<p align="center">
+Caption: Proper orientation for the transistor  
+</p>
 
 <a name="switches"></a>
 ## 1.1.3 Switches 
 
-![005-SmallComponents02b](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/005-SmallComponents02b1000px.jpg)  
+<p align="center">
+<img width="95%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/005-SmallComponents02b1000px.jpg">
+</p>
 
 There are four switches.
 
@@ -249,11 +265,19 @@ The function of the push button switch is user assignable, optional, and not cur
 
 NOTE: The push button switch provided with your kit may be one of several different types. Some have four leads, others have two. Switches that have four legs can easily fit in a vertical orientation (switch facing up). With switches that have two long leads, it's helpful to bend the switch over for clearance, inserted into the two holes away from the board edge. Those that have two short leads also should be inserted into the two holes away from the board edge. 
 
-![IMG_2204 007-PushSwitches](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/007-PushSwitches1000px.jpg)  
+<p align="center">
+<img width="90%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/007-PushSwitches1000px.jpg">
+</p>
+<p align="center">
 Caption: Your kit may include one of these three types of push button switches, or another type.
+</p>
 
-![IMG_2211 009-2pinPushSwitch](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/009-2pinPushSwitch1000pxAnnotated.jpg)  
+<p align="center">
+<img width="90%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/009-2pinPushSwitch1000pxAnnotated.jpg">
+</p>
+<p align="center">
 Caption: Proper orientation of a two-pin push button switch
+</p>
 
 — Place the push button switch in the "Fn" spot and solder in place.
 
@@ -294,7 +318,7 @@ Caption: Proper solder joints for the iRover Connector.
 After you've installed all of the small components, the top of the main board should look like this:
 
 
-[image: <IMG_2290 020-SmallComponentsIn.jpg>]  
+[Image Small components IN - To be inserted]  
 Caption:  Front side view of Main Board (PCB) with all small components installed.
 
 
