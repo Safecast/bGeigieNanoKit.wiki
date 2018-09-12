@@ -478,7 +478,8 @@ Caption: 8-pin male header and 8-pin female header assembled and in place.
 
 The display should be functional at this point, but because there are slight high differences between the headers and the standoffs we prefer to improve the fit as follows. This is optional.
 
-OPTIONAL STEP
+OPTIONAL STEP!
+
 IT MUST BE DONE CAREFULLY TO AVOID BENDING THE HEADER PINS.
 IF YOU ARE NOT FULLY CONFIDENT OF YOUR SKILLS DO NOT ATTEMPT IT.
  
