@@ -1,6 +1,6 @@
 <a name="top"></a>
 ##  bGeigie Nano Assembly Manual v.7.0 (revised August 2018)
-For main board version 1.1r5a
+**For main board version 1.1r5a**
 
 <p align="center">
 <img width="90%" src="https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/064-NanoUpright1000px.jpg">
@@ -39,6 +39,8 @@ F: [FRONT MATERIAL](#front-material)
 2.&nbsp;[MIDDLE PLATE](#middle-plate)
 >2.1. [iRover](#irover)  
 >2.2. [Sensor](#sensor)  
+>>2.2.1 [Sensor Screen Attachment](#sensor-screen-attachment)  
+>  
 >2.3. [Function Test](#function-test)  
 >2.4. [Bottom Plate](#bottom-plate)  
 
@@ -93,7 +95,7 @@ Overall, the assembly process is very similar previous versions, but the order o
 ### Before You Start: 
 Note that the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured. Should this occur, it will damage the tube irreparably. We recommend that you leave the pancake sensor in the box until you're ready to attach it. 
 
-IMPORTANT: Some bGeigie Nano kits are provided with a protective mesh screen already attached. Check the sensor in your kit now before you begin building. If the protective mesh screen has not yet been attached, please complete section 2.2.1 Sensor Screen Attachment below before continuing.
+IMPORTANT: Some bGeigie Nano kits are provided with a protective mesh screen already attached. Check the sensor in your kit now before you begin building. If the protective mesh screen has not yet been attached, please complete [section 2.2.1 Sensor Screen Attachment](#sensor-screen-attachment) below before continuing.
 
 As with any project, take the time to prepare by gathering the necessary tools, clearing space, reading the manual, and turning off distractions before you start.
  
@@ -113,7 +115,7 @@ As with any project, take the time to prepare by gathering the necessary tools, 
 * Nippers (for cutting component leads)
 
 The following may be necessary for addition:
-*Clear acrylic nail polish (aka "nail top coat," without glitter) — To use as adhesive for attaching the protective screen to the sensor if necessary (see step  2.2.1 Sensor Screen)
+*Clear acrylic nail polish (aka "nail top coat," without glitter) — To use as adhesive for attaching the protective screen to the sensor if necessary (see step  [2.2.1 Sensor Screen Attachment](#sensor-screen-attachment))
 
 ___
 
@@ -127,7 +129,7 @@ The parts come in several smaller bags.
 — Identify, count, and check the parts against the Parts List wiki page at [https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List)
 — You can also check them against the placement diagrams in this manual and relevant photos.
 — If parts are missing or damaged, please contact us at info@safecast.org.[link]
-— Carefully open the sensor box and check to see if the protective screen is attached. If not, go to 2.2.1 Sensor Screen.
+— Carefully open the sensor box and check to see if the protective screen is attached. If not, go to [2.2.1 Sensor Screen Attachment](#sensor-screen-attachment).
 
 ***  
 ***
@@ -320,7 +322,7 @@ The iRover connector is installed on the rear side of the main board. It connect
 Temporarily attach the plug of the three-wire lead to a 3-pin angled header. This will help maintain the proper angle of the header and make it easier to handle. The three-pin angled header must be inserted from the rear side of the main board in the position labeled with a diagram and “+p-” and can be soldered from either side of the board. It might be easier to solder it in place on the rear side first, before flipping the board over, for ease of handling. Note that the iRover connector must be attached before attaching the OpenLog, which fits near it on the front side of the main board.
 
 <p align="center">
-<img width="75%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/015-TripleConnectorHoles1000pxAnnotated.jpg">  
+<img width="90%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/015-TripleConnectorHoles1000pxAnnotated.jpg">  
 </p>
 <p align="center">
 Caption: The iRover Connector is installed on the back of the board in the position indicated by this diagram.
@@ -329,7 +331,7 @@ Caption: The iRover Connector is installed on the back of the board in the posit
 &nbsp;  
 
 <p align="center">
-<img width="75%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/016-TripleConnectorWithLead1000pxAnnotated.jpg">  
+<img width="90%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/016-TripleConnectorWithLead1000pxAnnotated.jpg">  
 </p>
 <p align="center">
 Caption: The three-wire lead temporarily attached to a 3-pin angled header for ease of positioning.
@@ -338,7 +340,7 @@ Caption: The three-wire lead temporarily attached to a 3-pin angled header for e
 &nbsp;  
 
 <p align="center"> 
-<img width="75%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/017%20TripleConnectorInPlace1000pxAnnotated.jpg"> 
+<img width="90%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/017%20TripleConnectorInPlace1000pxAnnotated.jpg"> 
 </p>
 <p align="center"> 
 Caption: The iRover Connector in place.
@@ -347,7 +349,7 @@ Caption: The iRover Connector in place.
 &nbsp;  
 
 <p align="center"> 
-<img width="75%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/018-TripleConnectorSolder011000pxAnnotated.jpg"> 
+<img width="90%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/018-TripleConnectorSolder011000pxAnnotated.jpg"> 
 </p> 
 <p align="center">
 Caption: Solder joints for the iRover Connector for ease of handling
@@ -356,7 +358,7 @@ Caption: Solder joints for the iRover Connector for ease of handling
 &nbsp;  
 
 <p align="center"> 
-<img width="75%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/019-TripleConnectorSolder021000pxAnnotated.jpg"> 
+<img width="90%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/019-TripleConnectorSolder021000pxAnnotated.jpg"> 
 </p> 
 <p align="center"> 
 Caption: Proper solder joints for the iRover Connector.
@@ -654,7 +656,9 @@ L. A small blue LED on the OpenLog light should blink
 
 This completes the basic test. The following steps describe additional tests: 
 
-![IMG_2410 041-PowerOnSuccess](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/041-PowerOnSuccess1000px.jpg)
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/041-PowerOnSuccess1000px.jpg">
+</p>
 <p align="center">
 Caption: Successful power-on test.  The battery is attached and the main screen is being displayed.
 </p>
@@ -770,7 +774,7 @@ Overview: Two important components, the iRover power supply and the sensor, are 
 ## 2.1 iRover 
 
 (The iRover is the controller board and HV (high voltage) supply for the pancake sensor) 
-The iRover is attached to the middle plate using 5mm-long metal standoffs and screws. Before this can be done, however, the three-wire lead (used as a placement guide for the iRover connector in step 1.1.5) mist be soldered to the iRover. Most iRovers currently supplied have three small holes for this connection. Others, however, may have three small pins or metal bumps. We will show the procedure for iRovers with three holes. If the type included in your kit is different, everything other than the solder connections themselves will be the same.
+The iRover is attached to the middle plate using 5mm-long metal standoffs and screws. Before this can be done, however, the three-wire lead (used as a placement guide for the iRover connector in step [1.1.5 iRover Connector](#irover-connector)) mist be soldered to the iRover. Most iRovers currently supplied have three small holes for this connection. Others, however, may have three small pins or metal bumps. We will show the procedure for iRovers with three holes. If the type included in your kit is different, everything other than the solder connections themselves will be the same.
 
 * The “front” of the iRover has a thick red wire sticking out of it. The 3-wire lead will be attached from the opposite (rear) side. Locate the three holes on the rear side.
 
@@ -833,7 +837,7 @@ Caption: The middle plate with the iRover correctly mounted, and the plate attac
 <a name="sensor"></a>
 ## 2.2 Sensor 
 	
-The pancake GM (Geiger-Müller) sensor is very delicate. Take care to protect the sensor membrane during the assembly process! Most bGeigie Nano kits are provided with a protective mesh screen already attached. If the one in your kit has not yet been attached, please complete section 2.2.1 Sensor Screen Attachment below before continuing.
+The pancake GM (Geiger-Müller) sensor is very delicate. Take care to protect the sensor membrane during the assembly process! Most bGeigie Nano kits are provided with a protective mesh screen already attached. If the one in your kit has not yet been attached, please complete section [2.2.1 Sensor Screen Attachment](#sensor-screen-attachment) below before continuing.
 
 
 [Image 055 PHOTO TO BE INSERTED]  
@@ -954,28 +958,36 @@ Caption: Completed Nano, bottom view
 &nbsp;  
 &nbsp;  
 
-![IMG_2521 068-NanoRight](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/068-NanoRight1000px.jpg)
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/068-NanoRight1000px.jpg">
+</p>
 <p align="center">
 Caption: Completed Nano, right side
 </p>
 &nbsp;  
 &nbsp;  
 
-[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/070-NanoFrontEnd1000px%5Bnew%5D.jpg]]
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/070-NanoFrontEnd1000px%5Bnew%5D.jpg">
+</p>
 <p align="center">
 Caption: Completed Nano, front end
 </p>
 &nbsp;  
 &nbsp;  
 
-[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/071-NanoBackEnd1000px%5Bnew%5D.jpg]]
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/071-NanoBackEnd1000px%5Bnew%5D.jpg">
+</p>
 <p align="center">
 Caption: Completed Nano, back end  
 </p>
 &nbsp;  
 &nbsp;  
 
-[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/069-NanoLeft1000px%5Bnew%5D.jpg]]
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/069-NanoLeft1000px%5Bnew%5D.jpg">
+</p>
 <p align="center">
 Caption: Completed Nano, left side
 </p>
@@ -1036,8 +1048,9 @@ Here are a few additional options:
 
 In this conﬁguration, the bGeigie Nano is fully operational for most types of data gathering.
 
-
-[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/01-%20Nano%2001b-800px%5Bnew%5D.jpg]]
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/01-%20Nano%2001b-800px%5Bnew%5D.jpg">
+</p>
 &nbsp;  
 &nbsp;  
 
