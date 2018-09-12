@@ -476,7 +476,13 @@ Caption: 8-pin male header and 8-pin female header assembled and in place.
 
 ![IMG_2404 039-OLEDscrews.](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/039-OLEDscrews1000px.jpg)  
 
-The display should be functional at this point, but because there are slight high differences between the headers and the standoffs we prefer to improve the fit as follows. This is optional, and involves removing the black plastic portion of the 8-pin male header attached to the OLED display module.
+The display should be functional at this point, but because there are slight high differences between the headers and the standoffs we prefer to improve the fit as follows. This is optional.
+
+OPTIONAL STEP
+IT MUST BE DONE CAREFULLY TO AVPOID BENDING THE HEADER PINS.
+IF YOU ARE NOT FULLY CONFIDENT OF YOUR SKILLS DO NOT ATTEMPT IT.
+ 
+This optional step involves removing the black plastic portion of the 8-pin male header attached to the OLED display module. This will allow the OLED display module to seat properly.
 
 * Remove the display and turn it over. The 8-pin male header should have been soldered to the display at this point and remain attached. Using needle-nosed pliers, nippers, or a similar tool carefully pry the black plastic piece away from the display until it is free.
 
@@ -488,6 +494,7 @@ Caption: Removing the black plastic portion of the 8-pin male header attached to
 ![Image 38](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/038-DisplayHeaderMod1000pxAnnotated.jpg)  
 Caption: When the black plastic portion of the male header is removed, the assembly will look like this. Note: In this photo the mounting screws have not yet been replaced.
 
+END OF OPTIONAL STEP
 <a href="#top">Back to top of page</a>
 ***
 
