@@ -221,7 +221,7 @@ LEDs have polarity and must be oriented the proper way. One lead is longer than 
 — Place the red LED in the "LOG/ALARM" spot
 
 <p align="center">
-<img width="65%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/011-LEDsInstalled1000pxAnnotated.jpg">
+<img width="75%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/011-LEDsInstalled1000pxAnnotated.jpg">
 </p>
 <p align="center">
 Caption: LEDs properly installed
@@ -233,7 +233,7 @@ Caption: LEDs properly installed
 Place the transistor in the "T1" spot. It has three leads, which may need to be spread slightly in order to ﬁt. Mount the transistor so that its shape matches the corresponding “D” shape on the board, with the ﬂat side of the case aligned with the ﬂat side of the diagram.
 
 <p align="center">
-<img width="65%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/013-TransistorInstalled1000pxAnnotated.jpg">
+<img width="75%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/013-TransistorInstalled1000pxAnnotated.jpg">
 </p>
 <p align="center">
 Caption: Proper orientation for the transistor  
@@ -574,7 +574,7 @@ Caption: 8-pin male header and 8-pin female header assembled and in place.
 
 * Align the display module with the protruding header pins and the standoffs, and screw in place using two stainless steel screws. Do not tighten the screws yet.
 
-* Solder the female header pins to the the main board from the rear side, and the male header pins to the display module from the top. The display will be easily removable. 
+* Solder the female header pins to the main board from the rear side, and the male header pins to the display module from the top. The display will be easily removable. 
 
 ![IMG_2404 039-OLEDscrews.](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/039-OLEDscrews1000px.jpg)  
 
@@ -597,13 +597,14 @@ Caption: Removing the black plastic portion of the 8-pin male header attached to
 
 * Reattach the display module using screws as before.
 
-![Image 38](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/038-DisplayHeaderMod1000pxAnnotated.jpg)
+![Image 38](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/038-DisplayHeaderMod1000pxAnnotatedScrews02%5Bnew%5D.jpg)
 <p align="center">
 Caption: When the black plastic portion of the male header is removed, the assembly will look like this. Note: In this photo the mounting screws have not yet been replaced.
 </p>
 &nbsp;  
 
-END OF OPTIONAL STEP
+END OF OPTIONAL STEP  
+
 <a href="#top">Back to top of page</a>
 ***
 
