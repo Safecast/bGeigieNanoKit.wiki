@@ -931,7 +931,7 @@ Caption: Sensor installed.
 &nbsp;  
 &nbsp;  
 <p align="center">
-<img height="800" width="750" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/061-ShrinkTubing1000px.jpg">
+<img height="500" width="360" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/061-ShrinkTubing1000px.jpg">
 </p>
 <p align="center">
 RESIZE
