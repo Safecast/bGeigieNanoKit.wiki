@@ -1151,9 +1151,11 @@ To test charging the battery, attach a mini-USB cable to the Fio, then to a comp
 
 As described above, the bGeigie Nano can be used in LOG mode (toggle switch down) for mobile mapping of radiation, or in SURVEY mode (toggle switch up) for measuring surface radiation etc. It must be in LOG mode with a GPS signal lock in order to generate radiation map data that can be uploaded to the Safecast database ([api.safecast.org](api.safecast.org)). By far the most common use is to log data with the Nano attach to a vehicle. The short video linked below explains how to use the two modes, attach the nano to a car, etc.. 
 
-* <a href="https://vimeo.com/95469769">Click here for "How to use bGeigie Nano" video</a>  
+* <a href="https://blog.safecast.org/devices/nano/">Bgeigie Nano Quick Start Guide</a>
 
-* <a href="https://github.com/Safecast/bGeigieNanoKit/wiki/Operations-Manual">A detailed user manual can be found here</a>  
+* <a href="https://vimeo.com/95469769">"How to use bGeigie Nano" video</a>  
+
+* <a href="https://github.com/Safecast/bGeigieNanoKit/wiki/Operations-Manual">A detailed user manual</a>  
 
 <a href="#top">Back to top of page</a>  
 ***
@@ -1164,11 +1166,4 @@ As described above, the bGeigie Nano can be used in LOG mode (toggle switch down
 
 Schematics are available in Eagle format in the [[Safecast GitHub repository|https://github.com/Safecast/bGeigieNanoKit/tree/master/hardware]].
 
-***CONGRATULATIONS!*** Report your build in the Devices discussion group. Help in Safecast efforts. Make good, safe use of this new tool. Enjoy!
-
-P.S. - How long did your build take? Click on the photo for Peter Blakely's time-lapse video, ["bGeigie Nano assembly in 2 min"](http://vimeo.com/62926075). 
-
 <a href="#top">Back to top of page</a>
-
-Pictures to be used:
-https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/sensor.jpg
