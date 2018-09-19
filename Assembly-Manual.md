@@ -879,12 +879,16 @@ Caption: The middle plate with the iRover correctly mounted, and the plate attac
 The pancake GM (Geiger-Müller) sensor is very delicate. Take care to protect the sensor membrane during the assembly process! Most bGeigie Nano kits are provided with a protective mesh screen already attached. If the one in your kit has not yet been attached, please complete [section 2.2.1 Sensor Screen Attachment](#sensor-screen-attachment) below before continuing.
 
 
-[Image 055 PHOTO TO BE INSERTED]  
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/sensor-screen-small01%5Bnew%5D.jpg">
+</p>  
+<p align="center"
 Caption: GM pancake sensor with a protective mesh screen attached.
-
+</p>
+&nbsp;  
 Once the sensor has been connected to the battery it also presents an electric shock risk (about 500 volts! Yow!), so be very careful about touching it. Especially the iRover connection where the bare wire is soldered. Also take care not to let the bare wire touch the silver metal connector. The included shrink tubing is to help prevent that.
 
-*A thin uninsulated silver cathode wire is initially coiled against the sensor case. Gently uncoil this and wrap it under the anode post and up out of the way. Making sure it doesnʼt touch the bare metal surface. See photo 057.
+*A thin uninsulated silver cathode wire is initially coiled against the sensor case. Gently uncoil this and wrap it under the anode post and up out of the way. Making sure it doesnʼt touch the bare metal surface. See photo below.
 
 * The sensor is attached to the middle place with double-sided foam tape. The etched outline on the plate may be enough to help you position it accurately, but we recommend you do a test ﬁt using the opening in the rear plate as a guide, as once attached it’s very difficult to re-do. Attach a couple of pieces of foam tape to the bottom of the sensor as shown in the photo, and before peeling the backing tape off, practice dropping the sensor into place. When youʼre sure you can do it accurately, peel the tape, drop it in place, and carefully push it down to ensure a secure bond. Then remove the rear plate for the following steps. 
 
@@ -911,7 +915,7 @@ Caption: Placement of the cathode wire into the small hole in the iRover
 </p>
 &nbsp;  
 
-* Slip the short length of shrink tubing onto the thick anode wire. The black anode connector is simply pushed onto the metal post, and should have a tight friction ﬁt. Slide the shrink tubing towards the sensor so tat it covers the exposed metal on the anode post.
+* Slip the short length of shrink tubing onto the thick anode wire. The black anode connector is simply pushed onto the metal post, and should have a tight friction ﬁt. Slide the shrink tubing towards the sensor so that it covers the exposed metal on the anode post.
 
 ![IMG_2495 059-AnodeIn](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/059-AnodeIn1000pxAnnotated.jpg)
 <p align="center">
@@ -926,10 +930,12 @@ Caption: Sensor installed.
 </p>
 &nbsp;  
 &nbsp;  
-
-![IMG_2504 061-ShrinkTubing](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/061-ShrinkTubing1000px.jpg)
 <p align="center">
-Caption: The tubing can be shrunk using a heat gun or a lighter. Either way care is necessary not to damage the components.¥ and to prevent burns.
+<img height="800" width="750" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/061-ShrinkTubing1000px.jpg">
+</p>
+<p align="center">
+RESIZE
+Caption: The tubing can be shrunk using a heat gun or a lighter. Either way care is necessary not to damage the components and to prevent burns.
 </p>
 &nbsp;  
 &nbsp;  
@@ -1167,3 +1173,6 @@ Schematics are available in Eagle format in the [[Safecast GitHub repository|htt
 P.S. - How long did your build take? Click on the photo for Peter Blakely's time-lapse video, ["bGeigie Nano assembly in 2 min"](http://vimeo.com/62926075). 
 
 <a href="#top">Back to top of page</a>
+
+Pictures to be used:
+https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/sensor.jpg
