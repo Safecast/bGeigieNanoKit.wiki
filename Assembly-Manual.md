@@ -578,6 +578,14 @@ Caption: 8-pin male header and 8-pin female header assembled and in place.
 
 ![IMG_2404 039-OLEDscrews.](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/039-OLEDscrews1000px.jpg)  
 
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/image%5Bnew%5D.png]]  
+<p align="center">
+Caption: OLED display module installed, with black plastic portion of the male header in place
+</p>
+&nbsp; 
+
+
+
 The display should be functional at this point, but because there are slight high differences between the headers and the standoffs we prefer to improve the fit as follows. This is optional.
 
 OPTIONAL STEP!
