@@ -139,7 +139,9 @@ The parts come in several smaller bags.
 <p align="center">
 <img width="500" height="750" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/001-MainBoardFront1000px%5Bnew%5D.jpg">
 </p>  
-
+<p align="center">
+Caption: Main board (PCP) version 1.1r.5a, front side.
+</p
 Nearly all of the components attach to the main board (PCB). Consult the Large Parts, Small Parts, and Back Parts placement diagrams below for help with placing parts.
 
 While we suggest starting with the components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all of the components first and then solder them, while others prefer to place and solder one component at a time.
@@ -153,10 +155,15 @@ Start by attaching four black plastic standoffs to the main board. Insert them i
 <a name="small-components"></a>
 ## 1.1 Small Components 
 
+<a href="https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/1.1r5x_smallcomponentsV01.jpg" target="_blank">
 <p align="center">
-<img width="1300" height="550" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/1.1r5x_smallcomponentsV01.jpg">  
+<img width="1300" height="550" href="" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/1.1r5x_smallcomponentsV01.jpg">  
 </p>
-
+</a>
+<p align="center">
+Click to enlarge Image in a new window
+</p>
+&nbsp;  
 All of the small components go on the main board. Place and solder them, nipping off the leads. Refer to the Small Parts Placement Guide for help with placing these components. You can secure most components in place before soldering them by bending the leads slightly outward; this will allow you to turn the PCB over to solder without the parts falling out. All leads must be closely trimmed so that they project less than 1mm from the surface of the main board.
 <p float="left" align="center">
   <img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/003-BentLeads%20copy1000px.jpg" width="700" />
@@ -217,8 +224,9 @@ Caption: The LED on the right is red, the one on the left is blue. The LEDs incl
 
 LEDs have polarity and must be oriented the proper way. One lead is longer than the other. This longer lead is the positive (+) lead, which goes in the hole marked "+" on the board. The side of the plastic case that's ﬂattened is the negative (-) side. Take care not to overheat the LEDs when soldering. Placing a part that has polarity the wrong way is the most common mistake.
 
-— Place the blue LED in the "COUNT" spot 
-— Place the red LED in the "LOG/ALARM" spot
+— Place the blue LED in the “COUNT” spot and solder in place.  
+— Place the red LED in the “LOG/ALARM” spot and solder in place.  
+Note: The LEDs will be more visible if they are installed so they sit about 5mm higher than the main board surface.  
 
 <p align="center">
 <img width="75%" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/011-LEDsInstalled1000pxAnnotated.jpg">
@@ -293,7 +301,8 @@ Caption: Proper orientation of a two-pin push button switch
 — Place the push button switch in the "Fn" spot and solder in place.
 
 ### 1.1.4 Piezo Buzzer <a name="piezo-buzzer"></a>
-The buzzer goes in the large circular spot in the upper left quadrant of the main board, and has two leads. It can go in any orientation. There are extra holes in the board to accommodate buzzers of different sizes. The buzzer should fit flat.
+The buzzer goes in the large circular spot in the upper left quadrant of the main board, and has two leads. It can go in any orientation. There are extra holes in the board to accommodate buzzers of different sizes. The buzzer should fit flat.  
+
 — Insert the leads of the buzzer in the appropriately sized holes and solder in place.
 
 <p align="center">
@@ -316,8 +325,9 @@ Caption: The piezo buzzer may be attached to a cardboard holder. It’s easiest 
 <a name="irover-connector"></a>
 ## 1.1.5 iRover Connector 
 
-The iRover connector is installed on the rear side of the main board. It connects a three-wire lead from the iRover (the sensor controller and high voltage supply board) to the main board. The kit comes with a 10-pin length, angled male header; cut a 3-pin length from this to use as the iRover connector (more info about the headers that are provided can be found in section 1.2 Daughter Boards below).
-[add photo of cutting 3pin length]
+The iRover connector is installed on the rear side of the main board. It connects a three-wire lead from the iRover (the sensor controller and high voltage supply board) to the main board. The kit comes with a 10-pin length, angled male header; cut a 3-pin length from this to use as the iRover connector (more info about the headers that are provided can be found in [section 1.2 Daughter Boards](#daughter-boards) below).  
+
+[Editors note: add photo of cutting 3pin length]  
 
 Temporarily attach the plug of the three-wire lead to a 3-pin angled header. This will help maintain the proper angle of the header and make it easier to handle. The three-pin angled header must be inserted from the rear side of the main board in the position labeled with a diagram and “+p-” and can be soldered from either side of the board. It might be easier to solder it in place on the rear side first, before flipping the board over, for ease of handling. Note that the iRover connector must be attached before attaching the OpenLog, which fits near it on the front side of the main board.
 
@@ -367,9 +377,10 @@ Caption: Proper solder joints for the iRover Connector.
 
 After you've installed all of the small components, the top of the main board should look like this:
 
-[Image Small components IN - To be inserted]  
+[[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/_020-SmallComponentsIn-1000px%5Bnew%5D.jpg]]  
+<p align="center">
 Caption:  Front side view of Main Board (PCB) with all small components installed.
-
+</p>
 
 <a href="#top">Back to top of page</a>
 ***
@@ -378,10 +389,11 @@ Caption:  Front side view of Main Board (PCB) with all small components installe
 ## 1.2 Daughter Boards 
 
 ### Overview:
-
+<a
 [[https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/v1.0r3_placement%20guide%20large%20parts.jpg]]  
 <p align="center">
-Caption: Placement guide for daughter boards and headers (Board version may be an earlier version but the component placement remains the same).
+Caption: Placement guide for daughter boards and headers (Board pictured may be an earlier version but the component placement remains the same).  
+
 </p>
 &nbsp;  
 
@@ -469,7 +481,7 @@ Caption: The Arduino FIO module with the 7-pin angled header in place.
 
 NOTE: For the straight headers, it is easiest to place them all without soldering, and then use the FIO itself as an alignment guide to ensure proper positioning. 
 
-*  A 14-pin length of male header goes on the left side of the Fio outline on the main board, long pins down. 
+*  A 14-pin length of male header goes on the left side of the Fio outline on the main board, holes D13 to 3V3, long pins down.  
 *  An 8-pin length of male header goes on the upper right side of the Fio outline, in holes A0 through A7, long pins down. 
 
 
@@ -497,7 +509,7 @@ Caption: FIO soldered to the header pins.
 </p>
 &nbsp;  
 
-* IMPORTANT: Carefully trim all of the header pins on the underside of the main board to avoid puncturing the battery! 
+* <b>IMPORTANT</b>: Carefully trim all of the header pins on the underside of the main board to avoid puncturing the battery later!
 		
 <a name="gps-module"></a>
 ### 1.2.3 GPS module 
@@ -508,7 +520,7 @@ The GPS module is also mounted mechanically using hardware before soldering it i
 
 ![IMG_2352 031- GPSspot](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/031-%20GPSspot1000pxAnnotated.jpg)
 <p align="center">
-Caption: GPS module location. Note the two holes for the mounting hardware.
+Caption: GPS module location. Note the two large holes for the mounting hardware.
 </p>
 &nbsp;  
 
@@ -554,7 +566,7 @@ Caption: The GPS module should be parallel to the main board as shown here.
 
 ![IMG_2354 036-OLEDspot, Highlights](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/036-OLEDspot1000pxAnnotated.jpg)
 <p align="center">
-Caption: The OLED display module location. Note the two holes for the mounting hardware.
+Caption: The OLED display module location. Note the two large oval holes for the mounting hardware.
 </p>
 &nbsp;  
 
@@ -568,7 +580,6 @@ Caption: 10mm metal standoffs in place.
 
 * Insert the long pins of an 8-pin male header into the 8-pin female header. Then insert the female header pins into the main board. Do not solder yet.
 
-[IMAGE 38 TO BE INSERTED] 
 
 Caption: 8-pin male header and 8-pin female header assembled and in place.
 
@@ -625,15 +636,9 @@ END OF OPTIONAL STEP
 Once you've ﬁnished assembling the main board, including the daughter boards, it's a good idea to do a power on test. This involves temporarily connecting the battery and turning the unit on. We recommend doing this because it's much easier to ﬁx problems that might be due to misplaced or poorly connected components before the unit is fully assembled. The same test sequence can be used for diagnostics after the entire nano is assembled. 
 
 1. Before connecting the battery: 
-* There is a small ON/OFF switch on the underside of the FIO. Make sure that it is in the OFF position. If you didn't remember to do this  before attaching the FIO, it's accessible (barely!) on the assembled unit. If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function. 
- 
-![Image 42](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/042-FrontPlate1000px.jpg)
-<p align="center">
-Caption: The tiny on-off switch on the underside of the FIO is just barely accessible once the FIO has been soldered in place
-</p>
-&nbsp;  
+* There is a small ON/OFF switch on the underside of the FIO. Make sure that it is in the OFF position. If you didn't remember to do this  before attaching the FIO, it's accessible (barely!) on the assembled unit. If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function.  
 
-* Remove the SD card if it has been inserted  
+* Remove the micro-SD card if it has been inserted into the open lock    
 * Set the switches on the main board:  
 	A. DIP switch: both in ON position  
 	B. Toggle switch: Can be in either position, but we suggest moving it to the down position (log/cpm)  
@@ -643,27 +648,52 @@ Caption: The tiny on-off switch on the underside of the FIO is just barely acces
 
 * Turn the power switch to ON 
 
-What appears on the display may change with upgrades to the ﬁrmware. With ﬁrmware version XXXX, in a moment, the display should show: 
+What appears on the display may change with upgrades to the ﬁrmware. With ﬁrmware version 1.4.1, in a moment, the display should show: 
 
 D. The splash screen, with the word SAFECAST.  
 
-E. The welcome screen:  Unit version number  Unit ID number  Battery charge level  Mode indicator  Alarm setting  Customizable text string (useful for putting a name)  
+E. The welcome screen:  
+* Unit version number  
+* Unit ID number  
+* Battery charge level  
+* Mode indicator  
+* Alarm setting  
+* Customizable text string (useful for putting a name)  
 
 F. The main screen  
 
-G. With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected),  the main screen should display [photo]:  Left column:  0 CPM  0 uSv/hr  NO SD CARD (when the SD card is installed, this should display Date/time).  Right column:  battery charge indicator  No GPS (probably, though in certain conditions it may lock quickly and show the number of GPS satellites it's  receiving signals from)  ---m (height)  XXhXXm (elapsed time) 
- 
-H. With the toggle switch in the up position (Bqm2/uSv/h), the display should show:  Only one column:  0uSv/hr  0CPM 0Bq/m2, alternating with Mx=0 (max reading since reset) Ds=0 (cumulative dose since reset)  NO SD CARD, etc, as above  
+G. With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected)  
+
+Left column:  
+* 0 CPM  
+* 0 uSv/hr  
+* NO SD CARD (when the SD card is installed, this should display Date/time).  
+&nbsp;  
+
+Right column:  
+* battery charge indicator  
+* No GPS (probably, though in certain conditions it may lock quickly and show the number of GPS satellites it's  receiving signals from)  
+* XXm (height)  
+* XXhXXm (elapsed time) 
+&nbsp;  
+
+H. With the toggle switch in the up position (Bqm2/uSv/h), the display should show (see photo below):  
+
+In a single column:  
+* 0uSv/hr  
+* 0CPM 0Bq/m2, alternating with Mx=0 (max reading since reset)  
+* Ds=0 (cumulative dose since reset)  
+* NO SD CARD, etc, as above  
   
-I. Several LEDs should illuminate:  
+I. Several LEDs should illuminate.  
 
-J. the red power light should be glowing visibly glow beneath the upper end of the Fio;  
+J. The red power light should be glowing visibly glow beneath the upper end of the Fio.  
 
-K. A small red LED on the GPS breakout should blink;  
+K. A small red LED on the GPS breakout should blink.  
 
-L. A small blue LED on the OpenLog light should blink 
+L. A small blue LED on the OpenLog light should blink. 
 
-This completes the basic test. The following steps describe additional tests: 
+This completes the basic test (additional tests can be performed after completion ([see section 4 below](#additional-tests)): 
 
 <p align="center">
 <img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/041-PowerOnSuccess1000px.jpg">
@@ -685,7 +715,7 @@ Caption: Front, back, and middle plates. Remove paper backing before installing.
 </p>
 &nbsp;  
 
-There are three laser-cut acrylic plates: front, middle, and rear. Now is a good time to attach the front plate, to make it easier to handle the unit during the remaining steps. The front plate has the Safecast logo, the unit number, and cutouts for the display, GPS, and FIO. Remove the brown paper backing from the plate and attach it to the black plastic standoffs using four clear acrylic screws. 
+There are three laser-cut acrylic plates: front, middle, and back. Now is a good time to attach the front plate, to make it easier to handle the unit during the remaining steps. The front plate has the Safecast logo, the unit serial number, and cutouts for the display, GPS, and FIO. Remove the brown paper backing from the plate and attach it to the black plastic standoffs using four clear acrylic screws. 
 
 ![IMG_2415 042-FrontPlate](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/042-FrontPlate1000px.jpg)
 <p align="center">
@@ -783,7 +813,7 @@ Overview: Two important components, the iRover power supply and the sensor, are 
 ## 2.1 iRover 
 
 (The iRover is the controller board and HV (high voltage) supply for the pancake sensor) 
-The iRover is attached to the middle plate using 5mm-long metal standoffs and screws. Before this can be done, however, the three-wire lead (used as a placement guide for the iRover connector in step [1.1.5 iRover Connector](#irover-connector)) mist be soldered to the iRover. Most iRovers currently supplied have three small holes for this connection. Others, however, may have three small pins or metal bumps. We will show the procedure for iRovers with three holes. If the type included in your kit is different, everything other than the solder connections themselves will be the same.
+The iRover is attached to the middle plate using 5mm-long metal standoffs and screws. Before this can be done, however, the three-wire lead (used as a placement guide for the iRover connector in step [1.1.5 iRover Connector](#irover-connector)) must be soldered to the iRover. Most iRovers currently supplied have three small holes for this connection. Others, however, may have three small pins or metal bumps. We will show the procedure for iRovers with three holes. If the type included in your kit is different, everything other than the solder connections themselves will be the same.
 
 * The “front” of the iRover has a thick red wire sticking out of it. The 3-wire lead will be attached from the opposite (rear) side. Locate the three holes on the rear side.
 
@@ -793,7 +823,7 @@ Caption: Rear view of iRover, showing three holes for connecting the three-wire 
 </p>
 &nbsp;  
 
-*  Split the ends of the three wires slightly and strip them to leave about 5mm exposed. (The colors of the 3-wire connector included in your kit may be different, but red wire will always be positive). Tin the ends of the wires to make inserting them easier. Insert the stripped ends of the three-wire lead into the holes in the iRover, paying careful attention to the orientation shown in the photo. The red wire should go nearest the closest edge. Solder the wires in place from the opposite side. 
+*  Split the ends of the three wires slightly and strip them to leave about 5mm of wire exposed. (The colors of the 3-wire connector included in your kit may be different, but red wire will always be positive). Tin the ends of the wires to make inserting them easier. Insert the stripped ends of the three-wire lead into the holes in the iRover, paying careful attention to the orientation shown in the photo. The red wire should go nearest the closest edge as shown. Solder the wires in place from the opposite side. 
  
 ![IMG_2462 050-iRover3wiresIn](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/050-iRover3wiresIn1000pxAnnotated.jpg)
 <p align="center">
@@ -846,7 +876,7 @@ Caption: The middle plate with the iRover correctly mounted, and the plate attac
 <a name="sensor"></a>
 ## 2.2 Sensor 
 	
-The pancake GM (Geiger-Müller) sensor is very delicate. Take care to protect the sensor membrane during the assembly process! Most bGeigie Nano kits are provided with a protective mesh screen already attached. If the one in your kit has not yet been attached, please complete section [2.2.1 Sensor Screen Attachment](#sensor-screen-attachment) below before continuing.
+The pancake GM (Geiger-Müller) sensor is very delicate. Take care to protect the sensor membrane during the assembly process! Most bGeigie Nano kits are provided with a protective mesh screen already attached. If the one in your kit has not yet been attached, please complete [section 2.2.1 Sensor Screen Attachment](#sensor-screen-attachment) below before continuing.
 
 
 [Image 055 PHOTO TO BE INSERTED]  
@@ -1032,8 +1062,7 @@ Caption: Cutting a hole in the Pelican case liner
 
 Joe's Can Cutter Hack
 
-![]
-(https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg) 
+![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg) 
     Safecast community member Joe devised this hack to simplify cutting neat holes for the sensor in the rubber lining of the Pelican case. This method takes advantage of the fact that the sensor is almost exactly the same diameter as a standard aluminum drink can. To use this approach: 
 
         * Remove the top face of the can, using a sturdy knife or another method (Joe uses a razor saw).
