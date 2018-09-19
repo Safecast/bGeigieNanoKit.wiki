@@ -54,7 +54,7 @@ F: [FRONT MATERIAL](#front-material)
 >4.4. [Battery](#battery)  
 
 &nbsp;  
-5.&nbsp;[Mounting](#mounting)  
+5.&nbsp;[Mounting and Use](#mounting-and-use)  
 &nbsp;  
 6.&nbsp;[Notes](#notes)  
 
@@ -816,7 +816,9 @@ The iRover is attached to the middle plate using 5mm-long metal standoffs and sc
 
 * The “front” of the iRover has a thick red wire sticking out of it. The 3-wire lead will be attached from the opposite (rear) side. Locate the three holes on the rear side.
 
-![image 49, Add Highlights](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/049-iRoverRear1000pxAnnotated.jpg)
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/049-iRoverRear1000pxAnnotated.jpg">
+</p>
 <p align="center">
 Caption: Rear view of iRover, showing three holes for connecting the three-wire lead. The iRover in your kit may be slightly different
 </p>
@@ -898,7 +900,9 @@ Caption: Foam tape attached to rear of sensor for mounting.
 &nbsp;  
 &nbsp;  
 
-![IMG_2482 057-SensorInstall](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/057-SensorInstall1000px.jpg)
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/057-SensorInstall1000px.jpg">
+</p>
 <p align="center">
 Caption: Sensor installation. Note the rear plate temporarily installed to use as a placement guide. The silver cathode wire is carefully wrapped out of the way. It’s best to perform a few dry runs before peeling the backing from the foam tape.
 </p>
@@ -923,7 +927,9 @@ Caption: Cathode wire soldered in place, and anode wire connected with shrink tu
 &nbsp;  
 &nbsp;  
 
-![IMG_2500 060-SensorComplete](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/060-SensorComplete1000px.jpg)
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/060-SensorComplete1000px.jpg">
+</p>
 <p align="center">
 Caption: Sensor installed.
 </p>
@@ -984,14 +990,18 @@ Caption: Completed Nano, upside down
 &nbsp;  
 &nbsp;  
 
-![IMG_2517 066-NanoTop](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/066-NanoTop1000px.jpg)
+<p align="center">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/066-NanoTop1000px.jpg">
+</p>
 <p align="center">
 Caption: Completed Nano, front view
 </p>
 &nbsp;  
 &nbsp;  
 
-![IMG_2518 067-NanoBottom](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/067-NanoBottom1000px.jpg)
+<p align="center">
+<img = src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/067-NanoBottom1000px.jpg">
+</p>
 <p align="center">
 Caption: Completed Nano, back view
 </p>
@@ -1053,37 +1063,45 @@ The case has a removable rubber liner (black, yellow, blue or red). A hole must 
 
 * Itʼs easiest to use the opening in the rear plate as a hole-cutting template. Push it snugly into the rubber liner, and trace the circular opening with a pen, pencil, or thin marker. Remove the liner from the case before cutting the hole in the rubber liner.
 
-* Use an X-acto, Olfa, or similar knife to cut the liner hole. 
+* Use an X-acto, Olfa, or similar knife to cut the liner hole.  
+
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/cutting_liner.jpg]]
+<p align="center">
+Caption: Cutting a hole in the Pelican case liner with a knife
+</p>
+
+***
+
+## Joe's Can Cutter Hack  
+
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg]]
 <p align="center">
-Caption: Cutting a hole in the Pelican case liner
+Caption: Joe's method of cutting a hole in the liner using a sharpened can  
 </p>
 &nbsp;  
 
-Joe's Can Cutter Hack
+Safecast community member Joe devised this hack to simplify cutting neat holes for the sensor in the rubber lining of the Pelican case. This method takes advantage of the fact that the sensor is almost exactly the same diameter as a standard aluminum drink can. To use this approach: 
 
-![](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/beercantrick.jpg) 
-    Safecast community member Joe devised this hack to simplify cutting neat holes for the sensor in the rubber lining of the Pelican case. This method takes advantage of the fact that the sensor is almost exactly the same diameter as a standard aluminum drink can. To use this approach: 
+* Remove the top face of the can, using a sturdy knife or another method (Joe uses a razor saw).  
+* Sharpen the thick aluminum edge slightly, as shown in the photo. It doesn't have to be extremely sharp to work.  
+* Place the rubber liner on a block of wood or similar surface, and use the rear acrylic plate (the one with the hole for the sensor) to gauge or mark the position of the hole.  
+* Align the can carefully, push down hard with your palm, and rotate it slowly a couple of times.  
 
-        * Remove the top face of the can, using a sturdy knife or another method (Joe uses a razor saw).
-        * Sharpen the thick aluminum edge slightly, as shown in the photo. It doesn't have to be extremely sharp to work.
-        * Place the rubber liner on a block of wood or similar surface, and use the rear acrylic plate (the one with the hole for the sensor) to gauge or mark the position of the hole. 
-        * Align the can carefully, push down hard with your palm, and rotate it slowly a couple of times. 
+This method requires a bit of a knack, but it makes the best holes!
 
-    This method requires a bit of a knack, but it makes the best holes!
-  [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/front_plate_assembly.jpg]]
+***
 
-3. Put the liner back into the plastic case, and gently but ﬁrmly insert the assembled bGeigie Nano into the liner. Check that the sensor is properly aligned with the opening in the liner (alternatively, place the Nano into the liner and insert them together into the case). It should be a very snug ﬁt. Close the case. The clasp shuts tightly with a click. 
+[[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/front_plate_assembly.jpg]]  
+&nbsp;  
 
-4. Eight clear, neoprene runners are provided in the kit. Place them on the four corners of the top and bottom sides of the case. While the runners are optional, they often make it easier to mount the device.  
+* Put the liner back into the plastic case, and gently but ﬁrmly insert the assembled bGeigie Nano into the liner. Check that the sensor is properly aligned with the opening in the liner (alternatively, place the Nano into the liner and insert them together into the case). It should be a very snug ﬁt. Close the case. The clasp shuts tightly with a click. 
 
-#### Congratulations, your Nano kit assembly is finished! 
-
-Here are a few additional options: 
+* Eight clear, neoprene feet are provided in the kit. Place them on the four corners of the top and bottom sides of the case. While the feet are optional, they often make it easier to mount the device.  
 
 - Strap(s) are also provided to make it easier to mount the Nano on a car or other vehicle.
-(See [[#10 “Mounting tips” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)
+(See [[#10 “Mounting tips” in Operation Manual|https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual]].)  
+
+## Congratulations, your bGeigie Nano kit assembly is finished! 
 
 In this conﬁguration, the bGeigie Nano is fully operational for most types of data gathering.
 
@@ -1128,32 +1146,13 @@ To test charging the battery, attach a mini-USB cable to the Fio, then to a comp
 ***
 ***
 
-<a name="mounting"></a>
-# 5 Mounting
+<a name="mounting-and-use"></a>
+# 5 Mounting and Use
 
-**Mobile Sensor** 
+As described above, the bGeigie Nano can be used in LOG mode (toggle switch down) for mobile mapping of radiation, or in SURVEY mode (toggle switch up) for measuring surface radiation etc. It must be in LOG mode with a GPS signal lock in order to generate radiation map data that can be uploaded to the Safecast database ([api.safecast.org](api.safecast.org)). By far the most common use is to log data with the Nano attach to a vehicle. This short video explains how to use the two modes, attach the nano to a car, etc.. 
 
-When the Nano is mobile, the log mode display also shows height (m), distance traversed (km), and duration of measurement (hh:mm). 
-  
-**Car** 
-
-To mount the Nano in a car, close the window on the straps. Tie the straps to an interior anchor or inside bar, or hang them over the window. Tie the strap to an anchor, rather than relying on the window lock.
-
-**Bicycle** 
-
-See the photos and YouTube video listed below to learn more about extra options for the bGeigie Nano (such as wireless capability, air quality sensors, and bicycle exercise sensors). 
-
-- [Fukushimawheel at Tokyo Maker Faire Nov 3rd-4th 2013](http://www.youtube.com/watch?feature=player_embedded&v=nHpVq1szhz0)  
-- [https://groups.google.com/forum/?hl=en#!topic/safecast-japan/2DqAoqkWAn8](https://groups.google.com/forum/?hl=en#!topic/safecast-japan/2DqAoqkWAn8)
-
-**Helicopter Drone** 
-
-- [Safecast Air Force Drone Program](http://blog.safecast.org/2013/05/safecast-air-force-drone-program/)
-
-**Snow** 
-
-To mount the Nano in the snow, see [http://blog.safecast.org/2012/02/measuring-radiation-in-snow/](http://blog.safecast.org/2012/02/measuring-radiation-in-snow/) 
-
+<a href="https://vimeo.com/95469769">Click here for "How to use bGeigie Nano" video</a>  
+ 
 <a href="#top">Back to top of page</a>  
 ***
 ***
