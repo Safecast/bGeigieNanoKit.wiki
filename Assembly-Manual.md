@@ -40,9 +40,8 @@ F: [FRONT MATERIAL](#front-material)
 >2.1. [iRover](#irover)  
 >2.2. [Sensor](#sensor)  
 >>2.2.1 [Sensor Screen Attachment](#sensor-screen-attachment)  
->  
->2.3. [Function Test](#function-test)  
->2.4. [Bottom Plate](#bottom-plate)  
+>   
+>2.3. [Bottom Plate](#bottom-plate)  
 
 &nbsp;    
 3.&nbsp;[Pelican Case](#pelican-case)  
@@ -934,29 +933,25 @@ Caption: Sensor installed.
 <img height="500" width="360" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/061-ShrinkTubing1000px.jpg">
 </p>
 <p align="center">
-RESIZE
 Caption: The tubing can be shrunk using a heat gun or a lighter. Either way care is necessary not to damage the components and to prevent burns.
 </p>
 &nbsp;  
 &nbsp;  
 
 <a name="sensor-screen-attachment"></a>
-### 2.2.1 Sensor Screen Attachment 
+### 2.2.1 Sensor Screen Attachment  
+
 ![Rename photo](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg)
 
+<b>NOTE</b>: This step is only necessary in cases where the sensor provided in the kit does not alreayd have the screen mesh attached.  
 The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. It can also easily be removed later if needed by using nail polish remover. 
 
 Use clear nail polish or "nail top coat," without glitter or other anything like that in it. Only a thin coat is needed. You should apply it to the edge of the mesh because it's easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Let it dry for about 5 minutes. 
 
 ***
 
-<a name="function-test"></a>
-## 2.3 Function Test 
-
-***
-
 <a name="bottom-plate"></a>
-## 2.4 Bottom Plate 
+## 2.3 Bottom Plate 
 
 * Now is a good time to attach the rear plate, using 4 black plastic standoffs and nuts. 
 
@@ -991,14 +986,14 @@ Caption: Completed Nano, upside down
 
 ![IMG_2517 066-NanoTop](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/066-NanoTop1000px.jpg)
 <p align="center">
-Caption: Completed Nano, top view
+Caption: Completed Nano, front view
 </p>
 &nbsp;  
 &nbsp;  
 
 ![IMG_2518 067-NanoBottom](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/067-NanoBottom1000px.jpg)
 <p align="center">
-Caption: Completed Nano, bottom view
+Caption: Completed Nano, back view
 </p>
 &nbsp;  
 &nbsp;  
@@ -1016,7 +1011,7 @@ Caption: Completed Nano, right side
 <img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/070-NanoFrontEnd1000px%5Bnew%5D.jpg">
 </p>
 <p align="center">
-Caption: Completed Nano, front end
+Caption: Completed Nano, top end
 </p>
 &nbsp;  
 &nbsp;  
