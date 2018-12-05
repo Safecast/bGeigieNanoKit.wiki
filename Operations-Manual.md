@@ -280,7 +280,7 @@ The software we have preloaded on the device takes the sensor type into account 
 
 **Battery Cautions:** 
 
-Charge the unit with the micro-USB cable. The yellow LED will dim once the unit is fully charged. A full charge takes 5-6 hours. The bGeigie Nano runs approx 35-40 hours on a full charge in recording mode. 
+Charge the unit with the mini-USB cable. The yellow LED will dim once the unit is fully charged. A full charge takes 5-6 hours. The bGeigie Nano runs approx 35-40 hours on a full charge in recording mode. 
 
 The main battery indicator is the icon at the bottom right of the display. The percent of battery charge appears on the startup screen.
 
