@@ -452,8 +452,10 @@ Caption: 6-pin header inserted long-pins down into main board.
 &nbsp;  
 &nbsp;  
 
-[Image: < IMG_2318 025-OpenLogSoldered.jpg>]
+![IMG_2318 025-OpenLogSoldered](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/025-OpenLogSoldered1000px.jpg)
+<p align="center">
 Caption: Header soldered to OpenLog.		
+</p>
 
 <a name="arduino-fio"></a>
 ### 1.2.2 Arduino FIO 
@@ -462,7 +464,7 @@ The Arduino Fio is a microcontroller board based on the Atmel AVR ATmega328P mic
 
 ![IMG_2334 026-FIOwAngledHeader](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/026-FIOwAngledHeader1000px.jpg)
 <p align="center">
-Caption: The Arduino FIO module showing the 7-pin angled header. 
+Caption: The Arduino FIO module showing the 6-pin angled header. 
 </p>
 &nbsp;  
 
@@ -472,7 +474,7 @@ NOTE: The FIO has a small switch on the underside which should be turned OFF bef
 
 ![IMG_2333 027-FIOwAngledHeaderIn](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/027-FIOwAngledHeaderIn1000pxAnnotated.jpg)
 <p align="center">
-Caption: The Arduino FIO module with the 7-pin angled header in place.
+Caption: The Arduino FIO module with the 6-pin angled header in place.
 </p>
 &nbsp;  
 
@@ -632,24 +634,24 @@ END OF OPTIONAL STEP
 
 Once you've ﬁnished assembling the main board, including the daughter boards, it's a good idea to do a power on test. This involves temporarily connecting the battery and turning the unit on. We recommend doing this because it's much easier to ﬁx problems that might be due to misplaced or poorly connected components before the unit is fully assembled. The same test sequence can be used for diagnostics after the entire nano is assembled. 
 
-1. Before connecting the battery: 
-* There is a small ON/OFF switch on the underside of the FIO. Make sure that it is in the OFF position. If you didn't remember to do this  before attaching the FIO, it's accessible (barely!) on the assembled unit. If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function.  
+A. Before connecting the battery: 
+* There is a small ON/OFF switch on the underside of the FIO. Make sure that it is in the OFF position, i.e. towards the 6-pin angled header. If you didn't remember to do this  before attaching the FIO, it's accessible (barely!) on the assembled unit. If this switch is in the ON position, the unit will power up as soon as the battery is connected, and power switch attached to the main board will not function.  
 
 * Remove the micro-SD card if it has been inserted into the open lock    
 * Set the switches on the main board:  
-	A. DIP switch: both in ON position  
-	B. Toggle switch: Can be in either position, but we suggest moving it to the down position (log/cpm)  
-	C. Power switch: in OFF position  
+	1. DIP switch: both in ON position  
+	2. Toggle switch: Can be in either position, but we suggest moving it to the down position (log/cpm)  
+	3. Power switch: in OFF position  
 
-* Plug the battery connector to the FIO. 
+B. Plug the battery connector to the FIO. 
 
-* Turn the power switch to ON 
+C. Turn the power switch to ON 
 
 What appears on the display may change with upgrades to the ﬁrmware. With ﬁrmware version 1.4.1, in a moment, the display should show: 
 
-D. The splash screen, with the word SAFECAST.  
+1. The splash screen, with the word SAFECAST.  
 
-E. The welcome screen:  
+2. The welcome screen:  
 * Unit version number  
 * Unit ID number  
 * Battery charge level  
@@ -657,9 +659,9 @@ E. The welcome screen:
 * Alarm setting  
 * Customizable text string (useful for putting a name)  
 
-F. The main screen  
+3. The main screen  
 
-G. With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected)  
+D. With the toggle switch in the down position (logging mode/CPM), (during a mid-assembly test, with the sensor not connected)  
 
 Left column:  
 * 0 CPM  
@@ -674,7 +676,7 @@ Right column:
 * XXhXXm (elapsed time) 
 &nbsp;  
 
-H. With the toggle switch in the up position (Bqm2/uSv/h), the display should show (see photo below):  
+E. With the toggle switch in the up position (Bqm2/uSv/h), the display should show (see photo below):  
 
 In a single column:  
 * 0uSv/hr  
@@ -682,13 +684,13 @@ In a single column:
 * Ds=0 (cumulative dose since reset)  
 * NO SD CARD, etc, as above  
   
-I. Several LEDs should illuminate.  
+F. Several LEDs should illuminate.  
 
-J. The red power light should be glowing visibly glow beneath the upper end of the Fio.  
+1. The red power light should be glowing visibly glow beneath the upper end of the Fio.  
 
-K. A small red LED on the GPS breakout should blink.  
+2. A small red LED on the GPS breakout should blink.  
 
-L. A small blue LED on the OpenLog light should blink. 
+3. A small blue LED on the OpenLog light should blink. 
 
 This completes the basic test (additional tests can be performed after completion ([see section 4 below](#additional-tests)): 
 
