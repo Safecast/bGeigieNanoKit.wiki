@@ -406,8 +406,6 @@ The following headers should be found in the kit: [CHECK!!]
 
 * One 40-pin (or “leg”) length, straight, male header. 
 
-* One 19-pin length, male header. 
-
 * One 10-pin length, angled, male header.
 
 * One 8-pin length, female header: Used uncut for mounting the OLED display.
@@ -454,7 +452,7 @@ Caption: 6-pin header inserted long-pins down into main board.
 &nbsp;  
 &nbsp;  
 
-[Image: < IMG_2318 025-OpenLogSoldered.jpg>
+[Image: < IMG_2318 025-OpenLogSoldered.jpg>]
 Caption: Header soldered to OpenLog.		
 
 <a name="arduino-fio"></a>
