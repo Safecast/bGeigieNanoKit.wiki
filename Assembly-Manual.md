@@ -1,5 +1,5 @@
 <a name="top"></a>
-##  bGeigie Nano Assembly Manual v.7.0 (revised August 2018)
+##  bGeigie Nano Assembly Manual v.7.0 (major revision August 2018; minor corrections Feb 2019)
 **For main board version 1.1r5a**
 
 <p align="center">
