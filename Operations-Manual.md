@@ -128,19 +128,19 @@ The data is formatted similarly to the NMEA sentences that GPS uses. It begins w
 
 | Field | Description | Example|
 | ----- | ----------- | ---- |
-| Header   | the device model header | Mini=BMRDD, Nano=BNRDD, NX=BNXRDD. BNRDD |
+| Header   | the device model header | Mini=BMRDD, Nano=BNRDD, NX=BNXRDD |
 | Device ID | the device serial number | 300 |
-| Date  | the date, formatted according to the ISO-8601 standard; usually uses GMT | 2012-12-16T17:58:31Z |
+| Date  | the date, formatted according to the ISO-8601 standard, usually in UTC | 2012-12-16T17:58:31Z |
 | Radiation 1 minute  | the number of pulses given by the Geiger tube in the last minute | 30 |
 | Radiation 5 seconds  | the number of pulses given by the Geiger tube in the last 5 seconds | 1 |
 | Radiation total count   | the total number of pulses recorded since startup |  116  |
 | Radiation count validity flag  | 'A' indicates the counter has been running for more than one minute, and the one-minute count is not zero. Otherwise, the flag is 'V' (void) | A |
 | Latitude | as given by GPS; the format is ddmm.mmmm, where dd is decimal degrees and mm.mmmm is decimal minutes |  4618.9612 |
 | Hemisphere |  'N' (north), or 'S' (south) | N |
-| Longitude | as given by GPS; he format is ddmm.mmmm where dd is decimal degrees and mm.mmmm is decimal minutes | 00658.4831 |
+| Longitude | as given by GPS; he format is dddmm.mmmm where ddd is decimal degrees and mm.mmmm is decimal minutes | 00658.4831 |
 | East/West | 'W' (west) or 'E' (east) from the Prime Meridian | E |
-| Altitude |  the distance above sea level, as given by the GPS in meters | 443.7 |
-| GPS validity | 'A' ok, 'V' invalid | A |
+| Altitude |  the altitude (above sea level), as given by the GPS, in meters | 443.7 |
+| GPS validity | 'A' = Available or OK, 'V' = Void or invalid | A |
 | Number of satellites | the number of satellites used by the GPS | 5 |
 | HDOP | the Horizontal Dilution of Precision (HDOP), or relative accuracy of the horizontal position | 1.28 |
 |Checksum |  | *6D |
