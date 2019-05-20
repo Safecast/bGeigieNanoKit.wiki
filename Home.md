@@ -6,7 +6,9 @@ For the latest commits, see [https://github.com/Safecast/bGeigieNanoKit/commits/
 
 Contribute to the Safecast user community on GitHub! You can revise and add to the documentation using [markdown syntax](http://daringfireball.net/projects/markdown/syntax).
 
-# Issues and support are handled at [tthe Safecast users group at Google Groups](https://groups.google.com/group/safecast-japan)
+# Issues and support 
+
+Both are handled at [the Safecast users group at Google Groups](https://groups.google.com/group/safecast-japan)
 
 # How to Prepare for Success
 
