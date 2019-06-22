@@ -18,15 +18,17 @@
 
 See the [Nano Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/Assembly-Manual) for placement guides and photos.
 
+**Note:** At the time this project was released (2013) all of these parts were readily available. Since that time some of them have become more difficult to acquire. Where relevant, callouts have been made to identify and help you source these components.
+
 ### Large Parts
 
-1. [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]] 
-2. Medcom IMI iRover HV board
-3. [[bGeigieNanoKit v.1.0.l PCB (printed circuit board)|http://oshpark.com/shared_projects/EElEjLq3]]. See the [[blog announcement|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] of Nano's purple-color Community PCB available from OSH Park. (The color of the PCB that comes with the kit is blue.)
-4. Arduino Fio
-5. OpenLog
+1. [[LND-7317 pancake Geiger|http://www.lndinc.com/products/17/]] (Available directly from LND over the phone: +1 516-678-6141)
+2. Medcom IMI iRover HV board (Available directly from IMI +1 707-823-0336)
+3. [[bGeigie Nano 1.1r5a PCB (printed circuit board)|https://oshpark.com/shared_projects/nrblhI8c]]. See the [[blog announcement|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] of Nano's purple-color Community PCB available from OSH Park. (The color of the PCB that comes with the kit is blue.)
+4. Arduino Fio ("Obsolete", but available from [[Sparkfun|https://www.sparkfun.com/products/10116]])
+5. [[OpenLog|https://www.sparkfun.com/products/13712]]
 6. [[Adafruit Ultimate GPS|https://www.adafruit.com/products/746]]
-7. [[Monochrome 128x32 SPI OLED graphic display|https://www.adafruit.com/products/661]]
+7. [[Monochrome 128x64 SPI OLED graphic display|https://www.adafruit.com/product/938]] (Originally 128x32, but easier to read, and 128x64 is what is currently used.)
 8. 2000mAh 3.7V 7.4Wh lithium polymer battery (Li-Po)
 9. [[Pelican 1010 micro-case|http://www.pelican.com/us/en/product/watertight-protector-hard-cases/micro-case/standard/1010/]]
 
@@ -76,8 +78,8 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 1. Black Plastic 10mm long, with hexagonal standoffs (x12)  
 2. Clear plastic screws and nuts, to fasten black standoffs
 3. Various stainless steel standoffs, screws, and nuts (for connecting boards; e.g., the two nuts used to secure the LED display to the Nano are size M2)
-4. Double-sided foam tape
-5. Plastic square (insulation to protect battery)
+4. Double-sided foam/mounting tape
+5. Non-static plastic square (insulation to protect battery)
 6. Strap(s) for mounting
 7. Clear neoprene feet (runners or pads) (x8)
 8. Laser-cut panels (3 cut plates: rear, middle, front) 
@@ -99,11 +101,11 @@ To request missing/replacement kit part(s) by air mail, contact [info@safecast.o
 
 #### Distributor
 
-As of April 1, 2017, the Nano Kit is available from [[Amazon|http://bit.ly/bgeigie]] through Geiger Counters. 
+[[KitHub|https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano]] is currently the only distributor of the bGeigie kit. Some of the individual components are also available from this site.
 
-Alternatively, you can acquire parts separately and source your own kit. All parts are available off the shelf. A purple version [[bGeigie Nano PCB|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] is available at [[OSH PARK|http://oshpark.com/shared_projects/EElEjLq3]]. 
+Alternatively, you can acquire parts separately and source your own kit. All parts are available off the shelf. A purple version [[bGeigie Nano PCB|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] is available at [[OSH PARK|https://oshpark.com/shared_projects/nrblhI8c]]]. 
 
-Keep in mind that buying all of the parts at retail would likely cost at least as much as the complete kit. 
+Keep in mind that, depending on your sources, buying all of the parts at retail may cost as much or as the complete kit. Aside from the sources listed above, [[Digi-Key|http://digikey.com]] in the USA can provide many specific components from daughterboards to specific resistors, diodes, headers, spacers, etc. which can reduce some shipping costs.
 
 ***
 
@@ -121,7 +123,7 @@ A small tool necessary for loading firmware upgrades and fixes. Here are a few o
 This is for technical users who would like to program the Nano firmware. To learn more, see [“Set Up System on Mac OS X”](https://github.com/Safecast/SafecastBGeigie), visit your local hackerspace, network with the [Devices Group](https://groups.google.com/forum/#!msg/safecast-devices), or read the Arduino programming manuals on sites like [Arduino](https://www.arduino.cc/) and [Adafruit](https://www.adafruit.com/).
 **Low-Voltage Bluetooth Wireless Option**
 
-The [[BLEBee v1.0.1 board|http://www.seeedstudio.com/depot/bluetooth-bee-p-598.html]]  and iOS app [[BLExplr|https://itunes.apple.com/us/app/blexplr/id524018027?mt=8]] designed by Dr. Michael Kroll offer a low-voltage Bluetooth option. 
+The [[BLEBee v1.0.1 board|http://www.seeedstudio.com/depot/bluetooth-bee-p-598.html]]  and iOS app [[BLExplr|https://itunes.apple.com/us/app/blexplr/id524018027?mt=8]] designed by Dr. Michael Kroll offer a low-voltage Bluetooth option. This component is obsolete and may be difficult to acquire. Alternatives are being investigated.
 
 For more on this option, see the [[product page|http://www.mkroll.mobi/?page_id=1070]], the [[BLEBee product forum|http://forum.mkroll.mobi/]], and the [[Safecast announcement|https://www.facebook.com/media/set/?set=a.628182673894097.1073741830.196772350368467&type=1]]. 
 
