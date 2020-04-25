@@ -41,4 +41,4 @@ The bGeigie Nano has three modes.
 | Gamma sensitivity | 334 CPM per uSv/h (3340 CPM per mR/hr) referenced to Cs-137 |
 | Certifications | (in progress, TBA*) |
 
-Further information is available at the [Nano catch-all landing page](http://blog.safecast.org/bgeigie-nano/).  
+Further information is available at the [Nano catch-all landing page](https://safecast.org/devices/bgeigie-nano/).  
