@@ -2,7 +2,7 @@
 | ------------- |-------------| 
 | [LND 7317](http://www.lndinc.com/products/17/) sensor  | “Pancake” Halogen-Quenched Geiger-Mueller (GM) tube, 2”; Effective diameter 1.75” (45 mm); Mica window density 1.5-2.0 mg/cm2. Capable of detecting Alpha, Beta and Gamma radiation. Comes with Medcom iRover controller and HV (high voltage) supply. | 
 | Alarm LED | Activates when radiation level meets the warning level you've set. The level ranges from 0 to 99,999 CPM (maximum to about 1mSv/h dose rate).    |
-| Dual CPU from Atmel/Arduino | The [[Arduino Fio|https://www.sparkfun.com/products/10116]] board is based on the Atmel AVR ATmega328P microcontroller, and uses open-source software. |
+| Dual CPU from Atmel/Arduino | The [Arduino Fio](https://www.sparkfun.com/products/10116) board is based on the Atmel AVR ATmega328P microcontroller, and uses open-source software. |
 |   OLED display  | 128×64 high-contrast. Supports two OLED display sizes.  |
 |  Blue indicator LED  |  Indicates when a nuclide is detected.  |
 |  Red indicator LED  |  Indicates whether the device is in recording mode (bGeigie mode) or alarm mode (xGeigie mode).  |
