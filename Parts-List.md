@@ -58,7 +58,7 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 6. Piezo buzzer (Murata PKM13EPYH4000-A0) (B1)
 7. Push button (S5)
 8. On/off switch (power)
-9. Toggle Switch (mode)
+9. Toggle Switch (mode) (NKK A12JH) (S3)
 10. Transistor 2sc1815 (T1)
 
 #### Additional Small Parts
