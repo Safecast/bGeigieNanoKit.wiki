@@ -55,7 +55,7 @@ The following parts are listed on the [[Small Parts Placement Guide|https://raw.
 3. Dual-Dipswitch 
 4. LED, blue (Count)
 5. LED, red (Log/alarm)
-6. Piezo buzzer (B1)
+6. Piezo buzzer (Murata PKM13EPYH4000-A0) (B1)
 7. Push button (S5)
 8. On/off switch (power)
 9. Toggle Switch (mode)
