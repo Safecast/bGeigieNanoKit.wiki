@@ -28,7 +28,7 @@ See the [Nano Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/A
 4. Arduino Fio ("Obsolete", but available from [[Sparkfun|https://www.sparkfun.com/products/10116]])
 5. [[OpenLog|https://www.sparkfun.com/products/13712]]
 6. [[Adafruit Ultimate GPS|https://www.adafruit.com/products/746]]
-7. [[Monochrome 128x64 SPI OLED graphic display|https://www.adafruit.com/product/938]] (Originally 128x32, but easier to read, and 128x64 is what is currently used.)
+7. [[Monochrome 128x64 SPI OLED graphic display|https://www.adafruit.com/product/938]]. If you have issue with display it's possible that you have new version where Adafruit change default interface from SPI to I2C. In this situation it's possible to change it on SPI by cutting of J1, J2 connection on back side of the display.
 8. 2000mAh 3.7V 7.4Wh lithium polymer battery (Li-Po)
 9. [[Pelican 1010 micro-case|http://www.pelican.com/us/en/product/watertight-protector-hard-cases/micro-case/standard/1010/]]
 
