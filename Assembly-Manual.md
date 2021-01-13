@@ -142,7 +142,7 @@ The parts come in several smaller bags.
 </p>  
 <p align="center">
 Caption: Main board (PCP) version 1.1r.5a, front side.
-</p
+</p>
 Nearly all of the components attach to the main board (PCB). Consult the Large Parts, Small Parts, and Back Parts placement diagrams below for help with placing parts.
 
 While we suggest starting with the components that lie close to the board before the taller ones, the order of assembly is partly a matter of preference. Similarly, some builders place all of the components first and then solder them, while others prefer to place and solder one component at a time.
@@ -885,7 +885,7 @@ The pancake GM (Geiger-Müller) sensor is very delicate. Take care to protect th
 <p align="center">
 <img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/sensor-screen-small01%5Bnew%5D.jpg">
 </p>  
-<p align="center"
+<p align="center">
 Caption: GM pancake sensor with a protective mesh screen attached.
 </p>
 &nbsp;  
@@ -1002,7 +1002,7 @@ Caption: Completed Nano, front view
 &nbsp;  
 
 <p align="center">
-<img = src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/067-NanoBottom1000px.jpg">
+<img src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/067-NanoBottom1000px.jpg">
 </p>
 <p align="center">
 Caption: Completed Nano, back view
