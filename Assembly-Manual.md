@@ -567,7 +567,7 @@ Caption: The GPS module should be parallel to the main board as shown here.
 
 ![Old display with 5V Ready on left, new display with Ada Fruit on right](https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/displayupdate/2020-old-new-display.jpg)
 
-If you received the newer board (with the Ada Fruit logo), see the [new display modification guide](new-display-modification.md).
+If you received the newer board (with the Ada Fruit logo), see the [new display modification guide](New-Display-Modification).
 
 The module is mechanically attached to the main board in the correct position using hardware before any soldering is done: 
 
