@@ -561,9 +561,15 @@ Caption: The GPS module should be parallel to the main board as shown here.
 
 
 <a name="display-module"></a>
-### 1.2.4 Display module (OLED) 
-			
-(Organic Light-Emitting Diode display) There's more than one way to do this, and some variation in hardware provided. This is our currently preferred method. The module is mechanically attached to the main board in the correct position using hardware before any soldering is done: 
+### 1.2.4 Display module (OLED)
+
+(Organic Light-Emitting Diode display) There's more than one way to do this, and some variation in hardware provided. This is our currently preferred method for the older board shown on the left.
+
+![Old display with 5V Ready on left, new display with Ada Fruit on right](https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/displayupdate/2020-old-new-display.jpg)
+
+If you received the newer board (with the Ada Fruit logo), see the [new display modification guide](new-display-modification.md).
+
+The module is mechanically attached to the main board in the correct position using hardware before any soldering is done: 
 
 ![IMG_2354 036-OLEDspot, Highlights](https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/036-OLEDspot1000pxAnnotated.jpg)
 <p align="center">
