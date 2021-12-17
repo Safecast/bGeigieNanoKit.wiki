@@ -36,7 +36,7 @@ See the [Nano Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/A
 
 #### Resistors 
 
-The kit contains a total of 11 resistors. The resistors come in six different types: 
+The kit contains a total of 11 ¼ Watt resistors. The resistors come in six different types: 
 
 1. 047     Ohm , x1 ;  (R7)
 2. 001   k Ohm , x4 ;  (R2; R4; R10; R12)
@@ -50,7 +50,7 @@ The kit contains a total of 11 resistors. The resistors come in six different ty
 
 The following parts are listed on the [[Small Parts Placement Guide|https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/v1.0r2_page1.jpg]].
 
-1. Capacitors, 100nF Ceramic x3  (C1, C2, C3)
+1. Capacitors, 100nF Ceramic 50V x3  (C1, C2, C3)
 2. Diode 1N4148 
 3. Dual-Dipswitch 
 4. LED, blue (Count)
