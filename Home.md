@@ -23,7 +23,7 @@ Another concept to be mindful of is **polarity**. Some electronic components are
 
 You may also find it helpful to refer to a [glossary of electronics terms](http://www.hobbyprojects.com/dictionary/a.html) as needed.
 
-You can order a Safecast bGeigie Nano kit at [KitHub.cc](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano).  
+You can order a Safecast bGeigie Nano kit at [Safecast shop site](https://bgeigiezen.safecast.jp/store-2).  
 
 You can also choose to buy all of the [parts](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List) yourself, and then follow the instructions on this wiki to assemble your kit.
 
@@ -42,7 +42,7 @@ If you get stuck, try checking this wiki documentation. You can also get help fr
 ### Other Helpful Links
 
 
-* [Nano Landing Page](http://blog.safecast.org/bgeigie-nano/) - A catch-all landing page for all Safecast information related to the bGeigie Nano.
+* [Nano Landing Page](http://safecast.org/bgeigie-nano/) - A catch-all landing page for all Safecast information related to the bGeigie Nano.
 * [Safecast API](https://api.safecast.org/) - The kit uses the Safecast API to add your readings to the Safecast dataset. Data can be submitted through an Apple audio cord or optional XBee (Wifi or BLE-enabled) chip, from an SD card via the API menu, or an emailed log. For more information, see [["Sean's Useful Data"|http://blog.safecast.org/2014/01/useful-data/]]. 
 * [[Safecast App|https://itunes.apple.com/us/app/safecast/id571167450]] - The mobile app is currently available for iOS only. It is built on top of Geiger Bot, a radiation detection, mapping, and sharing app. To learn more about the app, see the [[Geiger Bot documentation|https://sites.google.com/site/geigerbot/docs]].
 
