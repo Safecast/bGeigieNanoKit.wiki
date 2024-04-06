@@ -36,14 +36,14 @@ If you get stuck, try checking this wiki documentation. You can also get help fr
 * The [Safecast bGeigie Nano GitHub technical archive](https://github.com/Safecast/bGeigieNanoKit/)
 * [Nano summary and licenses](https://github.com/Safecast/bGeigieNanoKit/blob/master/README.md)
 * [Safecast Devices Discussions and Support](https://groups.google.com/forum/#!forum/safecast-devices) 
-* [Safecast website](http://blog.safecast.org/) (Also see the links on the homepage)
+* [Safecast website](http://safecast.org/) (Also see the links on the homepage)
 * [Schematics (circuit diagrams)](https://github.com/Safecast/SafecastEagleHW/tree/master/bGeigieNanoKit) in Eagle format  
 
 ### Other Helpful Links
 
 
 * [Nano Landing Page](http://safecast.org/bgeigie-nano/) - A catch-all landing page for all Safecast information related to the bGeigie Nano.
-* [Safecast API](https://api.safecast.org/) - The kit uses the Safecast API to add your readings to the Safecast dataset. Data can be submitted through an Apple audio cord or optional XBee (Wifi or BLE-enabled) chip, from an SD card via the API menu, or an emailed log. For more information, see [["Sean's Useful Data"|http://blog.safecast.org/2014/01/useful-data/]]. 
+* [Safecast API](https://api.safecast.org/) - The kit uses the Safecast API to add your readings to the Safecast dataset. Data can be submitted through an Apple audio cord or optional XBee (Wifi or BLE-enabled) chip, from an SD card via the API menu, or an emailed log. For more information, see [["Sean's Useful Data"|http://safecast.org/2014/01/useful-data/]]. 
 * [[Safecast App|https://itunes.apple.com/us/app/safecast/id571167450]] - The mobile app is currently available for iOS only. It is built on top of Geiger Bot, a radiation detection, mapping, and sharing app. To learn more about the app, see the [[Geiger Bot documentation|https://sites.google.com/site/geigerbot/docs]].
 
 If you need further help after reviewing these links, please contact us at [info@safecast.org](mailto:info@safecast.org).
