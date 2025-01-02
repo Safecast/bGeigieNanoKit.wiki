@@ -101,7 +101,7 @@ To request missing/replacement kit part(s) by air mail, contact [info@safecast.o
 
 #### Distributor
 
-[[KitHub|https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-bgeigie-nano]] is currently the only distributor of the bGeigie kit. Some of the individual components are also available from this site.
+[[Safecast devices shop|https://bgeigiezen.safecast.jp/store-2/bgeigienano/]] is currently the only distributor of the bGeigie kit. Some of the individual components are also available from this site.
 
 Alternatively, you can acquire parts separately and source your own kit. All parts are available off the shelf. A purple version [[bGeigie Nano PCB|http://blog.safecast.org/2013/09/bgeigie-nano-pcb-available-now/]] is available at [[OSH PARK|https://oshpark.com/shared_projects/nrblhI8c]]]. 
 
