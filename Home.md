@@ -23,7 +23,7 @@ Another concept to be mindful of is **polarity**. Some electronic components are
 
 You may also find it helpful to refer to a [glossary of electronics terms](http://www.hobbyprojects.com/dictionary/a.html) as needed.
 
-You can order a Safecast bGeigie Nano kit at [Safecast shop site](https://bgeigiezen.safecast.jp/store-2).  
+You can order a Safecast bGeigie Nano kit at [Safecast shop site](https://bgeigiezen.safecast.jp/store-2). At the same websote you can also order the improved version of the kit called [bGeigieZen](https://bgeigiezen.safecast.jp/).  
 
 You can also choose to buy all of the [parts](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List) yourself, and then follow the instructions on this wiki to assemble your kit.
 
@@ -43,7 +43,7 @@ If you get stuck, try checking this wiki documentation. You can also get help fr
 
 
 * [Nano Landing Page](http://safecast.org/bgeigie-nano/) - A catch-all landing page for all Safecast information related to the bGeigie Nano.
-* [Safecast API](https://api.safecast.org/) - The kit uses the Safecast API to add your readings to the Safecast dataset. Data can be submitted through an Apple audio cord or optional XBee (Wifi or BLE-enabled) chip, from an SD card via the API menu, or an emailed log. For more information, see [["Sean's Useful Data"|http://safecast.org/2014/01/useful-data/]]. 
+* [Safecast API](https://api.safecast.org/) - The kit uses the Safecast API to add your readings to the Safecast dataset. Data can be submitted through an Apple audio cord or optional [bGeigieCast](https://bgeigiezen.safecast.jp/store-2/bgeigiecast-build-for-bgeigienano/)(Wifi or BLE-enabled) chip, from an SD card via the API menu, or an emailed log. For more information, see [["Sean's Useful Data"|http://safecast.org/2014/01/useful-data/]]. 
 * [Conceptualization of the Safecast bGeigieNano.pdf](https://github.com/user-attachments/files/21563233/Conceptualization.of.the.Safecast.bGeigieNano.pdf)
 
 If you need further help after reviewing these links, please contact us at [info@safecast.org](mailto:info@safecast.org).
