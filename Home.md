@@ -44,8 +44,7 @@ If you get stuck, try checking this wiki documentation. You can also get help fr
 
 * [Nano Landing Page](http://safecast.org/bgeigie-nano/) - A catch-all landing page for all Safecast information related to the bGeigie Nano.
 * [Safecast API](https://api.safecast.org/) - The kit uses the Safecast API to add your readings to the Safecast dataset. Data can be submitted through an Apple audio cord or optional XBee (Wifi or BLE-enabled) chip, from an SD card via the API menu, or an emailed log. For more information, see [["Sean's Useful Data"|http://safecast.org/2014/01/useful-data/]]. 
-* [Conceptualization of the Safecast bGeigieNano.pdf](https://github.com/user-attachments/files/21563223/Conceptualization.of.the.Safecast.bGeigieNano.pdf)
-
+* [Conceptualization of the Safecast bGeigieNano.pdf](https://github.com/user-attachments/files/21563229/Conceptualization.of.the.Safecast.bGeigieNano.pdf)
 
 If you need further help after reviewing these links, please contact us at [info@safecast.org](mailto:info@safecast.org).
 
